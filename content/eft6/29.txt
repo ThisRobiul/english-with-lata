@@ -1,0 +1,18 @@
+পরিস্থিতি ও চিহ্ন দেখে নির্দেশ ও নিষেধের বাক্য লেখো।|কথা না বলেও কীভাবে কাউকে নিয়ম বোঝানো যায়?|একটি পরীক্ষার নিয়ম ও একটি রাস্তার নিয়ম লিখে ক্রিয়া চিহ্নিত করো।|Check your roll number. Do not park here. ক্রিয়া check ও park।
+86|A · A1 · Instructions|Before the English test|হেনা ও তার যমজ বোন রেহানা একই শ্রেণিতে পড়ে। অর্ধবার্ষিকের ইংরেজি পরীক্ষা শুরুর আগে শিক্ষিকা কী বলবেন তা পরিস্থিতি দেখে ঠিক করো। খাতা পাওয়ার কাজ আর প্রশ্ন পাওয়ার কাজ আলাদা।|খালি জায়গায় b–h ক্রমে Put away, Write down, Read, Do not copy, Do not talk, cannot go, Start। g-তে You আগেই আছে, তাই সরাসরি Do not বসবে না।
+twin|টুইন|যমজ ভাই বা বোন|noun|twɪn|one of two siblings born together|—|My twin plays the flute.|আমার যমজ বাঁশি বাজায়।
+script|স্ক্রিপ্ট|পরীক্ষার উত্তরপত্র|noun|skrɪpt|answer paper|—|Number the pages of your script.|উত্তরপত্রের পাতায় নম্বর দাও।
+quiet|কোয়ায়েট|নীরব|adjective|ˈkwaɪət|silent|noisy|The hall was quiet during the test.|পরীক্ষার সময় হল নীরব ছিল।
+Which instruction fits books lying on the desks before Hena’s test?|Put the books away.|Read the last chapter aloud.|Share the books.|Open the books.|পরীক্ষার আগে ডেস্ক থেকে বই সরানোর নির্দেশটিই মানানসই।
+The twins are about to take a maths test.|False|যমজ দুই বোনের ইংরেজি পরীক্ষা।
+When may the students first leave under rule g?|নিয়ম g অনুযায়ী প্রথম কখন বের হওয়া যায়?|They must wait until one hour has passed.|এক ঘণ্টা শেষ হওয়া পর্যন্ত অপেক্ষা করতে হবে।
+You cannot ___ out in the first hour.|go|goes|going|cannot-এর পরে ক্রিয়ার মূল রূপ লাগে।
+
+87|B · B1 · Signs|Read a public sign|প্রথম চিহ্নে হাসপাতালের পাশে হর্ন কাটা। দ্বিতীয় চিহ্নটি ময়লা ফেলার জায়গা দেখায়। পরের তিনটি ঘাস রক্ষা, দাম দেওয়া ও খেলার মাঠের কাছে গতি নিয়ন্ত্রণের সংকেত।|i–v ক্রমে Do not blow, Do not walk, Do not throw ও use, Pay, Drive। ছবির নম্বর ও বাক্যের ক্রম এক নয়। iii-তে প্রথমে নিষেধ, পরে করণীয়।
+horn|হর্ন|যানবাহনের হর্ন|noun|hɔːn|warning device|—|The bus has a loud horn.|বাসের হর্ন বেশ জোরে বাজে।
+litter|লিটার|যত্রতত্র ফেলা আবর্জনা|noun|ˈlɪtə|scattered rubbish|—|We picked up litter after the match.|খেলা শেষে আমরা ছড়ানো আবর্জনা তুললাম।
+cashier|ক্যাশিয়ার|টাকা গ্রহণকারী কর্মী|noun|kæˈʃɪə|checkout clerk|—|The cashier gave me my change.|ক্যাশিয়ার আমাকে ফেরত টাকা দিলেন।
+Which sign asks drivers to reduce speed near children?|The playground sign|The cashier sign|The bin sign|The grass sign|খেলার মাঠের চিহ্নে ধীরে চলার কথা আছে।
+The crossed horn tells drivers to make more noise.|False|হর্নের ওপর কাটা দাগ হর্ন বাজাতে নিষেধ করে।
+Where should a shopper pay according to sign 4?|চার নম্বর চিহ্ন অনুযায়ী ক্রেতা কোথায় দাম দেবেন?|At the cash counter.|ক্যাশ কাউন্টারে।
+Do not ___ on the grass beside the sign.|walk|walks|walking|Do not-এর পরে walk অপরিবর্তিত থাকে।
