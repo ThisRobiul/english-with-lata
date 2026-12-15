@@ -18,6 +18,7 @@ from flask import (
 from flask_sqlalchemy import SQLAlchemy
 from flask_wtf import CSRFProtect
 from flask_wtf.csrf import CSRFError
+from urllib.parse import urlsplit
 from sqlalchemy import UniqueConstraint, update
 from sqlalchemy.engine import URL
 from sqlalchemy.exc import IntegrityError
@@ -70,6 +71,8 @@ app.config.update(
     PERMANENT_SESSION_LIFETIME=timedelta(hours=2),
     MAX_CONTENT_LENGTH=250000,
     WTF_CSRF_TIME_LIMIT=7200,
+    # Enforce the public HTTPS origin below independently of the Passenger port.
+    WTF_CSRF_SSL_STRICT=False,
     TRUSTED_HOSTS=["localhost", "127.0.0.1"] if dev else ["english.shebayan.com"],
 )
 db = SQLAlchemy(app)
@@ -276,6 +279,26 @@ def protect():
 CSRFProtect(app)
 
 
+@app.before_request
+def verify_public_origin():
+    if request.method in {"POST", "PUT", "PATCH", "DELETE"} and request.is_secure:
+        expected = "localhost" if dev else "english.shebayan.com"
+        origin = request.headers.get("Origin") or request.referrer
+        if not origin:
+            raise CSRFError("Origin missing")
+        try:
+            parts = urlsplit(origin)
+            if (
+                parts.scheme != "https"
+                or parts.hostname != expected
+                or parts.port not in (None, 443)
+                or parts.username is not None
+            ):
+                raise CSRFError("Origin rejected")
+        except ValueError:
+            raise CSRFError("Origin rejected")
+
+
 @app.after_request
 def headers(r):
     r.headers.update(
@@ -306,9 +329,16 @@ def conflict(e):
 @app.errorhandler(429)
 def fail(e):
     if isinstance(e, CSRFError):
-        flash(
-            "সেশন যাচাই হয়নি। পুরোনো ট্যাব বন্ধ করে লগইন পাতা নতুন করে খুলুন। একই সাইটের কুকি চালু রাখুন।"
-        )
+        reason = {
+            "The CSRF token is missing.": "ফর্মে নিরাপত্তা টোকেন নেই।",
+            "The CSRF session token is missing.": "সেশন কুকি পাওয়া যায়নি।",
+            "The CSRF token has expired.": "ফর্মের সময় শেষ।",
+            "The CSRF token is invalid.": "ফর্মের স্বাক্ষর মেলেনি।",
+            "The CSRF tokens do not match.": "অন্য ট্যাবে সেশন বদলেছে।",
+            "Origin missing": "ব্রাউজার সাইটের উৎস পাঠায়নি।",
+            "Origin rejected": "ফর্মের উৎস মেলেনি।",
+        }.get(e.description, "সেশন যাচাই হয়নি।")
+        flash(reason + " লগইন পাতাটি নতুন করে খুলুন।")
     elif e.code == 429:
         flash("চেষ্টার সীমা শেষ। ৫ মিনিট পর চেষ্টা করুন।")
     elif request.endpoint == "activate":
