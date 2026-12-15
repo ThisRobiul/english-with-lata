@@ -1,0 +1,36 @@
+উদ্ভাবনের ব্যবহার তুলনা, সমার্থক ও বিপরীতার্থক শব্দ নির্বাচন এবং নিজের পছন্দের উদ্ভাবন নিয়ে লেখা।|কোনো ছোট যন্ত্র বড় কাজ করেছে এমন একটি উদাহরণ দাও। যন্ত্রটির নাম না বলে কাজটি বললে সঙ্গী কি চিনতে পারে?|A-এর তিনটি উপশিরোনাম থেকে একটি কাজ ও তার সুফল লেখো।|কম্পিউটার — তথ্য খোঁজা, পড়ায় সহায়তা। মহাকাশযান — দূরের জগৎ অনুসন্ধান, নতুন তথ্য। মোবাইল — যোগাযোগ, দূর থেকে শেখা।
+65|A · Introduction and Computers|A screen connects people|আগের পাঠের বড় স্থাপনা থেকে এবারের লেখা সাম্প্রতিক উদ্ভাবনের দিকে যায়। কম্পিউটার অংশে কাজের উদাহরণের পরে দূরের মানুষের সঙ্গে যোগাযোগ ও দ্রুত তথ্য পাওয়ার সুবিধা ব্যাখ্যা করা হয়েছে।|দুটি কলামে পড়াশোনা আর যোগাযোগের উদাহরণ লেখো। কোন কাজটি দুই কলামেই বসানো যায় যুক্তি দিয়ে বলো।
+sphere|স্ফিয়ার|ক্ষেত্র|noun|sfɪə|area|—|Language matters in every sphere of life.|জীবনের প্রতিটি ক্ষেত্রে ভাষা গুরুত্বপূর্ণ।
+updated|আপডেইটিড|সাম্প্রতিক তথ্য জানা|adjective|ʌpˈdeɪtɪd|up to date|outdated|The class stays updated through notices.|শ্রেণির সবাই বিজ্ঞপ্তি থেকে নতুন খবর জানে।
+wonder|ওয়ান্ডার|বিস্ময়|noun|ˈwʌndə|marvel|—|The tiny radio seemed a wonder.|ছোট রেডিওটি এক বিস্ময় বলে মনে হয়েছিল।
+How does the computer section connect technology with loneliness?|People can contact distant friends|Screens make rooms larger|Computers replace all friends|Machines travel by road|ইমেইল ও সরাসরি কথা বলার উদাহরণে দূরের যোগাযোগ বোঝানো হয়েছে।
+The introductory paragraph discusses only old buildings.|False|পুরোনো স্থাপনার সঙ্গে বর্তমানের আবিষ্কারও আলোচনায় এসেছে।
+How can a learner use a computer for a project?|প্রকল্পের কাজে কম্পিউটার কীভাবে ব্যবহার করা যায়?|A learner can search for information.|শিক্ষার্থী তথ্য খুঁজতে পারে।
+A computer can ___ our work easier.|make|makes|made|can-এর পরে মূল ক্রিয়া make।
+
+65|A · Space travel through p66|From flight to exploration|লেখা শুরু হয় পাখির মতো ওড়ার স্বপ্ন দিয়ে। এরপর উড়োজাহাজ ও মহাকাশযান নিয়ে আলোচনা। চাঁদে মানুষের পদার্পণকে শেষের দূর গ্যালাক্সির কল্পনার সঙ্গে গুলিয়ে ফেলো না। maybe অনিশ্চয়তা বোঝায়।|স্বপ্ন, অর্জন ও ভবিষ্যতের সম্ভাবনা লিখে তিন ঘরের সময়রেখা তৈরি করো। শেষ বাক্যের প্রশ্নটি কেন নিশ্চিত তথ্য নয় তা বলো।
+spacecraft|স্পেইসক্রাফ্ট|মহাকাশযান|noun|ˈspeɪskrɑːft|space vehicle|—|The spacecraft sent a signal.|মহাকাশযানটি সংকেত পাঠাল।
+explore|এক্সপ্লোর|অনুসন্ধান করা|verb|ɪkˈsplɔː|investigate|—|Scientists explore distant worlds.|বিজ্ঞানীরা দূরের জগৎ অনুসন্ধান করেন।
+distant|ডিস্ট্যান্ট|দূরবর্তী|adjective|ˈdɪstənt|far away|nearby|We saw a distant star.|আমরা দূরের একটি তারা দেখলাম।
+What is imagined as a possible future holiday?|A trip to another galaxy|A bus ride to school|A picnic by a river|A visit to a book fair|শেষে অন্য গ্যালাক্সিতে ছুটির সম্ভাবনা কল্পনা করা হয়েছে।
+The passage treats a holiday in another galaxy as an everyday event.|False|maybe এবং one day সম্ভাবনার সংকেত।
+Whose aeroplane is mentioned at the beginning of this section?|শুরুতে কাদের উড়োজাহাজের কথা আছে?|The passage mentions the Wright brothers.|রাইট ভ্রাতৃদ্বয়ের উল্লেখ আছে।
+Birds can fly, but planes can travel ___ than birds.|faster|fastest|more faster|than-এর সঙ্গে faster যথেষ্ট। more যোগ হয় না।
+
+66|A · Mobile phones · A1|Learning from a distance|লেখক একসময় যোগাযোগের খরচ ও অসুবিধার সঙ্গে ফোনের সহজ ব্যবহারের তুলনা করেছেন। ফোন করা ছাড়াও ছবি, তথ্য রাখা ও দূরশিক্ষার উদাহরণ আছে। A1-এ sphere গোলক নয়, কাজের ক্ষেত্র।|A1-এর মিল যাচাই করো। lonely মানে একা বোধ করা, sphere ক্ষেত্র, impact প্রভাব, wonder বিস্ময় আর spacecraft মহাকাশে চলা যান। যন্ত্রের কোন কাজটি দূরশিক্ষায় সাহায্য করে এক বাক্যে বলো।
+impact|ইমপ্যাক্ট|প্রভাব|noun|ˈɪmpækt|influence|—|The change had a positive impact.|পরিবর্তনটির ইতিবাচক প্রভাব পড়ল।
+costly|কস্টলি|ব্যয়বহুল|adjective|ˈkɒstli|expensive|inexpensive|The older system was costly.|পুরোনো ব্যবস্থাটি ব্যয়বহুল ছিল।
+functions|ফাংশন্‌জ|কার্যাবলি|noun|ˈfʌŋkʃənz|uses|—|The device has several functions.|যন্ত্রটির অনেক কাজ আছে।
+Which educational use is explicitly mentioned for phones?|Distance learning|Building a classroom|Printing a book|Driving a bus|অংশটির শেষে দূরশিক্ষার উল্লেখ আছে।
+The phone section describes only voice calls.|False|ছবি তোলা ও তথ্য সংরক্ষণের মতো অন্য কাজও আছে।
+What did the writer find difficult in the past?|লেখকের বর্ণনায় আগে কী কঠিন ছিল?|Contacting loved ones was difficult and expensive.|প্রিয়জনের সঙ্গে যোগাযোগ কঠিন ও ব্যয়বহুল ছিল।
+Mobile phones ___ several functions.|have|has|having|phones বহুবচন বলে have।
+
+67|A2 · B dialogue · C paragraph|What counts as an innovation?|A2-তে বিপরীত ভাব বুঝে জোড়া তৈরি করো। B-তে আসিফ ও হাবিব যন্ত্রের উপকার এবং ব্যবহার নিয়ে মত দিচ্ছে। C-তে যন্ত্রের নাম, নিজের উপকার আর বিস্মিত হওয়ার কারণ তিনটি আলাদা তথ্য।|A2-এ unbelievable/believable, tremendous/tiny, updated/backdated বইয়ের জোড়া। শেষটির স্বাভাবিক বিপরীত outdated। awesome ও fabulous-এর বিপরীতে simple ও ordinary প্রসঙ্গনির্ভর। B-এর সম্ভাব্য পূরণ amazing, impact, inventions, lonely থেকে loneliness, tremendous, incredible। C-এর মডেল — A small e-reader holds many books. It helps me read on trips. I am amazed by how little space it takes. তিনটি তথ্যের জন্য ১ করে নম্বর।
+unbelievable|আনবিলিভেবল|অবিশ্বাস্য|adjective|ˌʌnbɪˈliːvəbl|incredible|believable|The result seemed unbelievable.|ফলটি অবিশ্বাস্য মনে হলো।
+tiny|টাইনি|অতি ছোট|adjective|ˈtaɪni|very small|huge|A tiny camera fits in the box.|ছোট্ট ক্যামেরাটি বাক্সে ধরে যায়।
+innovation|ইনোভেইশন|নতুন উদ্ভাবন|noun|ˌɪnəˈveɪʃən|new idea|—|The team presented an innovation.|দলটি একটি নতুন উদ্ভাবন উপস্থাপন করল।
+Whose laptop does Asif sometimes use?|His parents’|His teacher’s|His neighbour’s|His cousin’s|আসিফ তার মা-বাবার ল্যাপটপের কথা বলে।
+Task C needs only the name of an invention.|False|উপকার এবং কেন বিস্মিত হয় সেটিও লিখতে হবে।
+What surprises Habib about the phone?|ফোনের কোন বিষয়টি হাবিবকে অবাক করে?|A small device can do many things without a cable.|ছোট যন্ত্রটি তার ছাড়াই অনেক কাজ করতে পারে।
+The noun formed from lonely is ___.|loneliness|lonelyness|lonelier|শেষের y বদলে i করে ness বসে।
