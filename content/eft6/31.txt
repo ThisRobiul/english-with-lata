@@ -1,0 +1,18 @@
+ছবি ও অনুচ্ছেদ থেকে অতিবৃষ্টি এবং পানির অভাবের ফল ব্যাখ্যা করো।|পানি চারদিকে থাকলেও মানুষের কষ্ট হতে পারে কেন?|কারণ, পরিবর্তন ও ভোগান্তি দিয়ে দুটি সারি লেখো।|Heavy rain → a river overflows → homes flood. A long dry spell → water levels fall → people queue for water.
+90|A · A1–A3 · Flooding|When a river rises|ছবিতে ঘরের পাশে ও বসতির মধ্যে পানি দেখা যায়। অনুচ্ছেদে কারণটি খোঁজো। প্রচুর বৃষ্টিতে নদীর পানি তীর ছাপিয়ে আশপাশের এলাকা প্লাবিত করতে পারে।|ছবির প্রমাণ দিয়ে শুরু করে সম্ভাব্য প্রভাব লেখো। Water surrounds the house. The family may find it hard to cook. দ্বিতীয় বাক্যে may দিয়ে অনুমান বোঝানো হয়েছে।
+flood|ফ্লাড|বন্যা|noun|flʌd|inundation|—|The flood covered our path.|বন্যায় আমাদের পথ ডুবে গেল।
+bank|ব্যাংক|নদীর তীর|noun|bæŋk|river’s edge|—|A tree stands on the river bank.|নদীর তীরে একটি গাছ আছে।
+overflow|ওভারফ্লো|উপচে পড়া|verb|ˌəʊvəˈfləʊ|spill over|—|Heavy rain can make a stream overflow.|ভারী বৃষ্টিতে ছোট নদী উপচে পড়তে পারে।
+What happens to river water in the flood passage?|It spills over the banks.|It turns into ice.|It disappears into sand.|It stops moving forever.|তীর ছাড়িয়ে পানি ছড়িয়ে পড়লে বন্যা হয়।
+Only villages can flood according to A2.|False|শহরও অনুচ্ছেদের তালিকায় আছে।
+How might water around a house affect travel?|ঘরের চারদিকে পানি হলে যাতায়াতে কী প্রভাব পড়তে পারে?|People may find it difficult to walk to school.|হেঁটে স্কুলে যেতে কষ্ট হতে পারে।
+There is too ___ water in the flooded yard.|much|many|few|water অগণনীয় বলে much বসে।
+
+91|B · B1–B2 · Scarcity|When the supply falls|দীর্ঘ সময় বৃষ্টি না হলে নদী শুকাতে পারে। মাটির নিচের পানির স্তরও নেমে যেতে পারে। ফাটা মাটি, কলের নিচে পাত্র আর পানির জন্য অপেক্ষার ছবি দেখে সমস্যাগুলো আলাদা বলো।|জোড়ায় প্রশ্ন করো Why are people waiting with pots? সম্ভাব্য উত্তর They need to collect water. ছবিতে অপেক্ষার সঠিক সময় দেখা যায় না।
+rainfall|রেইনফল|বৃষ্টিপাত|noun|ˈreɪnfɔːl|precipitation as rain|—|There was little rainfall in May.|মে মাসে সামান্য বৃষ্টিপাত হয়েছিল।
+sink|সিংক|নেমে যাওয়া|verb|sɪŋk|fall|rise|The water level may sink further.|পানির স্তর আরও নামতে পারে।
+suffering|সাফারিং|ভোগান্তি|noun|ˈsʌfərɪŋ|hardship|relief|A dry well can cause suffering.|শুকনো কুয়া ভোগান্তি ঘটাতে পারে।
+Which image best suggests a long period without rain?|Cracked ground|A flooded kitchen|A river over its banks|A house in deep water|ফাটা শুকনো জমি দীর্ঘদিন বৃষ্টি না হওয়ার ইঙ্গিত দেয়।
+The level of water underground can fall during a dry period.|True|অনুচ্ছেদে ভূগর্ভস্থ পানির স্তর নেমে যাওয়ার সম্ভাবনা আছে।
+Why might a family need to queue with pots?|একটি পরিবারকে পাত্র নিয়ে সারিতে দাঁড়াতে হতে পারে কেন?|There may be too little water at home.|বাড়িতে প্রয়োজনের তুলনায় কম পানি থাকতে পারে।
+We have too ___ water to fill this pot.|little|few|many|অগণনীয় water-এর ঘাটতি বোঝাতে too little লাগে।
