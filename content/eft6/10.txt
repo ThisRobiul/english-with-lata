@@ -1,0 +1,54 @@
+প্রচলিত ও আধুনিক শব্দভান্ডার চেনা, তথ্যের উৎস বলা, পাত্রের নাম মেলানো এবং ভদ্রভাবে পণ্য চাওয়া।|traditional শুনলে কী বোঝো? কারও বলা অভিজ্ঞতা আর পরীক্ষিত প্রমাণের পার্থক্য কী? এখানে বইয়ের ভাষা বিশ্লেষণ করব। কোনো উদাহরণ চিকিৎসা হিসেবে অনুসরণ কোরো না।|পৃষ্ঠা ৩৬-এর চারটি উপশিরোনামের সঙ্গে পাঠে থাকা একটি করে ইংরেজি শব্দ মেলাও।|Cough — ginger। Cold — resistance। Toothache — clove। Headache — cinnamon। এটি শব্দ খোঁজার উত্তর, ব্যবহারের পরামর্শ নয়।
+33|A · Picture identification|Labels and pictures|আটটি নামের মধ্যে পরিচিত পাতা, মসলা, খাদ্য ও মোড়কজাত পণ্যের নাম আছে। কেবল বোতলের চেহারা দিয়ে ভেতরের বস্তু চেনা যায় না। ছবির পাশে বইয়ের শব্দ লিখে সঙ্গীর সঙ্গে মিলিয়ে নাও।|নিম, তুলসী, অ্যালোভেরা, হলুদ ও মধুর ইংরেজি নামগুলো খুঁজে দাগ দাও। বোতলের লেবেল অস্পষ্ট হলে শিক্ষককে দেখাও। আসল ওষুধ শনাক্ত করার জন্য এই ছবি ব্যবহার কোরো না।
+turmeric|টারমেরিক|হলুদ|noun|ˈtɜːmərɪk|yellow spice|—|The turmeric stained my apron.|হলুদে আমার এপ্রনে দাগ পড়ল।
+honey|হানি|মধু|noun|ˈhʌni|sweet substance made by bees|—|A bee makes honey from nectar.|মৌমাছি ফুলের রস থেকে মধু তৈরি করে।
+holy basil|হোলি ব্যাজল|তুলসী|noun phrase|ˌhəʊli ˈbæzəl|tulsi|—|We drew a holy basil plant.|আমরা তুলসী গাছের ছবি আঁকলাম।
+Which label in A has tulsi as another name?|Holy basil|Honey|Turmeric|Neem|বাক্সে holy basil ও tulsi একই গাছের দুটি নাম।
+Section A asks for a picture and word match.|True|কাজটি ছবির সঙ্গে নাম মেলানো।
+Why might a bottle be hard to match?|বোতলের ছবি মেলানো কঠিন কেন?|The label may be difficult to read.|লেবেলটি স্পষ্ট নাও হতে পারে।
+The eight pictures ___ different items.|show|shows|showing|কর্তা pictures বহুবচন বলে show।
+
+34|B · Paragraph 1 · B2 questions 1–3|Old practices and changing views|প্রথম অনুচ্ছেদের শুরুতে বর্তমান দৃষ্টিভঙ্গির পরিবর্তন আছে। তারপর ইতিহাসের উদাহরণ দিয়ে বোঝানো হয়েছে যে ভেষজ ব্যবহারের ধারণা পুরোনো। শেষে প্রজন্ম ধরে চলার কথা আছে। কোনো প্রথা পুরোনো হওয়া তার কার্যকারিতার প্রমাণ নয়।|B2-এর প্রথম তিন প্রশ্নের জন্য উদ্ভিদের উল্লেখ, প্রাচীনতার সূত্র এবং ভারত, চীন, গ্রিস, মিসর ও রোমের নাম বের করো। প্রথম বাক্যের changing আর ইতিহাসের used-এর সময় তুলনা করো।
+ancient|এইনশেন্ট|প্রাচীন|adjective|ˈeɪnʃənt|very old|modern|We visited an ancient city.|আমরা একটি প্রাচীন নগরী দেখলাম।
+attitude|অ্যাটিটিউড|দৃষ্টিভঙ্গি|noun|ˈætɪtjuːd|outlook|—|Her attitude towards reading changed.|পড়ার প্রতি তার দৃষ্টিভঙ্গি বদলেছে।
+herbal|হার্বল|ভেষজ|adjective|ˈhɜːbəl|plant-based|—|The museum displays an old herbal collection.|জাদুঘরে পুরোনো ভেষজ সংগ্রহ দেখা যায়।
+Why does the writer name several ancient civilisations?|To illustrate a long history|To describe a flight|To compare prices|To list modern hospitals|প্রাচীন সভ্যতাগুলোর উল্লেখ ভেষজ ব্যবহারের ইতিহাস বোঝায়।
+The passage dates the first use of herbs to this year.|False|অনুচ্ছেদে বহু আগের সভ্যতার কথা আছে।
+What is changing according to the opening line?|শুরুর বাক্যে কী বদলাচ্ছে?|The writer describes a change in people’s attitudes to medicine.|লেখক ওষুধ সম্পর্কে মানুষের দৃষ্টিভঙ্গির পরিবর্তন বর্ণনা করেছেন।
+People ___ changing their views.|are|is|was|people বহুবচন এবং changing-এর সঙ্গে are প্রয়োজন।
+
+34|B · Paragraph 2 · B1 · B2 questions 4–5|Reporting what a writer says|দ্বিতীয় অনুচ্ছেদে চিকিৎসকের উদাহরণের পাশে পরিবারের প্রচলিত অভিজ্ঞতা এসেছে। উত্তর লিখতে The passage mentions দিয়ে উৎস বোঝাও। বইয়ের দুই কলামের নাম এই ভাষা অনুশীলনের শ্রেণিবিভাগ। এটিকে বৈজ্ঞানিক নিরাপত্তার শ্রেণিবিভাগ মনে কোরো না।|B1-এ বইয়ের নমুনায় মধু প্রথম ও Savlon দ্বিতীয় কলামে। B2-এর শেষ দুই উত্তরে শুধু লেখকের বর্ণনা শনাক্ত করো। সর্দির প্রসঙ্গে মধু ও তুলসী আর ত্বকের প্রসঙ্গে রসুন, লেবু বা হলুদ এসেছে। নিজে পরীক্ষার প্রয়োজন নেই।
+experience|ইক্সপিয়ারিয়েন্স|অভিজ্ঞতা|noun|ɪkˈspɪəriəns|first-hand knowledge|—|She learnt from experience.|সে অভিজ্ঞতা থেকে শিখেছে।
+minor|মাইনর|সামান্য|adjective|ˈmaɪnə|slight|major|I made a minor spelling error.|আমি বানানে সামান্য ভুল করেছি।
+cheap|চিপ|কম দামের|adjective|tʃiːp|inexpensive|expensive|This notebook is cheap.|খাতাটির দাম কম।
+Which phrase clearly attributes a claim to a text?|The writer says|I guarantee|You must try|This always works|The writer says দিয়ে বক্তব্যের উৎস বোঝানো হয়।
+The second paragraph includes examples from family life.|True|পরিবারের বড়দের অভিজ্ঞতার উল্লেখ আছে।
+Which example is already in column A of B1?|B1-এর প্রথম কলামে কী উদাহরণ আছে?|Honey is the example.|উদাহরণটি মধু।
+The writer ___ several examples.|gives|give|giving|writer একবচন বলে gives।
+
+35|C · Quantity expressions|Choosing a container|পাত্রের নামের পরে of দিয়ে ভেতরের জিনিসের নাম বসে। একই পণ্যের ভিন্ন মোড়ক সম্ভব। বইয়ের পাঁচটি পাত্রের সঙ্গে অর্থপূর্ণ জোড়া খুঁজে নাও।|একটি সম্ভাব্য বিন্যাস হলো tube–ointment, bottle–aspirin, package–bandage, can–foot spray, box–tissue। নিজের বাক্যে of বসাও। উদাহরণ, A box of tissues is on the desk.
+tube|টিউব|নলাকার পাত্র|noun|tjuːb|squeezable container|—|The artist opened a tube of paint.|শিল্পী একটি রঙের টিউব খুললেন।
+package|প্যাকিজ|মোড়ক|noun|ˈpækɪdʒ|pack|—|I received a small package.|আমি ছোট একটি প্যাকেট পেয়েছি।
+bottle|বটল|বোতল|noun|ˈbɒtəl|narrow-necked container|—|He filled a bottle with water.|সে একটি বোতলে পানি ভরল।
+Which word links a container to its contents in C?|Of|From|By|Under|a box of tissues-এ of সংযোগ তৈরি করেছে।
+The word box is a verb in a box of tissues.|False|এখানে box পাত্রের নাম, তাই বিশেষ্য।
+Give a phrase for paint in a squeezable container.|চাপ দেওয়া যায় এমন পাত্রে রঙের শব্দগুচ্ছ কী?|A tube of paint.|এক টিউব রং।
+Two boxes of tissues ___ on the desk.|are|is|has|মূল বিশেষ্য boxes বহুবচন।
+
+35|D · D1 scenarios 1–4|Asking politely at a shop|মি. আরমান নিজের প্রয়োজন জানান। বিক্রেতা দুটি বিকল্প বলেন। ক্রেতা একটি বেছে দাম জানতে চান। can, could, may দিয়ে অনুরোধ বা অনুমতি আর should দিয়ে মতামত চাওয়ার পার্থক্য ধরো।|চারটি ভূমিকায় যথাক্রমে টুথপেস্ট চাওয়া, পণ্য না থাকলে বিকল্প চাওয়া, আঙুলের আঘাতের কথা বড়কে বলা এবং মায়ের জন্য সহায়তা চাওয়ার ভাষা বলো। যেমন, Could I speak to the pharmacist? ওষুধের নামকে চিকিৎসার নির্দেশ বানাবে না।
+pharmacist|ফার্মাসিস্ট|ফার্মাসিস্ট|noun|ˈfɑːməsɪst|pharmacy professional|—|The pharmacist answered a question.|ফার্মাসিস্ট একটি প্রশ্নের উত্তর দিলেন।
+similar|সিমিলার|একই রকম|adjective|ˈsɪmələ|alike|different|These bags look similar.|ব্যাগগুলো দেখতে একই রকম।
+brand|ব্র্যান্ড|পণ্যের বাণিজ্যিক নাম|noun|brænd|trade name|—|She recognised the brand on the box.|সে বাক্সের ব্র্যান্ডটি চিনতে পারল।
+What does Mr Arman ask at the end?|The price|The date|The address|The closing time|পণ্য পছন্দের পর তিনি মূল্য জানতে চান।
+Mr Arman chooses the lotion in the dialogue.|True|শেষ কথায় তিনি লোশন বেছে নেন।
+How can you ask for an alternative politely?|বিনয়ের সঙ্গে বিকল্প কীভাবে চাইবে?|Could you show me something similar?|একই রকম অন্য কিছু কি দেখাতে পারেন?
+May I ___ the price?|ask|asked|asking|may-এর পর মূল ক্রিয়া ask হয়।
+
+35|E · Four short texts p36 · E1 · E2|Reading four headings critically|পৃষ্ঠা ৩৫-এ বিষয়টির পরিচয় আছে। পরের পৃষ্ঠায় কাশি ও সর্দি নিয়ে প্রথম দুটি লেখা, দাঁতব্যথা ও মাথাব্যথা নিয়ে পরের দুটি লেখা। লেখকের দাবিগুলো শব্দ ও প্রসঙ্গ বোঝার উপকরণ। এগুলো থেকে কোনো চিকিৎসা, পরিমাণ বা ব্যবহারপদ্ধতি বেছে নেবে না।|E1-এর বাকি শব্দগুলোও মেলাও। garlic রসুন, pepper গোলমরিচ, cinnamon দারুচিনি, sensitive সংবেদনশীল, munch চিবিয়ে খাওয়া ও pinch এক চিমটি। E2-তে পরিবারের কাছে পরিচিত লোকজ শব্দ শুনে নাম ও ইংরেজি অর্থ লেখো। কারও রোগ বা পরিচয় লিখবে না।
+ginger|জিনজার|আদা|noun|ˈdʒɪndʒə|aromatic root spice|—|The cook sliced some ginger.|রাঁধুনি কিছু আদা কাটলেন।
+resistance|রিজিস্ট্যান্স|প্রতিরোধক্ষমতা|noun|rɪˈzɪstəns|ability to resist|—|The passage uses the word resistance.|পাঠে প্রতিরোধক্ষমতা শব্দটি আছে।
+clove|ক্লোভ|লবঙ্গ|noun|kləʊv|dried spice bud|—|I drew a clove in my notebook.|আমি খাতায় একটি লবঙ্গের ছবি আঁকলাম।
+Under which heading does the word resistance appear?|Cold|Cough|Toothache|Headache|দ্বিতীয় উপশিরোনামের লেখায় শব্দটি আছে।
+E2 asks learners to copy only the examples in E.|False|পরিবারের কাছে পাঠের বাইরের উদাহরণ জানতে বলা হয়েছে।
+What does pinch mean in a food expression?|খাবারের পরিমাণ বোঝালে pinch মানে কী?|It means a very small amount.|এর অর্থ এক চিমটি।
+Each heading ___ a different topic.|introduces|introduce|introducing|each-এর পরে একবচন কর্তা, তাই introduces।
