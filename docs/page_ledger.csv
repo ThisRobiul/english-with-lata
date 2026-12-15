@@ -24,13 +24,13 @@ C06_EFT,22,17,False,body candidate,91,27,extracted,section source reviewed
 C06_EFT,23,18,True,body candidate,89,30,extracted,section source reviewed
 C06_EFT,24,19,True,body candidate,83,27,extracted,section source reviewed
 C06_EFT,25,20,True,body candidate,81,17,extracted,section source reviewed
-C06_EFT,26,21,False,body candidate,81,30,extracted,pending
-C06_EFT,27,22,True,body candidate,53,24,review,pending
-C06_EFT,28,23,True,body candidate,87,31,extracted,pending
-C06_EFT,29,24,True,body candidate,65,25,review,pending
-C06_EFT,30,25,True,body candidate,79,27,extracted,pending
-C06_EFT,31,26,True,body candidate,77,28,extracted,pending
-C06_EFT,32,27,True,body candidate,85,19,extracted,pending
+C06_EFT,26,21,False,body candidate,81,30,extracted,section source reviewed
+C06_EFT,27,22,True,body candidate,53,24,review,section source reviewed
+C06_EFT,28,23,True,body candidate,87,31,extracted,section source reviewed
+C06_EFT,29,24,True,body candidate,65,25,review,section source reviewed
+C06_EFT,30,25,True,body candidate,79,27,extracted,section source reviewed
+C06_EFT,31,26,True,body candidate,77,28,extracted,section source reviewed
+C06_EFT,32,27,True,body candidate,85,19,extracted,section source reviewed
 C06_EFT,33,28,False,body candidate,75,25,extracted,pending
 C06_EFT,34,29,True,body candidate,85,26,extracted,pending
 C06_EFT,35,30,True,body candidate,89,25,extracted,pending

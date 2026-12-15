@@ -1,0 +1,56 @@
+কেনাকাটার তালিকা পড়া, পরিমাণ ও মূল্য জিজ্ঞাসা, খুচরা টাকা হিসাব এবং some ও any বেছে নেওয়া।|কোন জিনিস গুনে, কোনটি ওজন করে আর কোনটি লিটারে কিনবে? একটি করে উদাহরণ দাও।|A এবং B-এর জন্য আলাদা কলামে আলু, লবণ, দুধ ও ডিমের তথ্য বসাও।|A-তে আধা কেজি আলু, লবণ তালিকায় নেই। B-তে দুই কেজি আলু ও কিছু লবণ চাওয়া হয়। দুই জায়গাতেই দুধ এক লিটার ও নতুন ডিম এক ডজন।
+21|A · Home dialogue pp21–22 · A1|A list before leaving home|অতিথির জন্য রান্না হবে। ইমরান প্রায়ই জিনিস ভুলে যায় বলে মা তালিকা বানাচ্ছেন। ঘরে কিছু থাকলেই তা যথেষ্ট হবে এমন নয়। পৃষ্ঠা ২২-এ ইমরান তালিকাটিই ফেলে যাচ্ছিল। ঘরে থাকা তিনটি ডিমের সঙ্গে নতুন কেনার পরিমাণ যোগ করে ফেলো না।|A1-এ শুধু বাড়ির কথা ধরো। কিনবে আলু ও শিম আধা কেজি করে, টমেটো ও চিনি এক কেজি করে, ফুলকপি দুটি, ডিম এক ডজন, তেল ও দুধ এক লিটার করে। পেঁয়াজ, বেগুন, লবণ, গাজর ও শসায় ক্রস দাও।
+guests|গেস্ট্‌স|অতিথিরা|noun|ɡests|visitors|hosts|Our guests arrived early.|আমাদের অতিথিরা আগেই এসেছেন।
+enough|ইনাফ|যথেষ্ট|determiner|ɪˈnʌf|sufficient|insufficient|We have enough rice for six people.|ছয়জনের জন্য আমাদের যথেষ্ট চাল আছে।
+dozen|ডাজন|বারোটি|noun|ˈdʌzən|twelve|—|A dozen oranges filled the bag.|বারোটি কমলায় ব্যাগটি ভরে গেল।
+list|লিস্ট|তালিকা|noun|lɪst|written record|—|Check the list before leaving.|বের হওয়ার আগে তালিকা মিলিয়ে নাও।
+How many eggs does Imran suggest buying in A?|Twelve|Three|Fifteen|Two|তিনটি ঘরে আছে। প্রস্তাবটি আরও এক ডজন কেনার।
+In the conversation at home, the family needs two kilograms of potatoes.|False|বাড়ির তালিকায় আধা কেজি। দুই কেজি দোকানের সংলাপে।
+Why is Imran’s mother writing things down?|মা কেন জিনিসগুলোর নাম লিখছেন?|Imran often forgets items he needs to buy.|ইমরান প্রায়ই দরকারি জিনিস কিনতে ভুলে যায়।
+There ___ only three eggs at home.|are|is|has|three eggs বহুবচন, তাই are।
+
+23|B · Listening and reading · B1 p24|At the grocery counter|দোকানে ইমরান তালিকা মিলিয়ে শেষে চিনি আর দুধ চায়। সংলাপ B-তে চার ধরনের সবজিসহ মোট নয় ধরনের জিনিসের কথা আছে। আলুর পরিমাণ A থেকে আলাদা এবং লবণ নতুন। ব্যাগ নিয়ে কথার পর দাম ও ফেরত টাকার হিসাব আসে।|বই দেখে দুজন পালা করে ক্রেতা ও বিক্রেতা হও। মূল অডিও যাচাই হয়নি। B1-এ শিম, টমেটো, আলু, ফুলকপি ও অন্য পাঁচ পণ্য গুনে দেখো। কাগজ বা পাটের ব্যাগ কেন চাইতে পারে তা নিজের যুক্তি দিয়ে বলো। ৫৫০ থেকে ৫৩৫ বিয়োগ করো।
+salesperson|সেইল্‌জপার্সন|বিক্রয়কর্মী|noun|ˈseɪlzpɜːsən|shop assistant|buyer|The salesperson showed us two bags.|বিক্রয়কর্মী আমাদের দুটি ব্যাগ দেখালেন।
+change|চেইঞ্জ|ফেরত টাকা|noun|tʃeɪndʒ|money returned|—|I got ten taka in change.|আমি দশ টাকা ফেরত পেলাম।
+total|টোটাল|সর্বমোট|noun|ˈtəʊtəl|sum|—|The total was eighty taka.|সর্বমোট হয়েছিল আশি টাকা।
+jute|জুট|পাট|noun|dʒuːt|natural plant fibre|—|This rope is made of jute.|এই দড়িটি পাটের তৈরি।
+How much change does Imran receive in B?|Tk 15|Tk 25|Tk 535|Tk 550|৫৫০ টাকা থেকে ৫৩৫ টাকা বাদ দিলে ১৫ টাকা থাকে।
+The shopkeeper offers a plastic bag.|False|বিক্রেতা জানান যে তারা প্লাস্টিকের ব্যাগ ব্যবহার করেন না।
+Which item appears in B but is absent from the home list?|দোকানে কোন বাড়তি জিনিসটি চাওয়া হয়?|Imran asks for salt at the shop.|ইমরান দোকানে লবণ চায়।
+How ___ milk would you like?|much|many|few|milk অগণনীয়। পরিমাণ জানতে much লাগে।
+
+24|B2 · Speech bubbles|Putting an ice-cream order in sequence|আটটি বুদ্‌বুদ পড়ার সময় কে ক্রেতা আর কে বিক্রেতা আগে চেনো। দামের প্রশ্নের সঙ্গে দামের উত্তর আর টাকা দেওয়ার সঙ্গে গ্রহণের কথাটি জুড়ে নাও।|একটি স্বাভাবিক ক্রম হলো দৃষ্টি আকর্ষণ, সাহায্যের প্রস্তাব, আইসক্রিম চাওয়া, পণ্য দেওয়া, দাম জানতে চাওয়া, দাম বলা, টাকা দেওয়া ও ধন্যবাদ। সঙ্গীকে নিয়ে অভিনয় করো। এবার দাম বদলাও।
+excuse|ইক্সকিউজ|ক্ষমা করা|verb|ɪkˈskjuːz|pardon|—|Please excuse my interruption.|কথায় বাধা দেওয়ার জন্য মাফ করবেন।
+ice-cream|আইসক্রিম|হিমায়িত মিষ্টান্ন|noun|ˌaɪs ˈkriːm|frozen dessert|—|The ice-cream melted quickly.|আইসক্রিমটি দ্রুত গলে গেল।
+buy|বাই|কেনা|verb|baɪ|purchase|sell|We buy snacks after class.|আমরা ক্লাসের পর নাশতা কিনি।
+Which amount answers the question about the ice-cream price?|Tk 20|Tk 15|Tk 35|Tk 50|ছবির বিক্রেতার দামের বুদ্‌বুদে বিশ টাকা আছে।
+The eight bubbles describe a visit to a bookshop.|False|ছবিতে আইসক্রিম কেনা হচ্ছে।
+How can the child attract attention politely?|শিশুটি কীভাবে ভদ্রভাবে দৃষ্টি আকর্ষণ করতে পারে?|The child can say “Excuse me.”|শিশুটি বিনয়ের সঙ্গে কথা শুরুর অনুমতি চাইতে পারে।
+I would like ___ an ice-cream.|to buy|buying|buys|would like-এর পর কাজ বোঝাতে to এবং মূল ক্রিয়া বসে।
+
+25|C · C1|A loaf, a tube or a jar?|বস্তুর ধরন আর পাত্র দুটোই সূত্র। bread সাধারণত অগণনীয় হলেও loaf গোনা যায়। দাঁত মাজার পেস্ট ও রং দুটোই tube-এ হতে পারে। দোকানের ধরন এলাকা অনুযায়ী বদলাতে পারে।|তালিকা বানাও। মুদি দোকানে a jar of honey, a dozen eggs, a box of chocolates, a tube of toothpaste। বেকারিতে a loaf of bread, half a kilo of cake। স্টেশনারিতে a sheet of poster paper, a can of paint, a notebook, a box of pencils। টিস্যু প্যাকেট বা রোল হতে পারে। অন্য গ্রহণযোগ্য জোড়া দেখাও।
+loaf|লোফ|একটি গোটা পাউরুটি|noun|ləʊf|unit of bread|—|I cut a loaf into slices.|আমি একটি পাউরুটি টুকরো করলাম।
+jar|জার|বয়াম|noun|dʒɑː|wide-mouthed container|—|She filled a jar with honey.|সে একটি বয়াম মধু দিয়ে ভরল।
+sheet|শিট|একটি সমতল পাতা|noun|ʃiːt|single piece|—|Use a sheet of white paper.|একটি সাদা কাগজ ব্যবহার করো।
+Which pair naturally goes together in C?|A tube of toothpaste|A loaf of paint|A dozen honey|A jar of poster paper|টুথপেস্ট সাধারণত টিউবে থাকে।
+The same quantity phrase can fit more than one item.|True|রং আর পেস্ট দুটির আগেই a tube of ব্যবহার করা যায়।
+Where would you normally buy a loaf of bread in C1?|C1-এ পাউরুটি কোন দোকানে রাখবে?|I would put it under the baker’s.|আমি বেকারির ঘরে রাখব।
+Two ___ of bread are on the shelf.|loaves|loafs|loaf|পাউরুটির ক্ষেত্রে loaf-এর বহুবচন loaves।
+
+26|D · Market role-play|Running a class market|দোকান সাজিয়ে ক্রেতা ও দোকানির ভূমিকা নাও। নুডলসের মডেলে প্যাকেটপ্রতি দাম আর মোট দাম আলাদা। নিচের নয়টি ছবির দাম বইয়ের অনুশীলনের জন্য। এগুলো বর্তমান বাজারদর নয়।|বইয়ের ছবি দেখে নয়টি পণ্যের জন্য দামের প্রশ্ন বানাও। একটি পেনসিল বক্স ও একটি পেনসিল সেটের দাম ১৮০ + ৯০ = ২৭০ টাকা। এবার বিস্কুট দুই প্যাকেট, এক ডজন ডিম, টুথপেস্ট, ক্যালকুলেটর, পাউরুটি, এক কেজি পেঁয়াজ ও আধা কেজি কেকের আলাদা রসিদ লেখো। মোট ৭৪৫ টাকা।
+packet|প্যাকিট|প্যাকেট|noun|ˈpækɪt|pack|—|One packet contains six biscuits.|এক প্যাকেটে ছয়টি বিস্কুট আছে।
+altogether|অলটুগেদার|সব মিলিয়ে|adverb|ˌɔːltəˈɡeðə|in total|separately|We spent sixty taka altogether.|আমরা সব মিলিয়ে ষাট টাকা খরচ করলাম।
+prices|প্রাইসিজ|দামগুলো|noun|ˈpraɪsɪz|costs|—|Compare the prices before buying.|কেনার আগে দামগুলো তুলনা করো।
+What do two packs of biscuits cost in the picture activity?|Tk 70|Tk 35|Tk 50|Tk 90|প্রতি প্যাকেট ৩৫ টাকা। দুটি প্যাকেট ৭০ টাকা।
+The picture gives the price of eggs per dozen.|True|একটি ডিমের বদলে এক ডজনের মূল্য দেওয়া আছে।
+What is the price of half a kilogram of cake in this activity?|এই কাজে আধা কেজি কেকের দাম কত?|It costs two hundred taka.|কেজি ৪০০ টাকা হলে অর্ধেকের দাম ২০০ টাকা।
+How much ___ these pencils?|are|is|does|these pencils বহুবচন। দাম জানতে are বসে।
+
+27|Language Focus · E|Choosing some or any|সাধারণ হ্যাঁ-বোধক বাক্যে some এবং না-বোধক বাক্য ও নিরপেক্ষ প্রশ্নে any চলে। তবে কিছু দেওয়ার প্রস্তাব বা বিনীত অনুরোধে প্রশ্নের মধ্যেও some হতে পারে। যেমন, Would you like some tea?|E-তে প্রথম প্রশ্নে any, দ্বিতীয় বাক্যে দুবার some, তৃতীয় প্রশ্নে any, চতুর্থ না-বোধক উত্তরে any এবং শেষ প্রশ্নে any বসাও। নিজের তালিকা থেকে একটি ইতিবাচক, একটি নেতিবাচক আর একটি প্রশ্নবোধক বাক্য বলো।
+some|সাম|কিছু|determiner|sʌm|an unspecified amount of|—|We bought some bananas.|আমরা কিছু কলা কিনেছি।
+any|এনি|কোনো|determiner|ˈeni|even one or a small amount of|—|Are there any oranges left?|কোনো কমলা কি বাকি আছে?
+flowers|ফ্লাওয়ার্‌জ|ফুলগুলো|noun|ˈflaʊəz|blooms|—|The flowers smell sweet.|ফুলগুলোর সুগন্ধ আছে।
+Which word normally fits a neutral question about available eggs?|Any|Much|A|Every|ডিম আছে কি না নিরপেক্ষভাবে জিজ্ঞেস করলে any eggs বলা যায়।
+Some is impossible in a polite request.|False|বিনীতভাবে কিছু চাইলে প্রশ্নেও some ব্যবহার করা যায়।
+How can you offer someone milk?|কাউকে দুধ খেতে কীভাবে বলবে?|Would you like some milk?|আপনি কি একটু দুধ নেবেন?
+We have not got ___ sugar left.|any|many|a|না-বোধক বাক্যে অনির্দিষ্ট পরিমাণ চিনি বোঝাতে any sugar হয়।
