@@ -1,0 +1,19 @@
+কবিতায় জোর ও স্বরের ওঠানামা চেনা, একই শব্দের নানা অর্থ প্রসঙ্গ থেকে বোঝা এবং নিজস্ব বাক্যে ব্যবহার করা।|ছবিতে পরপর দুটি হাতির দিকে তাকাও। সামনের হাতির কোন অংশের কাছে পেছনের হাতির শুঁড়?|দুটি শব্দের জন্য কবিতার অর্থ এবং ছবির আরও দুটি করে অর্থের ছক লেখো।|trunk — হাতির শুঁড়, বড় বাক্স, গাছের গুঁড়ি। ring — প্রদর্শনীর বৃত্তাকার স্থান, ফোনের ধ্বনি বা বেজে ওঠা, আংটি।
+19|A · Listening and reading · A1|An elephant procession|Leonore M Link-এর সংক্ষিপ্ত কবিতায় হাতিদের সারিবদ্ধ চলা দেখে মানুষের হাত ধরার কথা মনে পড়ে। শুরুতে মজার তুলনা, মাঝখানে সার্কাসের দৃশ্য, শেষে প্রথম ভাবনাটির পুনরাবৃত্তি আছে। trails, tails ও fails-এর শেষ ধ্বনি মিলিয়ে শোনো।|বই খুলে প্রথমে দলবদ্ধভাবে, তারপর জোড়ায় ও একা আবৃত্তি করো। জোর দিতে হবে এমন শব্দ পেন্সিলে চিহ্নিত করো। বিরতি আর স্বর মিলিয়ে সঙ্গীকে একটি পরামর্শ দাও। মূল রেকর্ডিং যাচাই হয়নি।
+trails|ট্রেইল্‌জ|চলার সরু পথ|noun|treɪlz|paths|—|We followed the woodland trails.|আমরা বনের সরু পথ ধরে চললাম।
+tails|টেইল্‌জ|লেজগুলো|noun|teɪlz|animals’ rear appendages|—|The cows moved their tails.|গরুগুলো লেজ নাড়ল।
+handy|হ্যান্ডি|কাজে লাগে এমন|adjective|ˈhændi|useful|useless|A small torch is handy at night.|রাতে ছোট টর্চ কাজে লাগে।
+circus|সার্কাস|কসরতের প্রদর্শনী|noun|ˈsɜːkəs|travelling show|—|We saw acrobats at the circus.|আমরা সার্কাসে কসরতশিল্পীদের দেখলাম।
+What makes the title playful?|Elephants link up without human hands|The animals are asleep|The path is empty|Children are painting|শুঁড় ও লেজের সংযোগকে মানুষের হাত ধরার সঙ্গে তুলনা করা হয়েছে।
+The last part returns to an earlier idea.|True|শেষে হাত ধরার তুলনাটি আবার আসে।
+Which two body parts help the elephants stay linked?|কোন দুটি অঙ্গ দিয়ে তারা সংযুক্ত থাকে?|One elephant uses its trunk to hold another’s tail.|একটি হাতি শুঁড় দিয়ে অন্যটির লেজ ধরে।
+The elephants ___ together along a path.|walk|walks|walking|elephants বহুবচন, তাই simple present-এ walk।
+
+20|A2 · A3 · A4|One word, several pictures|শুধু অভিধানের প্রথম অর্থ নিলে ভুল হতে পারে। প্রাণীর প্রসঙ্গে trunk শুঁড়। ভ্রমণের বাক্স বা গাছের কাণ্ড বোঝাতেও একই বানান থাকে। ring কখনো নাম, কখনো ক্রিয়া।|বাম ওপরের ফোন ও নিচের আংটির সঙ্গে ring মেলাও। ডান ওপরের বাক্স ও নিচের গাছের সঙ্গে trunk মেলাও। দুই শব্দ দিয়ে অন্তত চারটি বাক্য বানাও। যেমন, I heard the phone ring. She kept the ring in a trunk.
+trunk|ট্রাঙ্ক|হাতির শুঁড়|noun|trʌŋk|elephant’s long nose|—|The elephant lifted a leaf with its trunk.|হাতিটি শুঁড় দিয়ে একটি পাতা তুলল।
+ring|রিং|বৃত্তাকার প্রদর্শনস্থল|noun|rɪŋ|arena|—|The performers entered the circus ring.|শিল্পীরা সার্কাসের বৃত্তাকার মঞ্চে ঢুকলেন।
+audience|অডিয়েন্স|দর্শকসমষ্টি|noun|ˈɔːdiəns|spectators|—|The audience clapped loudly.|দর্শকেরা জোরে হাততালি দিলেন।
+Which pair of pictures illustrates two meanings of trunk?|A box and a tree|A phone and a ring|A box and a phone|A tree and a ring|একই শব্দে বড় বাক্স এবং গাছের কাণ্ড বোঝানো যায়।
+Ring always means a piece of jewellery.|False|সার্কাসের জায়গা বা ফোনের ধ্বনিও বোঝায়।
+How can you tell what trunk means in a sentence?|বাক্যে trunk-এর অর্থ কীভাবে বুঝবে?|Look for clues such as branches, luggage or an elephant.|ডালপালা, মালপত্র বা হাতির মতো সূত্র দেখো।
+In “The bells ring at noon”, ring is a ___.|verb|noun|pronoun|এখানে ring বেজে ওঠা বোঝায়। তাই এটি ক্রিয়া।
