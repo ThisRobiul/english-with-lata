@@ -1,0 +1,18 @@
+কবিতায় তুলনা ও কল্পচিত্র চেনা, অন্ত্যমিল শোনা এবং আবৃত্তিতে অর্থ অনুযায়ী বিরতি দেওয়া।|জল আর আকাশে ভেসে চলা দুটি জিনিসের নাম বলো। দুটির গতি বোঝাতে একই ক্রিয়া ব্যবহার করতে পারবে?|দুই স্তবকে মানুষের তৈরি বস্তু, প্রকৃতির দৃশ্য এবং কবির পছন্দ তিন কলামে লেখো।|প্রথম স্তবকে নৌকা ও জাহাজের তুলনায় মেঘ। দ্বিতীয় স্তবকে নদীর সেতুর তুলনায় রংধনু। দুই ক্ষেত্রেই কবির কাছে প্রকৃতির দৃশ্য বেশি সুন্দর।
+52|A · Listening and recitation · Stanza 1|Water and sky|Christina Georgina Rossetti প্রথমে নদী আর সমুদ্রের পরিচিত দৃশ্য আনেন। তারপর জলের যানবাহনের চলার ক্রিয়াটি আকাশের মেঘের জন্যও ব্যবহার করেন। এতে মেঘ যেন জাহাজের মতো ভেসে যায়। these কোন দুটি বস্তুকে বোঝায় খুঁজে দেখো।|বইয়ে প্রথম চার লাইন পড়ো। boats, ships ও clouds-এ জোর দাও। seas ও these-এর শেষ ধ্বনি মিলিয়ে শোনো। শিক্ষক পড়ে দিলে বিরতির জায়গা চিহ্নিত করো। মূল অডিও যাচাই হয়নি।
+sail|সেইল|ভেসে চলা|verb|seɪl|glide|—|White clouds sail above the town.|সাদা মেঘ শহরের ওপর দিয়ে ভেসে চলে।
+across|অ্যাক্রস|এক পাশ থেকে অন্য পাশে|preposition|əˈkrɒs|from side to side of|—|A bird flew across the lake.|একটি পাখি হ্রদের এক পাশ থেকে অন্য পাশে উড়ে গেল।
+prettier|প্রিটিয়ার|বেশি সুন্দর|adjective|ˈprɪtiə|more beautiful|less attractive|The garden looks prettier in spring.|বসন্তে বাগানটি আরও সুন্দর দেখায়।
+What moves like a vessel in the sky in the first stanza?|Clouds|Trees|Bridges|Houses|নৌযানের চলার ক্রিয়াটি মেঘের ক্ষেত্রেও ব্যবহৃত হয়েছে।
+The speaker prefers the ships to the clouds.|False|কবির দৃষ্টিতে মেঘ আরও সুন্দর।
+Why use the same verb for boats and clouds?|নৌকা আর মেঘের জন্য একই ক্রিয়া কেন?|It helps us imagine the clouds gliding like boats.|এতে নৌকার মতো মেঘের ভেসে চলা কল্পনা করা যায়।
+The clouds look prettier ___ the ships.|than|then|as|দুটি বিষয়ের তুলনায় comparative adjective-এর পরে than হয়।
+
+52|A · Stanza 2 · A1|A bridge of colour|দ্বিতীয় স্তবকে নদীর সেতু দেখে কবি আকাশের বাঁকানো রঙিন রেখাটি কল্পনা করেন। গাছের চেয়েও উঁচু সেই দৃশ্যকে মাটি থেকে আকাশের পথ বলা হয়েছে। এখানে bridges একবার সেতুগুলো বোঝায়, আরেকবার সংযোগ তৈরি করার কাজ বোঝায়।|A1-এর উত্তরে শুধু বস্তুটির নাম নয়, আকার ও অবস্থান থেকে দুটি সূত্র দাও। please, trees ও these-এর মিল শুনে পড়ো। নিজের তুলনা লেখো — The rainbow looks like a colourful arch.
+bridges|ব্রিজিজ|সেতুগুলো|noun|ˈbrɪdʒɪz|crossings|—|Two bridges cross the river.|নদীর ওপর দুটি সেতু আছে।
+bow|বো|ধনুকের মতো বাঁক|noun|bəʊ|arc|—|A bright bow appeared in the sky.|আকাশে উজ্জ্বল একটি বাঁক দেখা গেল।
+overtops|ওভারটপ্‌স|উচ্চতায় ছাড়িয়ে যায়|verb|ˌəʊvəˈtɒps|rises above|—|The tower overtops the trees.|মিনারটি গাছগুলোর চেয়েও উঁচু।
+What does the curved shape in the sky suggest in A1?|A rainbow|A stone road|A ship|A tall tree|বাঁকানো আকৃতি ও আকাশের অবস্থান রংধনুর সূত্র।
+The path to the sky is an imagined picture.|True|কবি রংধনুকে পথের সঙ্গে তুলনা করেছেন।
+Which two clues point to a rainbow?|কোন দুটি সূত্র রংধনুর দিকে ইঙ্গিত করে?|It curves across the sky and rises above the trees.|এটি আকাশে বাঁকা হয়ে দেখা যায় এবং গাছের ওপর উঠে যায়।
+In “The arch bridges the gap”, bridges is a ___.|verb|noun|adjective|এখানে bridges দুই পাশকে যুক্ত করার কাজ বোঝায়।

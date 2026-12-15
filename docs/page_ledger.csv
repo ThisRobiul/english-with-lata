@@ -55,7 +55,7 @@ C06_EFT,53,48,True,body candidate,90,20,extracted,section source reviewed
 C06_EFT,54,49,True,body candidate,88,36,extracted,section source reviewed
 C06_EFT,55,50,True,body candidate,82,33,extracted,section source reviewed
 C06_EFT,56,51,True,body candidate,93,29,extracted,section source reviewed
-C06_EFT,57,52,True,body candidate,79,26,extracted,pending
+C06_EFT,57,52,True,body candidate,79,26,extracted,section source reviewed
 C06_EFT,58,53,False,body candidate,91,35,extracted,pending
 C06_EFT,59,54,True,body candidate,69,20,review,pending
 C06_EFT,60,55,True,body candidate,73,21,review,pending
