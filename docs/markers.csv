@@ -1,0 +1,1868 @@
+book,pdf,ocr_line,marker,confidence,state
+C06_EFT,7,10,B.,95,candidate only
+C06_EFT,7,19,B1.,94,candidate only
+C06_EFT,8,2,B2.,96,candidate only
+C06_EFT,8,9,B3.,95,candidate only
+C06_EFT,8,11,B4.,96,candidate only
+C06_EFT,8,27,C1.,95,candidate only
+C06_EFT,9,1,Lesson 2,86,candidate only
+C06_EFT,9,6,A.,97,candidate only
+C06_EFT,10,27,A2.,84,candidate only
+C06_EFT,11,2,B.,96,candidate only
+C06_EFT,11,25,B2.,95,candidate only
+C06_EFT,11,32,B3.,95,candidate only
+C06_EFT,12,6,A.,86,candidate only
+C06_EFT,12,23,A2.,95,candidate only
+C06_EFT,13,2,A3.,96,candidate only
+C06_EFT,13,14,A4.,96,candidate only
+C06_EFT,14,11,A.,88,candidate only
+C06_EFT,15,19,A2.,92,candidate only
+C06_EFT,16,4,A3.,78,candidate only
+C06_EFT,17,2,A4.,94,candidate only
+C06_EFT,17,15,B.,96,candidate only
+C06_EFT,18,9,A.,96,candidate only
+C06_EFT,19,14,B.,94,candidate only
+C06_EFT,20,9,B1.,94,candidate only
+C06_EFT,20,16,B2.,96,candidate only
+C06_EFT,21,15,B3.,95,candidate only
+C06_EFT,22,1,Lesson 6,94,candidate only
+C06_EFT,22,5,A.,89,candidate only
+C06_EFT,23,7,A2.,96,candidate only
+C06_EFT,23,10,A3.,86,candidate only
+C06_EFT,23,18,A4.,93,candidate only
+C06_EFT,24,2,Lesson 7,61,candidate only
+C06_EFT,24,7,A.,76,candidate only
+C06_EFT,25,2,A2.,95,candidate only
+C06_EFT,25,14,A3.,96,candidate only
+C06_EFT,25,15,A4.,90,candidate only
+C06_EFT,26,1,Lesson 8,82,candidate only
+C06_EFT,26,7,A.,95,candidate only
+C06_EFT,28,2,B.,92,candidate only
+C06_EFT,29,2,B1.,85,candidate only
+C06_EFT,29,10,B2.,96,candidate only
+C06_EFT,30,21,C1.,93,candidate only
+C06_EFT,31,2,D.,96,candidate only
+C06_EFT,32,12,E.,92,candidate only
+C06_EFT,33,7,A.,92,candidate only
+C06_EFT,34,2,B.,95,candidate only
+C06_EFT,35,2,D.,96,candidate only
+C06_EFT,35,13,E.,87,candidate only
+C06_EFT,37,2,F.,92,candidate only
+C06_EFT,37,14,F1.,91,candidate only
+C06_EFT,37,15,F2.,95,candidate only
+C06_EFT,37,18,F3.,95,candidate only
+C06_EFT,37,20,G.,96,candidate only
+C06_EFT,38,8,A.,90,candidate only
+C06_EFT,39,2,B.,88,candidate only
+C06_EFT,39,20,B1.,93,candidate only
+C06_EFT,39,23,B2.,95,candidate only
+C06_EFT,40,9,D.,92,candidate only
+C06_EFT,40,16,D1.,95,candidate only
+C06_EFT,40,27,E.,96,candidate only
+C06_EFT,41,27,E2.,96,candidate only
+C06_EFT,42,7,A.,85,candidate only
+C06_EFT,43,6,A2.,91,candidate only
+C06_EFT,43,16,A3.,95,candidate only
+C06_EFT,43,22,A4.,94,candidate only
+C06_EFT,44,1,Lesson 12,92,candidate only
+C06_EFT,44,6,A.,95,candidate only
+C06_EFT,44,16,B.,95,candidate only
+C06_EFT,45,28,B1.,93,candidate only
+C06_EFT,46,7,B2.,95,candidate only
+C06_EFT,46,13,C.,93,candidate only
+C06_EFT,46,25,D.,94,candidate only
+C06_EFT,47,1,Lesson 13,79,candidate only
+C06_EFT,47,7,A.,97,candidate only
+C06_EFT,48,6,A1.,88,candidate only
+C06_EFT,48,8,A2.,95,candidate only
+C06_EFT,48,13,A3.,96,candidate only
+C06_EFT,48,15,B.,94,candidate only
+C06_EFT,50,2,C.,94,candidate only
+C06_EFT,50,12,D.,92,candidate only
+C06_EFT,50,20,E.,94,candidate only
+C06_EFT,50,22,F.,95,candidate only
+C06_EFT,51,7,A.,79,candidate only
+C06_EFT,53,2,A2.,95,candidate only
+C06_EFT,53,6,A3.,89,candidate only
+C06_EFT,53,17,B.,86,candidate only
+C06_EFT,54,8,A.,76,candidate only
+C06_EFT,55,15,A2.,96,candidate only
+C06_EFT,55,23,B.,72,candidate only
+C06_EFT,56,23,B2.,96,candidate only
+C06_EFT,57,2,Lesson 16,87,candidate only
+C06_EFT,57,7,A.,89,candidate only
+C06_EFT,58,1,Lesson 17,91,candidate only
+C06_EFT,58,9,A.,95,candidate only
+C06_EFT,59,5,A2.,85,candidate only
+C06_EFT,60,2,A3.,93,candidate only
+C06_EFT,61,6,A.,91,candidate only
+C06_EFT,62,17,B.,94,candidate only
+C06_EFT,63,18,B1.,95,candidate only
+C06_EFT,64,11,C.,96,candidate only
+C06_EFT,65,1,Lesson 19,82,candidate only
+C06_EFT,65,5,A.,80,candidate only
+C06_EFT,65,12,B.,83,candidate only
+C06_EFT,66,3,Lesson 20,95,candidate only
+C06_EFT,66,9,A.,94,candidate only
+C06_EFT,66,23,B.,95,candidate only
+C06_EFT,67,21,B2.,96,candidate only
+C06_EFT,67,23,B3.,93,candidate only
+C06_EFT,68,5,A.,90,candidate only
+C06_EFT,68,8,B.,96,candidate only
+C06_EFT,68,17,C.,89,candidate only
+C06_EFT,69,6,A.,0,candidate only
+C06_EFT,69,9,C2.,94,candidate only
+C06_EFT,69,16,D.,94,candidate only
+C06_EFT,69,31,E.,95,candidate only
+C06_EFT,70,1,Lesson 22,91,candidate only
+C06_EFT,70,5,A.,96,candidate only
+C06_EFT,72,2,A2.,96,candidate only
+C06_EFT,72,9,B.,96,candidate only
+C06_EFT,72,29,C.,95,candidate only
+C06_EFT,73,1,Lesson 23,91,candidate only
+C06_EFT,73,6,A.,96,candidate only
+C06_EFT,73,9,B.,96,candidate only
+C06_EFT,74,25,B1.,94,candidate only
+C06_EFT,75,2,B2.,96,candidate only
+C06_EFT,75,6,B3.,92,candidate only
+C06_EFT,75,8,C.,96,candidate only
+C06_EFT,76,1,Lesson 24,92,candidate only
+C06_EFT,76,6,A.,96,candidate only
+C06_EFT,76,15,B.,96,candidate only
+C06_EFT,77,2,B1.,95,candidate only
+C06_EFT,78,14,D.,95,candidate only
+C06_EFT,79,13,E.,96,candidate only
+C06_EFT,80,1,Lesson 25,92,candidate only
+C06_EFT,80,6,A.,96,candidate only
+C06_EFT,81,26,B.,96,candidate only
+C06_EFT,82,24,B2.,96,candidate only
+C06_EFT,83,5,A.,93,candidate only
+C06_EFT,83,13,B.,96,candidate only
+C06_EFT,84,28,B.,91,candidate only
+C06_EFT,85,2,C2.,93,candidate only
+C06_EFT,85,13,D.,93,candidate only
+C06_EFT,87,9,D1.,93,candidate only
+C06_EFT,87,10,E.,96,candidate only
+C06_EFT,88,1,Lesson 27,92,candidate only
+C06_EFT,88,6,A.,85,candidate only
+C06_EFT,88,23,A1.,96,candidate only
+C06_EFT,89,6,A.,91,candidate only
+C06_EFT,90,2,A2.,90,candidate only
+C06_EFT,90,18,A3.,95,candidate only
+C06_EFT,91,5,A.,82,candidate only
+C06_EFT,92,2,B.,92,candidate only
+C06_EFT,92,13,B1.,90,candidate only
+C06_EFT,93,7,A.,80,candidate only
+C06_EFT,94,4,A2.,93,candidate only
+C06_EFT,94,11,A3.,95,candidate only
+C06_EFT,95,1,Lesson 31,87,candidate only
+C06_EFT,95,5,A.,88,candidate only
+C06_EFT,95,15,A2.,82,candidate only
+C06_EFT,95,19,A3.,96,candidate only
+C06_EFT,96,2,B.,88,candidate only
+C06_EFT,96,7,B1.,95,candidate only
+C06_EFT,96,16,B2.,95,candidate only
+C06_EFT,97,7,A.,87,candidate only
+C06_EFT,98,5,A2.,96,candidate only
+C06_EFT,98,9,A3.,95,candidate only
+C06_EFT,98,11,B.,92,candidate only
+C06_EFT,98,29,B1.,96,candidate only
+C06_EFT,98,34,B2.,96,candidate only
+C06_EFT,99,1,Lesson 33,82,candidate only
+C06_EFT,99,7,A.,87,candidate only
+C06_EFT,105,2,A2.,92,candidate only
+C06_EFT,105,9,A3.,94,candidate only
+C06_EFT,105,21,A4.,95,candidate only
+C06_EFT,105,29,A5.,90,candidate only
+C06_GC,6,4,Lesson 1,96,candidate only
+C06_GC,6,5,A.,88,candidate only
+C06_GC,6,21,B.,96,candidate only
+C06_GC,7,14,C.,96,candidate only
+C06_GC,8,20,D.,96,candidate only
+C06_GC,9,2,E.,96,candidate only
+C06_GC,9,6,F.,95,candidate only
+C06_GC,9,8,Lesson 2,95,candidate only
+C06_GC,9,9,A.,89,candidate only
+C06_GC,10,15,B.,96,candidate only
+C06_GC,10,26,C.,96,candidate only
+C06_GC,11,14,D.,96,candidate only
+C06_GC,12,9,Lesson 3,97,candidate only
+C06_GC,12,10,A.,96,candidate only
+C06_GC,13,16,B.,80,candidate only
+C06_GC,14,8,Lesson 4,96,candidate only
+C06_GC,14,9,A.,93,candidate only
+C06_GC,15,2,B.,95,candidate only
+C06_GC,15,13,C.,95,candidate only
+C06_GC,16,15,Lesson 5,97,candidate only
+C06_GC,16,16,A.,92,candidate only
+C06_GC,20,3,Lesson 6,96,candidate only
+C06_GC,20,4,A.,93,candidate only
+C06_GC,24,8,Lesson 7,96,candidate only
+C06_GC,24,9,A.,95,candidate only
+C06_GC,24,22,B.,96,candidate only
+C06_GC,25,21,C.,96,candidate only
+C06_GC,26,13,D.,96,candidate only
+C06_GC,27,2,F.,96,candidate only
+C06_GC,27,6,Lesson 8,97,candidate only
+C06_GC,27,7,A.,91,candidate only
+C06_GC,27,16,B.,96,candidate only
+C06_GC,28,2,C.,96,candidate only
+C06_GC,28,8,I.,90,candidate only
+C06_GC,29,2,D.,96,candidate only
+C06_GC,29,10,Lesson 9,93,candidate only
+C06_GC,29,11,A.,92,candidate only
+C06_GC,30,2,B.,96,candidate only
+C06_GC,30,4,C.,94,candidate only
+C06_GC,30,11,D.,96,candidate only
+C06_GC,31,2,Lesson 1,96,candidate only
+C06_GC,31,3,A.,90,candidate only
+C06_GC,31,17,B.,96,candidate only
+C06_GC,32,6,C.,93,candidate only
+C06_GC,32,10,Lesson 2,96,candidate only
+C06_GC,32,11,A.,91,candidate only
+C06_GC,32,19,B.,96,candidate only
+C06_GC,33,7,C.,96,candidate only
+C06_GC,33,15,D.,95,candidate only
+C06_GC,34,10,E.,96,candidate only
+C06_GC,34,13,F.,94,candidate only
+C06_GC,34,21,G.,96,candidate only
+C06_GC,35,2,Lesson 3,97,candidate only
+C06_GC,35,14,B.,96,candidate only
+C06_GC,36,2,C.,96,candidate only
+C06_GC,36,5,D.,96,candidate only
+C06_GC,36,11,E.,96,candidate only
+C06_GC,37,2,Lesson 4,97,candidate only
+C06_GC,37,3,A.,94,candidate only
+C06_GC,37,18,B.,82,candidate only
+C06_GC,38,2,C.,96,candidate only
+C06_GC,38,9,D.,96,candidate only
+C06_GC,38,11,Lesson 5,96,candidate only
+C06_GC,38,12,A.,96,candidate only
+C06_GC,39,2,B.,96,candidate only
+C06_GC,39,14,C.,96,candidate only
+C06_GC,39,17,D.,96,candidate only
+C06_GC,39,20,Lesson 6,97,candidate only
+C06_GC,39,21,A.,97,candidate only
+C06_GC,40,14,B.,96,candidate only
+C06_GC,41,19,C.,96,candidate only
+C06_GC,41,21,D.,96,candidate only
+C06_GC,42,2,E.,96,candidate only
+C06_GC,42,16,Lesson 7,96,candidate only
+C06_GC,42,17,A.,95,candidate only
+C06_GC,43,7,B.,96,candidate only
+C06_GC,43,19,C.,96,candidate only
+C06_GC,43,27,D.,96,candidate only
+C06_GC,44,2,Lesson 8,96,candidate only
+C06_GC,44,3,A.,93,candidate only
+C06_GC,44,15,B.,96,candidate only
+C06_GC,44,22,C.,96,candidate only
+C06_GC,44,28,D.,95,candidate only
+C06_GC,45,4,A.,95,candidate only
+C06_GC,47,2,B.,96,candidate only
+C06_GC,47,12,C.,95,candidate only
+C06_GC,48,2,D.,96,candidate only
+C06_GC,48,17,E.,95,candidate only
+C06_GC,48,24,F.,96,candidate only
+C06_GC,49,12,G.,96,candidate only
+C06_GC,50,5,H.,96,candidate only
+C06_GC,52,20,Activity 1,96,candidate only
+C06_GC,53,8,Activity 2,96,candidate only
+C06_GC,53,25,Activity 3,96,candidate only
+C06_GC,54,17,Activity 4,95,candidate only
+C06_GC,55,4,Lesson 1,94,candidate only
+C06_GC,57,2,Activity 1,96,candidate only
+C06_GC,57,12,Activity 2,97,candidate only
+C06_GC,58,9,Activity 3,95,candidate only
+C06_GC,59,2,Lesson 2,93,candidate only
+C06_GC,60,2,Activity 1,96,candidate only
+C06_GC,60,12,Activity 2,97,candidate only
+C06_GC,62,1,Lesson 1,97,candidate only
+C06_GC,62,11,Activity 1,95,candidate only
+C06_GC,63,11,Activity 2,97,candidate only
+C06_GC,64,2,Lesson 2,96,candidate only
+C06_GC,65,2,Activity 3,96,candidate only
+C06_GC,65,12,Lesson 3,97,candidate only
+C06_GC,66,7,Activity 1,96,candidate only
+C06_GC,66,14,Activity 2,97,candidate only
+C06_GC,67,2,Lesson 4,94,candidate only
+C06_GC,68,2,Activity 1,95,candidate only
+C06_GC,68,18,Activity 2,97,candidate only
+C06_GC,69,2,Lesson 5,96,candidate only
+C06_GC,70,2,Activity 1,96,candidate only
+C06_GC,70,11,Activity 2,97,candidate only
+C06_GC,70,17,Activity 3,96,candidate only
+C06_GC,71,2,Lesson 6,94,candidate only
+C06_GC,72,15,Activity 1,97,candidate only
+C06_GC,74,2,Activity 1,95,candidate only
+C06_GC,75,2,Activity 2,97,candidate only
+C06_GC,75,17,Activity 3,96,candidate only
+C06_GC,76,5,Activity 4,97,candidate only
+C06_GC,83,11,Activity 1,95,candidate only
+C06_GC,85,2,Activity 2,97,candidate only
+C06_GC,85,12,Activity 3,97,candidate only
+C06_GC,102,2,Activity 1,96,candidate only
+C06_GC,102,11,Activity 2,97,candidate only
+C06_GC,102,20,Activity 3,96,candidate only
+C06_GC,103,2,Activity 4,96,candidate only
+C06_GC,103,11,Activity 5,96,candidate only
+C06_GC,105,2,Activity 6,97,candidate only
+C06_GC,106,18,Activity 7,96,candidate only
+C07_EFT,7,2,Lesson 1,96,candidate only
+C07_EFT,7,3,A.,92,candidate only
+C07_EFT,7,25,B.,96,candidate only
+C07_EFT,7,28,C.,87,candidate only
+C07_EFT,8,2,Lesson 2,94,candidate only
+C07_EFT,8,3,A.,87,candidate only
+C07_EFT,8,12,B.,96,candidate only
+C07_EFT,8,23,C.,87,candidate only
+C07_EFT,9,2,Lesson 3,95,candidate only
+C07_EFT,9,4,A.,55,candidate only
+C07_EFT,9,24,B.,90,candidate only
+C07_EFT,10,2,C.,92,candidate only
+C07_EFT,10,19,D.,95,candidate only
+C07_EFT,10,23,Lesson 4,96,candidate only
+C07_EFT,11,7,B.,96,candidate only
+C07_EFT,11,17,C.,90,candidate only
+C07_EFT,12,2,Lesson 5,96,candidate only
+C07_EFT,12,3,A.,88,candidate only
+C07_EFT,12,18,B.,95,candidate only
+C07_EFT,13,15,Lesson 6,96,candidate only
+C07_EFT,13,16,A.,84,candidate only
+C07_EFT,13,18,B.,95,candidate only
+C07_EFT,14,6,Lesson 7,95,candidate only
+C07_EFT,14,7,A.,95,candidate only
+C07_EFT,14,18,B.,96,candidate only
+C07_EFT,16,2,Lesson 1,96,candidate only
+C07_EFT,16,3,A.,96,candidate only
+C07_EFT,17,2,B.,87,candidate only
+C07_EFT,18,5,D.,96,candidate only
+C07_EFT,18,15,E.,96,candidate only
+C07_EFT,18,17,F.,94,candidate only
+C07_EFT,18,26,Lesson 2,86,candidate only
+C07_EFT,18,29,A.,40,candidate only
+C07_EFT,19,10,B.,96,candidate only
+C07_EFT,19,12,C.,94,candidate only
+C07_EFT,20,8,D.,95,candidate only
+C07_EFT,20,19,E.,96,candidate only
+C07_EFT,20,25,F.,91,candidate only
+C07_EFT,22,2,Lesson 1,94,candidate only
+C07_EFT,22,5,A.,83,candidate only
+C07_EFT,22,9,B.,76,candidate only
+C07_EFT,23,22,E.,96,candidate only
+C07_EFT,23,28,F.,93,candidate only
+C07_EFT,24,2,Lesson 2,95,candidate only
+C07_EFT,24,4,A.,91,candidate only
+C07_EFT,24,22,B.,91,candidate only
+C07_EFT,25,7,C.,81,candidate only
+C07_EFT,25,13,D.,88,candidate only
+C07_EFT,25,19,E.,94,candidate only
+C07_EFT,26,2,Lesson 3,95,candidate only
+C07_EFT,26,29,B.,85,candidate only
+C07_EFT,27,17,C.,91,candidate only
+C07_EFT,27,23,D.,95,candidate only
+C07_EFT,28,2,Lesson 4,96,candidate only
+C07_EFT,28,4,A.,94,candidate only
+C07_EFT,28,9,B.,65,candidate only
+C07_EFT,30,2,Lesson 5,97,candidate only
+C07_EFT,30,26,B.,87,candidate only
+C07_EFT,30,36,C.,93,candidate only
+C07_EFT,32,2,Lesson 1,97,candidate only
+C07_EFT,32,4,A.,89,candidate only
+C07_EFT,32,11,B.,90,candidate only
+C07_EFT,33,17,Lesson 2,97,candidate only
+C07_EFT,33,20,A.,86,candidate only
+C07_EFT,34,14,B.,95,candidate only
+C07_EFT,34,24,D.,95,candidate only
+C07_EFT,34,25,E.,96,candidate only
+C07_EFT,35,15,Lesson 3,97,candidate only
+C07_EFT,38,20,A.,96,candidate only
+C07_EFT,38,28,B.,95,candidate only
+C07_EFT,39,7,C.,91,candidate only
+C07_EFT,39,18,Lesson 4,97,candidate only
+C07_EFT,39,19,A.,88,candidate only
+C07_EFT,40,18,B.,96,candidate only
+C07_EFT,40,22,C.,88,candidate only
+C07_EFT,40,32,D.,95,candidate only
+C07_EFT,41,2,Lesson 5,97,candidate only
+C07_EFT,41,4,A.,88,candidate only
+C07_EFT,41,16,B.,96,candidate only
+C07_EFT,42,16,Lesson 6,97,candidate only
+C07_EFT,43,20,B.,86,candidate only
+C07_EFT,43,32,D.,88,candidate only
+C07_EFT,44,2,Lesson 7,96,candidate only
+C07_EFT,44,3,A.,89,candidate only
+C07_EFT,44,10,B.,92,candidate only
+C07_EFT,44,12,C.,79,candidate only
+C07_EFT,45,2,D.,92,candidate only
+C07_EFT,45,8,E.,94,candidate only
+C07_EFT,45,17,F.,96,candidate only
+C07_EFT,45,19,Lesson 8,97,candidate only
+C07_EFT,46,11,B.,96,candidate only
+C07_EFT,47,13,C.,90,candidate only
+C07_EFT,47,20,Lesson 9,96,candidate only
+C07_EFT,47,21,A.,94,candidate only
+C07_EFT,48,6,B.,94,candidate only
+C07_EFT,48,7,Lesson 10,97,candidate only
+C07_EFT,48,8,A.,94,candidate only
+C07_EFT,48,12,B.,96,candidate only
+C07_EFT,49,25,Lesson 11,85,candidate only
+C07_EFT,49,28,A.,82,candidate only
+C07_EFT,50,2,B.,74,candidate only
+C07_EFT,50,21,C.,93,candidate only
+C07_EFT,50,24,D.,94,candidate only
+C07_EFT,51,2,E.,87,candidate only
+C07_EFT,51,9,F.,96,candidate only
+C07_EFT,51,12,Lesson 12,96,candidate only
+C07_EFT,52,31,B.,96,candidate only
+C07_EFT,54,2,Lesson 1,95,candidate only
+C07_EFT,54,3,A.,87,candidate only
+C07_EFT,54,7,B.,93,candidate only
+C07_EFT,54,23,C.,76,candidate only
+C07_EFT,55,10,D.,95,candidate only
+C07_EFT,55,15,E.,96,candidate only
+C07_EFT,55,22,Lesson 2,94,candidate only
+C07_EFT,55,23,A.,87,candidate only
+C07_EFT,55,28,B.,91,candidate only
+C07_EFT,56,27,Lesson 3,97,candidate only
+C07_EFT,56,30,A.,96,candidate only
+C07_EFT,56,33,B.,96,candidate only
+C07_EFT,58,2,D.,96,candidate only
+C07_EFT,58,8,E.,95,candidate only
+C07_EFT,58,12,F.,96,candidate only
+C07_EFT,58,14,Lesson 4,96,candidate only
+C07_EFT,59,8,B.,91,candidate only
+C07_EFT,59,17,C.,78,candidate only
+C07_EFT,61,2,Lesson 1,95,candidate only
+C07_EFT,61,3,A.,72,candidate only
+C07_EFT,61,20,B.,89,candidate only
+C07_EFT,61,26,C.,93,candidate only
+C07_EFT,61,28,D.,88,candidate only
+C07_EFT,62,2,Lesson 2,96,candidate only
+C07_EFT,62,4,A.,96,candidate only
+C07_EFT,62,21,B.,96,candidate only
+C07_EFT,62,22,C.,91,candidate only
+C07_EFT,63,2,Lesson 3,96,candidate only
+C07_EFT,63,15,B.,96,candidate only
+C07_EFT,64,2,C.,89,candidate only
+C07_EFT,64,17,E.,85,candidate only
+C07_EFT,64,22,Lesson 4,96,candidate only
+C07_EFT,64,23,A.,89,candidate only
+C07_EFT,64,26,B.,85,candidate only
+C07_EFT,65,27,C.,92,candidate only
+C07_EFT,66,2,Lesson 5,97,candidate only
+C07_EFT,66,14,B.,95,candidate only
+C07_EFT,67,2,Lesson 6,96,candidate only
+C07_EFT,67,5,A.,89,candidate only
+C07_EFT,67,23,B.,96,candidate only
+C07_EFT,68,2,C.,93,candidate only
+C07_EFT,68,5,E.,90,candidate only
+C07_EFT,68,8,F.,94,candidate only
+C07_EFT,68,10,Lesson 7,96,candidate only
+C07_EFT,69,9,C.,81,candidate only
+C07_EFT,70,2,E.,95,candidate only
+C07_EFT,70,5,Lesson 8,96,candidate only
+C07_EFT,70,7,A.,88,candidate only
+C07_EFT,70,17,B.,94,candidate only
+C07_EFT,71,14,C.,88,candidate only
+C07_EFT,71,16,D.,95,candidate only
+C07_EFT,72,2,Lesson 9,97,candidate only
+C07_EFT,72,30,B.,90,candidate only
+C07_EFT,72,32,C.,92,candidate only
+C07_EFT,73,2,Lesson 10,96,candidate only
+C07_EFT,73,4,A.,96,candidate only
+C07_EFT,74,2,B.,95,candidate only
+C07_EFT,74,7,C.,92,candidate only
+C07_EFT,74,12,Lesson 11,97,candidate only
+C07_EFT,75,2,A.,86,candidate only
+C07_EFT,75,19,B.,82,candidate only
+C07_EFT,76,2,C.,86,candidate only
+C07_EFT,76,13,D.,96,candidate only
+C07_EFT,76,14,E.,96,candidate only
+C07_EFT,78,2,Lesson 1,97,candidate only
+C07_EFT,78,4,A.,88,candidate only
+C07_EFT,78,18,B.,90,candidate only
+C07_EFT,79,14,D.,91,candidate only
+C07_EFT,79,21,E.,96,candidate only
+C07_EFT,80,2,F.,93,candidate only
+C07_EFT,81,2,Lesson 2,97,candidate only
+C07_EFT,81,13,B.,94,candidate only
+C07_EFT,82,17,E.,96,candidate only
+C07_EFT,82,19,F.,96,candidate only
+C07_EFT,82,21,G.,92,candidate only
+C07_EFT,83,9,H.,96,candidate only
+C07_EFT,83,16,Lesson 3,95,candidate only
+C07_EFT,83,26,A.,82,candidate only
+C07_EFT,84,6,B.,90,candidate only
+C07_EFT,84,24,D.,95,candidate only
+C07_EFT,85,2,Lesson 4,97,candidate only
+C07_EFT,85,5,A.,91,candidate only
+C07_EFT,85,14,B.,92,candidate only
+C07_EFT,85,17,C.,93,candidate only
+C07_EFT,86,10,E.,96,candidate only
+C07_EFT,86,17,F.,87,candidate only
+C07_EFT,87,9,Lesson 6,96,candidate only
+C07_EFT,87,11,A.,93,candidate only
+C07_EFT,89,2,B.,96,candidate only
+C07_EFT,89,13,C.,96,candidate only
+C07_EFT,90,31,E.,96,candidate only
+C07_EFT,92,2,Lesson 1,96,candidate only
+C07_EFT,92,5,A.,91,candidate only
+C07_EFT,92,15,B.,95,candidate only
+C07_EFT,93,2,C.,91,candidate only
+C07_EFT,93,17,D.,87,candidate only
+C07_EFT,93,23,E.,96,candidate only
+C07_EFT,93,25,F.,95,candidate only
+C07_EFT,94,2,Lesson 2,94,candidate only
+C07_EFT,94,6,A.,87,candidate only
+C07_EFT,94,13,B.,95,candidate only
+C07_EFT,95,2,C.,92,candidate only
+C07_EFT,95,10,D.,91,candidate only
+C07_EFT,95,13,B.,74,candidate only
+C07_EFT,96,2,Lesson 3,95,candidate only
+C07_EFT,96,4,A.,89,candidate only
+C07_EFT,96,11,A.,86,candidate only
+C07_EFT,96,13,A.,94,candidate only
+C07_EFT,96,18,B.,96,candidate only
+C07_EFT,97,2,D.,64,candidate only
+C07_EFT,97,9,E.,96,candidate only
+C07_EFT,97,13,Lesson 4,95,candidate only
+C07_EFT,97,16,A.,89,candidate only
+C07_EFT,97,23,B.,93,candidate only
+C07_EFT,98,26,C.,91,candidate only
+C07_EFT,99,2,Lesson 5,97,candidate only
+C07_EFT,99,5,A.,91,candidate only
+C07_EFT,99,10,B.,96,candidate only
+C07_EFT,100,2,C.,79,candidate only
+C07_EFT,100,19,E.,95,candidate only
+C07_EFT,101,10,F.,91,candidate only
+C07_EFT,104,2,Lesson 1,93,candidate only
+C07_EFT,104,5,A.,87,candidate only
+C07_EFT,105,5,B.,95,candidate only
+C07_EFT,107,2,D.,81,candidate only
+C07_EFT,107,6,Lesson 2,96,candidate only
+C07_EFT,107,9,A.,90,candidate only
+C07_EFT,108,2,B.,85,candidate only
+C07_EFT,109,6,D.,95,candidate only
+C07_EFT,110,2,Lesson 4,96,candidate only
+C07_EFT,110,5,A.,92,candidate only
+C07_EFT,111,2,B.,95,candidate only
+C07_EFT,112,2,D.,91,candidate only
+C07_GC,6,3,Lesson 1,96,candidate only
+C07_GC,6,4,A.,97,candidate only
+C07_GC,6,12,B.,96,candidate only
+C07_GC,6,21,C.,96,candidate only
+C07_GC,8,7,D.,96,candidate only
+C07_GC,8,14,E.,96,candidate only
+C07_GC,8,21,F.,95,candidate only
+C07_GC,9,2,Lesson 2,97,candidate only
+C07_GC,9,3,A.,96,candidate only
+C07_GC,9,13,B.,96,candidate only
+C07_GC,10,2,C.,96,candidate only
+C07_GC,10,7,D.,94,candidate only
+C07_GC,11,2,Lesson 3,96,candidate only
+C07_GC,11,3,A.,93,candidate only
+C07_GC,11,14,B.,96,candidate only
+C07_GC,11,19,C.,95,candidate only
+C07_GC,12,7,D.,96,candidate only
+C07_GC,12,18,Lesson 4,96,candidate only
+C07_GC,13,2,Lesson 4,96,candidate only
+C07_GC,15,2,Lesson 5,97,candidate only
+C07_GC,15,11,A.,96,candidate only
+C07_GC,15,13,B.,96,candidate only
+C07_GC,16,2,Lesson 6,93,candidate only
+C07_GC,16,3,A.,96,candidate only
+C07_GC,16,12,B.,96,candidate only
+C07_GC,17,3,A.,95,candidate only
+C07_GC,18,6,B.,96,candidate only
+C07_GC,18,16,C.,94,candidate only
+C07_GC,19,19,D.,96,candidate only
+C07_GC,20,2,E.,94,candidate only
+C07_GC,20,11,F.,91,candidate only
+C07_GC,21,3,Lesson 1,96,candidate only
+C07_GC,21,4,A.,96,candidate only
+C07_GC,22,5,B.,95,candidate only
+C07_GC,22,19,C.,95,candidate only
+C07_GC,22,25,D.,96,candidate only
+C07_GC,23,3,A.,95,candidate only
+C07_GC,24,2,B.,96,candidate only
+C07_GC,24,13,C.,95,candidate only
+C07_GC,24,25,D.,96,candidate only
+C07_GC,25,2,Lesson 3,96,candidate only
+C07_GC,25,3,A.,96,candidate only
+C07_GC,25,14,B.,96,candidate only
+C07_GC,26,2,C.,96,candidate only
+C07_GC,26,11,D.,95,candidate only
+C07_GC,27,2,Lesson 4,96,candidate only
+C07_GC,27,3,A.,92,candidate only
+C07_GC,27,22,B.,96,candidate only
+C07_GC,28,3,C.,96,candidate only
+C07_GC,28,17,Lesson 5,96,candidate only
+C07_GC,28,18,A.,96,candidate only
+C07_GC,29,12,B.,96,candidate only
+C07_GC,30,12,D.,96,candidate only
+C07_GC,31,2,Lesson 6,97,candidate only
+C07_GC,31,3,A.,96,candidate only
+C07_GC,32,2,B.,95,candidate only
+C07_GC,32,15,C.,96,candidate only
+C07_GC,33,2,Lesson 7,97,candidate only
+C07_GC,33,3,A.,92,candidate only
+C07_GC,33,11,B.,96,candidate only
+C07_GC,34,2,C.,96,candidate only
+C07_GC,34,8,D.,96,candidate only
+C07_GC,35,3,Lesson 1,96,candidate only
+C07_GC,35,4,A.,96,candidate only
+C07_GC,35,17,B.,95,candidate only
+C07_GC,36,2,C.,96,candidate only
+C07_GC,36,11,Lesson 2,96,candidate only
+C07_GC,36,12,A.,96,candidate only
+C07_GC,38,2,B.,96,candidate only
+C07_GC,39,13,C.,96,candidate only
+C07_GC,40,4,D.,96,candidate only
+C07_GC,54,3,Lesson 1,96,candidate only
+C07_GC,54,4,A.,96,candidate only
+C07_GC,56,15,B.,96,candidate only
+C07_GC,57,7,C.,96,candidate only
+C07_GC,57,13,D.,96,candidate only
+C07_GC,58,2,Lesson 2,97,candidate only
+C07_GC,58,3,A.,97,candidate only
+C07_GC,59,2,B.,96,candidate only
+C07_GC,59,16,C.,95,candidate only
+C07_GC,62,2,C.,96,candidate only
+C07_GC,62,20,D.,88,candidate only
+C07_GC,63,3,Lesson 1,96,candidate only
+C07_GC,63,4,A.,96,candidate only
+C07_GC,64,2,B.,94,candidate only
+C07_GC,64,14,Lesson 2,96,candidate only
+C07_GC,64,15,A.,97,candidate only
+C07_GC,66,2,B.,96,candidate only
+C07_GC,66,3,C.,96,candidate only
+C07_GC,66,14,D.,96,candidate only
+C07_GC,66,19,E.,96,candidate only
+C07_GC,67,4,F.,96,candidate only
+C07_GC,67,11,G.,96,candidate only
+C07_GC,67,19,H.,96,candidate only
+C07_GC,68,12,J.,97,candidate only
+C07_GC,70,3,Lesson 1,94,candidate only
+C07_GC,70,4,A.,96,candidate only
+C07_GC,71,2,Lesson 2,96,candidate only
+C07_GC,71,3,A.,96,candidate only
+C07_GC,74,2,B.,96,candidate only
+C07_GC,74,18,C.,96,candidate only
+C07_GC,76,2,D.,96,candidate only
+C07_GC,77,18,E.,91,candidate only
+C07_GC,78,16,F.,96,candidate only
+C07_GC,80,3,G.,96,candidate only
+C07_GC,81,3,H.,96,candidate only
+C07_GC,82,3,I.,94,candidate only
+C07_GC,84,3,A.,96,candidate only
+C07_GC,84,16,B.,96,candidate only
+C07_GC,86,2,C.,94,candidate only
+C07_GC,88,3,Lesson 1,96,candidate only
+C07_GC,88,4,A.,96,candidate only
+C07_GC,88,15,B.,94,candidate only
+C07_GC,90,16,Lesson 2,97,candidate only
+C07_GC,90,17,A.,96,candidate only
+C07_GC,93,6,B.,92,candidate only
+C07_GC,95,3,Lesson 1,96,candidate only
+C07_GC,95,4,A.,97,candidate only
+C07_GC,95,18,B.,94,candidate only
+C07_GC,97,2,Lesson 2,97,candidate only
+C07_GC,97,3,A.,96,candidate only
+C07_GC,98,6,B.,96,candidate only
+C07_GC,99,2,C.,95,candidate only
+C07_GC,99,19,D.,96,candidate only
+C07_GC,100,3,Lesson 1,96,candidate only
+C07_GC,100,4,A.,96,candidate only
+C07_GC,100,20,B.,95,candidate only
+C07_GC,101,8,C.,95,candidate only
+C07_GC,101,19,D.,96,candidate only
+C07_GC,102,12,E.,93,candidate only
+C07_GC,103,2,Lesson 2,96,candidate only
+C07_GC,103,3,A.,95,candidate only
+C07_GC,103,21,B.,94,candidate only
+C07_GC,104,13,C.,96,candidate only
+C07_GC,105,15,D.,96,candidate only
+C07_GC,106,2,E.,96,candidate only
+C07_GC,107,2,Lesson 3,94,candidate only
+C07_GC,107,3,A.,96,candidate only
+C07_GC,108,15,B.,96,candidate only
+C07_GC,109,2,C.,96,candidate only
+C07_GC,109,4,D.,94,candidate only
+C07_GC,109,5,E.,95,candidate only
+C07_GC,109,18,F.,93,candidate only
+C07_GC,110,2,Lesson 4,96,candidate only
+C07_GC,110,3,A.,96,candidate only
+C07_GC,111,18,B.,96,candidate only
+C07_GC,113,2,D.,96,candidate only
+C07_GC,113,13,E.,93,candidate only
+C07_GC,114,2,Lesson 5,94,candidate only
+C07_GC,114,3,A.,97,candidate only
+C07_GC,114,11,B.,96,candidate only
+C07_GC,115,2,C.,96,candidate only
+C07_GC,115,9,D.,96,candidate only
+C07_GC,115,23,E.,93,candidate only
+C07_GC,116,2,F.,94,candidate only
+C07_GC,116,11,G.,96,candidate only
+C07_GC,116,13,Lesson 6,95,candidate only
+C07_GC,116,14,A.,95,candidate only
+C07_GC,117,2,B.,95,candidate only
+C07_GC,117,16,C.,96,candidate only
+C07_GC,118,3,Lesson 1,96,candidate only
+C07_GC,118,4,A.,94,candidate only
+C07_GC,119,17,B.,96,candidate only
+C07_GC,121,2,C.,96,candidate only
+C07_GC,122,2,D.,96,candidate only
+C07_GC,124,3,A.,96,candidate only
+C07_GC,125,12,B.,96,candidate only
+C07_GC,126,2,C.,96,candidate only
+C07_GC,126,17,D.,95,candidate only
+C07_GC,127,14,E.,95,candidate only
+C07_GC,127,16,F.,93,candidate only
+C07_GC,129,3,Lesson 1,94,candidate only
+C07_GC,129,4,A.,89,candidate only
+C07_GC,130,2,B.,94,candidate only
+C07_GC,130,13,C.,92,candidate only
+C07_GC,130,14,Lesson 2,96,candidate only
+C07_GC,130,15,A.,95,candidate only
+C07_GC,131,2,B.,95,candidate only
+C07_GC,132,2,Lesson 3,94,candidate only
+C07_GC,132,3,A.,96,candidate only
+C07_GC,132,23,B.,96,candidate only
+C07_GC,135,3,A.,89,candidate only
+C07_GC,135,15,B.,79,candidate only
+C07_GC,136,16,C.,95,candidate only
+C07_GC,136,21,D.,93,candidate only
+C07_GC,140,4,E.,96,candidate only
+C07_GC,141,3,Lesson 1,97,candidate only
+C07_GC,141,4,A.,95,candidate only
+C07_GC,143,11,B.,96,candidate only
+C07_GC,145,2,Lesson 2,97,candidate only
+C07_GC,145,3,A.,94,candidate only
+C07_GC,145,22,B.,96,candidate only
+C07_GC,146,2,C.,96,candidate only
+C07_GC,146,13,Lesson 3,95,candidate only
+C07_GC,146,14,A.,96,candidate only
+C07_GC,147,20,B.,96,candidate only
+C07_GC,148,13,C.,96,candidate only
+C07_GC,149,2,Lesson 4,93,candidate only
+C07_GC,149,3,A.,96,candidate only
+C07_GC,149,13,B.,95,candidate only
+C07_GC,150,8,C.,96,candidate only
+C07_GC,150,12,D.,96,candidate only
+C07_GC,151,2,Lesson 5,95,candidate only
+C07_GC,151,3,A.,95,candidate only
+C07_GC,151,23,B.,96,candidate only
+C07_GC,152,5,C.,95,candidate only
+C07_GC,153,3,Lesson 1,96,candidate only
+C07_GC,153,4,A.,96,candidate only
+C07_GC,155,14,B.,95,candidate only
+C07_GC,157,13,C.,96,candidate only
+C07_GC,157,19,D.,96,candidate only
+C07_GC,157,21,E.,96,candidate only
+C07_GC,158,2,Lesson 2,94,candidate only
+C07_GC,158,3,A.,95,candidate only
+C07_GC,159,11,Lesson 3,95,candidate only
+C07_GC,162,14,B.,83,candidate only
+C07_GC,163,2,C.,96,candidate only
+C07_GC,163,14,Lesson 4,96,candidate only
+C07_GC,163,15,A.,95,candidate only
+C07_GC,164,11,B.,96,candidate only
+C07_GC,165,2,Lesson 5,97,candidate only
+C07_GC,165,3,A.,91,candidate only
+C07_GC,166,14,B.,96,candidate only
+C07_GC,167,7,C.,95,candidate only
+C07_GC,167,18,D.,94,candidate only
+C07_GC,171,4,A.,96,candidate only
+C07_GC,173,7,B.,96,candidate only
+C07_GC,181,17,C.,95,candidate only
+C07_GC,195,2,B.,79,candidate only
+C07_GC,208,9,B.,94,candidate only
+C08_EFT,7,2,Lesson 1,96,candidate only
+C08_EFT,7,13,A.,96,candidate only
+C08_EFT,7,22,B.,96,candidate only
+C08_EFT,9,2,C.,96,candidate only
+C08_EFT,9,5,D.,95,candidate only
+C08_EFT,9,22,Lesson 2,93,candidate only
+C08_EFT,10,2,A.,97,candidate only
+C08_EFT,10,8,B.,94,candidate only
+C08_EFT,10,26,C.,95,candidate only
+C08_EFT,11,2,D.,96,candidate only
+C08_EFT,11,11,E.,96,candidate only
+C08_EFT,11,15,F.,88,candidate only
+C08_EFT,11,16,G.,96,candidate only
+C08_EFT,11,19,H.,95,candidate only
+C08_EFT,11,22,Lesson 3,96,candidate only
+C08_EFT,11,24,A.,96,candidate only
+C08_EFT,12,21,B.,96,candidate only
+C08_EFT,13,10,C.,96,candidate only
+C08_EFT,13,18,D.,96,candidate only
+C08_EFT,14,2,E.,95,candidate only
+C08_EFT,14,5,Lesson 4,92,candidate only
+C08_EFT,14,6,A.,97,candidate only
+C08_EFT,14,14,B.,95,candidate only
+C08_EFT,15,13,C.,96,candidate only
+C08_EFT,15,19,D.,96,candidate only
+C08_EFT,15,26,E.,96,candidate only
+C08_EFT,16,4,F.,96,candidate only
+C08_EFT,16,6,Lesson 5,97,candidate only
+C08_EFT,16,7,A.,96,candidate only
+C08_EFT,17,19,B.,96,candidate only
+C08_EFT,17,26,C.,96,candidate only
+C08_EFT,19,2,Lesson 1,96,candidate only
+C08_EFT,19,4,A.,97,candidate only
+C08_EFT,20,2,B.,95,candidate only
+C08_EFT,20,8,C.,95,candidate only
+C08_EFT,20,13,Lesson 2,96,candidate only
+C08_EFT,20,15,A.,97,candidate only
+C08_EFT,21,11,Lesson 3,97,candidate only
+C08_EFT,21,13,A.,96,candidate only
+C08_EFT,22,2,B.,96,candidate only
+C08_EFT,22,8,C.,96,candidate only
+C08_EFT,22,9,D.,96,candidate only
+C08_EFT,22,13,Lesson 4,96,candidate only
+C08_EFT,22,15,A.,97,candidate only
+C08_EFT,22,19,B.,95,candidate only
+C08_EFT,23,2,C.,96,candidate only
+C08_EFT,23,19,D.,95,candidate only
+C08_EFT,24,2,Lesson 5,96,candidate only
+C08_EFT,24,20,B.,86,candidate only
+C08_EFT,24,25,C.,95,candidate only
+C08_EFT,26,2,Lesson 1,96,candidate only
+C08_EFT,26,4,A.,97,candidate only
+C08_EFT,26,8,B.,96,candidate only
+C08_EFT,27,2,C.,96,candidate only
+C08_EFT,27,15,D.,96,candidate only
+C08_EFT,27,17,Lesson 2,96,candidate only
+C08_EFT,27,18,A.,97,candidate only
+C08_EFT,28,11,B.,95,candidate only
+C08_EFT,28,16,Lesson 3,96,candidate only
+C08_EFT,28,18,A.,96,candidate only
+C08_EFT,29,13,B.,96,candidate only
+C08_EFT,29,21,C.,96,candidate only
+C08_EFT,29,27,D.,96,candidate only
+C08_EFT,30,2,Lesson 4,96,candidate only
+C08_EFT,30,4,A.,75,candidate only
+C08_EFT,30,12,B.,96,candidate only
+C08_EFT,31,8,C.,96,candidate only
+C08_EFT,31,14,D.,96,candidate only
+C08_EFT,31,18,E.,96,candidate only
+C08_EFT,31,20,Lesson 5,96,candidate only
+C08_EFT,31,22,A.,96,candidate only
+C08_EFT,33,7,B.,96,candidate only
+C08_EFT,33,12,C.,95,candidate only
+C08_EFT,33,13,Lesson 6,96,candidate only
+C08_EFT,33,15,A.,96,candidate only
+C08_EFT,33,18,B.,96,candidate only
+C08_EFT,34,23,C.,96,candidate only
+C08_EFT,35,2,D.,96,candidate only
+C08_EFT,35,8,Lesson 7,96,candidate only
+C08_EFT,35,9,A.,97,candidate only
+C08_EFT,36,2,B.,96,candidate only
+C08_EFT,36,7,C.,93,candidate only
+C08_EFT,36,14,D.,96,candidate only
+C08_EFT,37,2,Lesson 8,96,candidate only
+C08_EFT,37,4,A.,97,candidate only
+C08_EFT,37,17,B.,96,candidate only
+C08_EFT,38,14,C.,96,candidate only
+C08_EFT,40,2,Lesson 1,96,candidate only
+C08_EFT,40,3,A.,97,candidate only
+C08_EFT,41,2,B.,96,candidate only
+C08_EFT,41,7,C.,96,candidate only
+C08_EFT,41,17,D.,96,candidate only
+C08_EFT,42,2,E.,96,candidate only
+C08_EFT,42,10,F.,96,candidate only
+C08_EFT,42,21,Lesson 2,97,candidate only
+C08_EFT,42,22,A.,97,candidate only
+C08_EFT,44,2,B.,96,candidate only
+C08_EFT,44,19,C.,96,candidate only
+C08_EFT,44,25,D.,95,candidate only
+C08_EFT,45,2,Lesson 3,96,candidate only
+C08_EFT,45,3,A.,96,candidate only
+C08_EFT,45,17,B.,96,candidate only
+C08_EFT,45,20,C.,95,candidate only
+C08_EFT,45,22,D.,94,candidate only
+C08_EFT,45,24,E.,96,candidate only
+C08_EFT,46,2,Lesson 4,96,candidate only
+C08_EFT,46,3,A.,96,candidate only
+C08_EFT,46,16,B.,96,candidate only
+C08_EFT,46,21,Lesson 5,96,candidate only
+C08_EFT,46,22,A.,97,candidate only
+C08_EFT,47,2,B.,96,candidate only
+C08_EFT,47,8,C.,96,candidate only
+C08_EFT,47,10,D.,96,candidate only
+C08_EFT,47,13,E.,96,candidate only
+C08_EFT,47,16,F.,96,candidate only
+C08_EFT,47,18,G.,96,candidate only
+C08_EFT,48,2,H.,95,candidate only
+C08_EFT,48,3,I.,95,candidate only
+C08_EFT,48,6,J.,95,candidate only
+C08_EFT,50,2,Lesson 1,97,candidate only
+C08_EFT,50,5,A.,95,candidate only
+C08_EFT,50,14,B.,96,candidate only
+C08_EFT,52,8,C.,93,candidate only
+C08_EFT,52,19,D.,96,candidate only
+C08_EFT,53,2,E.,95,candidate only
+C08_EFT,53,9,F.,96,candidate only
+C08_EFT,53,11,Lesson 2,96,candidate only
+C08_EFT,53,12,A.,96,candidate only
+C08_EFT,54,2,B.,93,candidate only
+C08_EFT,54,28,C.,96,candidate only
+C08_EFT,55,2,D.,96,candidate only
+C08_EFT,56,12,C.,95,candidate only
+C08_EFT,56,18,D.,95,candidate only
+C08_EFT,56,23,Lesson 3,97,candidate only
+C08_EFT,56,24,A.,96,candidate only
+C08_EFT,58,11,C.,96,candidate only
+C08_EFT,58,24,D.,96,candidate only
+C08_EFT,59,26,Lesson 4,96,candidate only
+C08_EFT,59,27,A.,95,candidate only
+C08_EFT,60,5,B.,95,candidate only
+C08_EFT,62,13,B.,95,candidate only
+C08_EFT,62,29,C.,95,candidate only
+C08_EFT,62,35,D.,96,candidate only
+C08_EFT,63,2,Lesson 5,96,candidate only
+C08_EFT,63,4,A.,97,candidate only
+C08_EFT,65,2,B.,96,candidate only
+C08_EFT,65,3,C.,96,candidate only
+C08_EFT,66,2,D.,96,candidate only
+C08_EFT,66,9,E.,96,candidate only
+C08_EFT,68,2,Lesson 1,96,candidate only
+C08_EFT,68,4,A.,96,candidate only
+C08_EFT,68,16,B.,97,candidate only
+C08_EFT,69,6,C.,96,candidate only
+C08_EFT,69,10,D.,96,candidate only
+C08_EFT,69,14,Lesson 2,96,candidate only
+C08_EFT,69,16,A.,97,candidate only
+C08_EFT,70,2,B.,97,candidate only
+C08_EFT,70,13,C.,97,candidate only
+C08_EFT,70,17,D.,96,candidate only
+C08_EFT,70,20,Lesson 3,96,candidate only
+C08_EFT,70,22,A.,97,candidate only
+C08_EFT,71,6,B.,96,candidate only
+C08_EFT,71,28,C.,95,candidate only
+C08_EFT,72,8,D.,96,candidate only
+C08_EFT,72,9,E.,96,candidate only
+C08_EFT,72,10,Lesson 4,96,candidate only
+C08_EFT,73,4,B.,96,candidate only
+C08_EFT,73,14,Lesson 5,96,candidate only
+C08_EFT,73,16,A.,97,candidate only
+C08_EFT,74,2,B.,96,candidate only
+C08_EFT,74,18,C.,94,candidate only
+C08_EFT,75,13,Lesson 6,96,candidate only
+C08_EFT,75,16,A.,96,candidate only
+C08_EFT,75,28,B.,96,candidate only
+C08_EFT,76,6,C.,95,candidate only
+C08_EFT,77,2,D.,96,candidate only
+C08_EFT,77,14,E.,96,candidate only
+C08_EFT,78,7,Lesson 7,96,candidate only
+C08_EFT,78,9,A.,96,candidate only
+C08_EFT,79,2,B.,96,candidate only
+C08_EFT,80,2,C.,96,candidate only
+C08_EFT,80,16,Lesson 8,96,candidate only
+C08_EFT,80,18,A.,96,candidate only
+C08_EFT,81,10,B.,96,candidate only
+C08_EFT,82,2,C.,96,candidate only
+C08_EFT,82,9,Lesson 9,96,candidate only
+C08_EFT,82,11,A.,96,candidate only
+C08_EFT,82,21,B.,96,candidate only
+C08_EFT,83,11,C.,95,candidate only
+C08_EFT,83,19,D.,96,candidate only
+C08_EFT,83,24,E.,96,candidate only
+C08_EFT,84,2,F.,94,candidate only
+C08_EFT,84,19,G.,96,candidate only
+C08_EFT,84,22,H.,96,candidate only
+C08_EFT,86,2,Lesson 1,96,candidate only
+C08_EFT,86,5,A.,96,candidate only
+C08_EFT,86,10,B.,96,candidate only
+C08_EFT,87,6,C.,96,candidate only
+C08_EFT,87,10,Lesson 2,96,candidate only
+C08_EFT,87,12,A.,97,candidate only
+C08_EFT,88,2,B.,96,candidate only
+C08_EFT,89,2,Lesson 3,97,candidate only
+C08_EFT,89,5,A.,97,candidate only
+C08_EFT,90,16,B.,96,candidate only
+C08_EFT,91,2,C.,95,candidate only
+C08_EFT,91,11,D.,95,candidate only
+C08_EFT,92,8,Lesson 4,96,candidate only
+C08_EFT,92,11,A.,93,candidate only
+C08_EFT,93,10,B.,96,candidate only
+C08_EFT,94,11,C.,96,candidate only
+C08_EFT,94,20,D.,96,candidate only
+C08_EFT,95,2,Lesson 5,96,candidate only
+C08_EFT,95,3,A.,96,candidate only
+C08_EFT,95,19,B.,96,candidate only
+C08_EFT,97,25,C.,96,candidate only
+C08_EFT,98,9,D.,96,candidate only
+C08_EFT,98,18,E.,95,candidate only
+C08_EFT,100,2,Lesson 1,96,candidate only
+C08_EFT,100,5,A.,97,candidate only
+C08_EFT,100,9,B.,96,candidate only
+C08_EFT,101,10,C.,95,candidate only
+C08_EFT,101,18,D.,96,candidate only
+C08_EFT,102,6,E.,96,candidate only
+C08_EFT,103,20,F.,95,candidate only
+C08_EFT,104,2,G.,95,candidate only
+C08_EFT,104,10,H.,96,candidate only
+C08_EFT,104,12,Lesson 2,96,candidate only
+C08_EFT,104,13,A.,96,candidate only
+C08_EFT,104,18,B.,96,candidate only
+C08_EFT,106,14,C.,96,candidate only
+C08_EFT,106,18,D.,95,candidate only
+C08_EFT,107,11,E.,94,candidate only
+C08_EFT,107,18,F.,94,candidate only
+C08_EFT,108,2,G.,94,candidate only
+C08_EFT,108,17,Lesson 3,97,candidate only
+C08_EFT,108,18,A.,96,candidate only
+C08_EFT,108,19,B.,91,candidate only
+C08_EFT,110,16,C.,96,candidate only
+C08_EFT,110,24,D.,82,candidate only
+C08_EFT,111,2,E.,96,candidate only
+C08_EFT,112,7,F.,95,candidate only
+C08_EFT,112,10,G.,96,candidate only
+C08_EFT,112,14,Lesson 4,96,candidate only
+C08_EFT,112,17,A.,96,candidate only
+C08_EFT,113,2,C.,96,candidate only
+C08_EFT,113,23,D.,95,candidate only
+C08_EFT,114,11,E.,94,candidate only
+C08_EFT,114,13,Lesson 5,96,candidate only
+C08_EFT,114,15,A.,96,candidate only
+C08_EFT,115,2,B.,96,candidate only
+C08_EFT,116,2,C.,96,candidate only
+C08_EFT,116,13,D.,96,candidate only
+C08_EFT,116,20,E.,96,candidate only
+C08_EFT,117,2,F.,86,candidate only
+C08_EFT,117,4,G.,96,candidate only
+C08_EFT,119,2,Lesson 1,97,candidate only
+C08_EFT,119,5,A.,97,candidate only
+C08_EFT,119,9,B.,96,candidate only
+C08_EFT,120,6,C.,96,candidate only
+C08_EFT,120,18,D.,96,candidate only
+C08_EFT,120,28,E.,96,candidate only
+C08_EFT,121,2,Lesson 2,96,candidate only
+C08_EFT,121,4,A.,96,candidate only
+C08_EFT,121,8,B.,96,candidate only
+C08_EFT,122,11,C.,96,candidate only
+C08_EFT,122,18,D.,96,candidate only
+C08_EFT,123,2,E.,96,candidate only
+C08_EFT,123,12,F.,96,candidate only
+C08_EFT,123,21,G.,96,candidate only
+C08_EFT,124,2,Lesson 3,96,candidate only
+C08_EFT,124,5,A.,96,candidate only
+C08_EFT,124,8,B.,96,candidate only
+C08_EFT,125,15,C.,96,candidate only
+C08_EFT,125,21,D.,90,candidate only
+C08_EFT,126,2,E.,96,candidate only
+C08_EFT,126,16,F.,94,candidate only
+C08_EFT,127,2,Lesson 4,97,candidate only
+C08_EFT,127,5,A.,97,candidate only
+C08_EFT,127,9,B.,96,candidate only
+C08_EFT,129,6,C.,93,candidate only
+C08_EFT,130,16,Lesson 5,96,candidate only
+C08_EFT,133,2,Lesson 6,96,candidate only
+C08_EFT,135,6,Lesson 7,96,candidate only
+C08_EFT,138,2,Lesson 1,96,candidate only
+C08_EFT,138,8,A.,97,candidate only
+C08_EFT,139,5,B.,96,candidate only
+C08_EFT,139,13,C.,96,candidate only
+C08_EFT,139,18,D.,96,candidate only
+C08_EFT,140,2,Lesson 2,96,candidate only
+C08_EFT,140,4,A.,96,candidate only
+C08_EFT,140,12,B.,96,candidate only
+C08_EFT,141,2,C.,96,candidate only
+C08_EFT,141,9,Lesson 3,96,candidate only
+C08_EFT,141,11,A.,95,candidate only
+C08_EFT,141,21,B.,96,candidate only
+C08_EFT,142,21,C.,96,candidate only
+C08_EFT,142,26,D.,96,candidate only
+C08_EFT,143,2,Lesson 4,93,candidate only
+C08_EFT,143,19,B.,95,candidate only
+C08_EFT,145,2,C.,96,candidate only
+C08_EFT,145,3,D.,96,candidate only
+C08_EFT,145,13,E.,96,candidate only
+C08_EFT,145,15,F.,96,candidate only
+C08_EFT,149,7,A.,96,candidate only
+C08_EFT,149,19,B.,95,candidate only
+C08_EFT,149,26,C.,96,candidate only
+C08_GC,6,3,Lesson 1,89,candidate only
+C08_GC,11,9,Lesson 2,96,candidate only
+C08_GC,16,22,Lesson 3,95,candidate only
+C08_GC,28,2,Lesson 4,97,candidate only
+C08_GC,31,2,Lesson 5,96,candidate only
+C08_GC,36,2,Lesson 6,92,candidate only
+C08_GC,41,2,Lesson 7,96,candidate only
+C08_GC,48,11,Lesson 8,97,candidate only
+C08_GC,58,2,Lesson 1,94,candidate only
+C08_GC,63,2,Lesson 2,95,candidate only
+C08_GC,75,3,Lesson 1,97,candidate only
+C08_GC,83,2,Lesson 2,97,candidate only
+C08_GC,87,13,Lesson 3,96,candidate only
+C08_GC,90,2,Lesson 4,95,candidate only
+C08_GC,90,7,A.,73,candidate only
+C08_GC,90,8,B.,83,candidate only
+C08_GC,95,2,Lesson 1,96,candidate only
+C08_GC,99,11,Lesson 2,96,candidate only
+C08_GC,104,2,Lesson 1,96,candidate only
+C08_GC,109,2,Lesson 2,97,candidate only
+C08_GC,113,21,Lesson 3,97,candidate only
+C08_GC,117,20,Lesson 4,96,candidate only
+C08_GC,122,2,Lesson 5,97,candidate only
+C08_GC,125,12,Lesson 6,96,candidate only
+C08_GC,130,2,Lesson 1,95,candidate only
+C08_GC,132,2,Lesson 2,94,candidate only
+C08_GC,135,12,Lesson 3,94,candidate only
+C08_GC,138,2,Lesson 4,97,candidate only
+C08_GC,141,2,Lesson 1,96,candidate only
+C08_GC,143,10,Lesson 2,96,candidate only
+C08_GC,145,2,Lesson 3,95,candidate only
+C08_GC,149,2,Lesson 4,95,candidate only
+C08_GC,150,18,Lesson 5,94,candidate only
+C08_GC,152,2,Lesson 6,96,candidate only
+C08_GC,155,2,Lesson 1,96,candidate only
+C08_GC,158,5,Lesson 2,96,candidate only
+C08_GC,161,2,Lesson 3,97,candidate only
+C08_GC,163,21,Lesson 4,96,candidate only
+C08_GC,165,5,Lesson 5,95,candidate only
+C08_GC,168,2,Lesson 1,96,candidate only
+C08_GC,175,2,Lesson 2,94,candidate only
+C08_GC,176,10,Lesson 3,96,candidate only
+C08_GC,178,10,Lesson 4,95,candidate only
+C08_GC,179,14,Lesson 5,94,candidate only
+C08_GC,181,2,Lesson 1,96,candidate only
+C08_GC,181,8,A.,96,candidate only
+C08_GC,182,2,B.,96,candidate only
+C08_GC,182,5,C.,95,candidate only
+C08_GC,182,13,D.,96,candidate only
+C08_GC,183,5,E.,95,candidate only
+C08_GC,185,2,Lesson 1,96,candidate only
+C08_GC,187,8,Lesson 2,95,candidate only
+C0910_EFT,7,2,Lesson 1,94,candidate only
+C0910_EFT,9,12,A.,85,candidate only
+C0910_EFT,9,20,B.,96,candidate only
+C0910_EFT,9,23,C.,95,candidate only
+C0910_EFT,9,28,D.,92,candidate only
+C0910_EFT,10,2,Lesson 2,96,candidate only
+C0910_EFT,11,10,A.,88,candidate only
+C0910_EFT,11,19,B.,96,candidate only
+C0910_EFT,11,22,C.,96,candidate only
+C0910_EFT,11,25,D.,96,candidate only
+C0910_EFT,12,2,Lesson 3,94,candidate only
+C0910_EFT,12,3,A.,94,candidate only
+C0910_EFT,12,17,B.,93,candidate only
+C0910_EFT,12,19,C.,95,candidate only
+C0910_EFT,12,29,D.,95,candidate only
+C0910_EFT,14,2,Lesson 1,96,candidate only
+C0910_EFT,14,3,A.,90,candidate only
+C0910_EFT,15,2,B.,93,candidate only
+C0910_EFT,15,24,C.,87,candidate only
+C0910_EFT,16,2,D.,95,candidate only
+C0910_EFT,16,17,E.,94,candidate only
+C0910_EFT,16,22,Lesson 2,95,candidate only
+C0910_EFT,16,23,A.,87,candidate only
+C0910_EFT,17,12,B.,91,candidate only
+C0910_EFT,19,2,C.,96,candidate only
+C0910_EFT,19,19,D.,96,candidate only
+C0910_EFT,19,23,E.,96,candidate only
+C0910_EFT,20,2,Lesson 3,96,candidate only
+C0910_EFT,20,3,A.,89,candidate only
+C0910_EFT,20,31,B.,93,candidate only
+C0910_EFT,21,21,D.,92,candidate only
+C0910_EFT,22,2,E.,91,candidate only
+C0910_EFT,22,17,Lesson 4,96,candidate only
+C0910_EFT,24,2,B.,96,candidate only
+C0910_EFT,24,7,C.,93,candidate only
+C0910_EFT,24,13,D.,96,candidate only
+C0910_EFT,25,19,Lesson 5,75,candidate only
+C0910_EFT,25,21,A.,83,candidate only
+C0910_EFT,25,26,B.,96,candidate only
+C0910_EFT,27,2,D.,94,candidate only
+C0910_EFT,27,19,E.,96,candidate only
+C0910_EFT,29,2,Lesson 1,97,candidate only
+C0910_EFT,29,14,B.,87,candidate only
+C0910_EFT,31,19,D.,96,candidate only
+C0910_EFT,31,23,E.,95,candidate only
+C0910_EFT,32,2,F.,83,candidate only
+C0910_EFT,32,11,G.,95,candidate only
+C0910_EFT,33,2,H.,96,candidate only
+C0910_EFT,33,21,I.,95,candidate only
+C0910_EFT,34,2,Lesson 2,97,candidate only
+C0910_EFT,34,3,A.,91,candidate only
+C0910_EFT,34,16,B.,92,candidate only
+C0910_EFT,36,9,C.,90,candidate only
+C0910_EFT,36,21,D.,92,candidate only
+C0910_EFT,37,2,E.,96,candidate only
+C0910_EFT,37,4,Lesson 3,96,candidate only
+C0910_EFT,37,5,A.,85,candidate only
+C0910_EFT,38,2,B.,92,candidate only
+C0910_EFT,38,11,C.,93,candidate only
+C0910_EFT,38,16,D.,91,candidate only
+C0910_EFT,38,19,E.,91,candidate only
+C0910_EFT,39,2,Lesson 4,96,candidate only
+C0910_EFT,39,3,A.,85,candidate only
+C0910_EFT,40,19,B.,94,candidate only
+C0910_EFT,40,21,Lesson 5,96,candidate only
+C0910_EFT,40,22,A.,96,candidate only
+C0910_EFT,41,6,B.,95,candidate only
+C0910_EFT,42,11,C.,90,candidate only
+C0910_EFT,44,2,Lesson 1,94,candidate only
+C0910_EFT,44,3,A.,85,candidate only
+C0910_EFT,44,10,B.,92,candidate only
+C0910_EFT,44,11,C.,90,candidate only
+C0910_EFT,45,2,D.,92,candidate only
+C0910_EFT,45,8,E.,91,candidate only
+C0910_EFT,45,11,Lesson 2,73,candidate only
+C0910_EFT,45,12,A.,77,candidate only
+C0910_EFT,45,16,B.,82,candidate only
+C0910_EFT,47,2,D.,94,candidate only
+C0910_EFT,47,8,Lesson 3,94,candidate only
+C0910_EFT,47,9,A.,96,candidate only
+C0910_EFT,47,14,B.,70,candidate only
+C0910_EFT,48,2,C.,91,candidate only
+C0910_EFT,48,5,D.,95,candidate only
+C0910_EFT,48,7,E.,95,candidate only
+C0910_EFT,48,14,Lesson 4,94,candidate only
+C0910_EFT,48,15,A.,77,candidate only
+C0910_EFT,49,2,B.,89,candidate only
+C0910_EFT,49,24,C.,91,candidate only
+C0910_EFT,49,33,D.,92,candidate only
+C0910_EFT,50,5,E.,96,candidate only
+C0910_EFT,50,12,F.,91,candidate only
+C0910_EFT,50,13,Lesson 5,94,candidate only
+C0910_EFT,50,14,A.,77,candidate only
+C0910_EFT,50,19,B.,67,candidate only
+C0910_EFT,51,6,C.,95,candidate only
+C0910_EFT,51,12,D.,95,candidate only
+C0910_EFT,51,27,E.,96,candidate only
+C0910_EFT,52,2,Lesson 6,93,candidate only
+C0910_EFT,52,3,A.,93,candidate only
+C0910_EFT,52,15,B.,95,candidate only
+C0910_EFT,53,27,C.,85,candidate only
+C0910_EFT,54,2,D.,94,candidate only
+C0910_EFT,54,11,E.,96,candidate only
+C0910_EFT,56,2,Lesson 1,96,candidate only
+C0910_EFT,56,3,A.,86,candidate only
+C0910_EFT,56,16,B.,90,candidate only
+C0910_EFT,58,20,C.,92,candidate only
+C0910_EFT,59,2,Lesson 2,96,candidate only
+C0910_EFT,59,3,A.,90,candidate only
+C0910_EFT,59,28,B.,93,candidate only
+C0910_EFT,61,2,D.,95,candidate only
+C0910_EFT,61,26,E.,96,candidate only
+C0910_EFT,62,2,Lesson 3,96,candidate only
+C0910_EFT,62,3,A.,89,candidate only
+C0910_EFT,62,8,B.,89,candidate only
+C0910_EFT,62,10,C.,92,candidate only
+C0910_EFT,63,17,D.,87,candidate only
+C0910_EFT,64,14,E.,89,candidate only
+C0910_EFT,64,16,F.,95,candidate only
+C0910_EFT,64,19,Lesson 4,95,candidate only
+C0910_EFT,64,20,A.,96,candidate only
+C0910_EFT,64,27,B.,96,candidate only
+C0910_EFT,66,2,C.,95,candidate only
+C0910_EFT,66,21,D.,94,candidate only
+C0910_EFT,66,26,Lesson 5,95,candidate only
+C0910_EFT,66,27,A.,96,candidate only
+C0910_EFT,66,30,B.,96,candidate only
+C0910_EFT,67,14,C.,83,candidate only
+C0910_EFT,67,19,D.,90,candidate only
+C0910_EFT,68,16,E.,94,candidate only
+C0910_EFT,68,27,F.,92,candidate only
+C0910_EFT,68,32,G.,90,candidate only
+C0910_EFT,70,2,Lesson 1,97,candidate only
+C0910_EFT,70,3,A.,82,candidate only
+C0910_EFT,71,33,B.,92,candidate only
+C0910_EFT,72,12,C.,88,candidate only
+C0910_EFT,73,7,D.,84,candidate only
+C0910_EFT,73,17,E.,96,candidate only
+C0910_EFT,74,14,F.,91,candidate only
+C0910_EFT,75,10,Lesson 2,96,candidate only
+C0910_EFT,75,11,A.,89,candidate only
+C0910_EFT,75,17,B.,81,candidate only
+C0910_EFT,77,11,C.,94,candidate only
+C0910_EFT,78,2,D.,91,candidate only
+C0910_EFT,78,17,E.,95,candidate only
+C0910_EFT,79,24,F.,94,candidate only
+C0910_EFT,79,26,Lesson 3,97,candidate only
+C0910_EFT,79,27,A.,96,candidate only
+C0910_EFT,80,2,B.,94,candidate only
+C0910_EFT,82,2,D.,96,candidate only
+C0910_EFT,82,14,E.,96,candidate only
+C0910_EFT,83,2,Lesson 4,97,candidate only
+C0910_EFT,83,3,A.,95,candidate only
+C0910_EFT,84,23,B.,88,candidate only
+C0910_EFT,84,29,C.,95,candidate only
+C0910_EFT,85,13,Lesson 5,96,candidate only
+C0910_EFT,85,14,A.,94,candidate only
+C0910_EFT,87,16,B.,96,candidate only
+C0910_EFT,88,12,C.,96,candidate only
+C0910_EFT,90,2,Lesson 1,95,candidate only
+C0910_EFT,90,18,A.,88,candidate only
+C0910_EFT,90,21,B.,89,candidate only
+C0910_EFT,93,2,D.,95,candidate only
+C0910_EFT,93,4,E.,96,candidate only
+C0910_EFT,93,6,F.,93,candidate only
+C0910_EFT,93,8,G.,93,candidate only
+C0910_EFT,93,10,Lesson 2,96,candidate only
+C0910_EFT,93,11,A.,89,candidate only
+C0910_EFT,94,2,B.,96,candidate only
+C0910_EFT,95,19,C.,95,candidate only
+C0910_EFT,96,2,D.,95,candidate only
+C0910_EFT,96,11,E.,92,candidate only
+C0910_EFT,96,19,F.,92,candidate only
+C0910_EFT,97,2,G.,91,candidate only
+C0910_EFT,97,8,Lesson 3,96,candidate only
+C0910_EFT,97,9,A.,94,candidate only
+C0910_EFT,97,12,B.,86,candidate only
+C0910_EFT,99,2,Lesson 4,96,candidate only
+C0910_EFT,99,3,A.,88,candidate only
+C0910_EFT,99,27,B.,96,candidate only
+C0910_EFT,100,5,C.,91,candidate only
+C0910_EFT,100,6,D.,94,candidate only
+C0910_EFT,100,12,E.,96,candidate only
+C0910_EFT,100,14,Lesson 5,96,candidate only
+C0910_EFT,100,15,A.,96,candidate only
+C0910_EFT,101,25,B.,96,candidate only
+C0910_EFT,102,8,C.,95,candidate only
+C0910_EFT,103,2,Lesson 6,97,candidate only
+C0910_EFT,103,3,A.,95,candidate only
+C0910_EFT,103,11,B.,86,candidate only
+C0910_EFT,104,24,D.,93,candidate only
+C0910_EFT,105,2,E.,88,candidate only
+C0910_EFT,105,4,Lesson 7,96,candidate only
+C0910_EFT,105,5,A.,92,candidate only
+C0910_EFT,106,10,B.,87,candidate only
+C0910_EFT,108,2,Lesson 1,95,candidate only
+C0910_EFT,108,3,A.,89,candidate only
+C0910_EFT,108,11,B.,92,candidate only
+C0910_EFT,110,2,C.,94,candidate only
+C0910_EFT,110,18,Lesson 2,94,candidate only
+C0910_EFT,110,19,A.,74,candidate only
+C0910_EFT,112,2,B.,92,candidate only
+C0910_EFT,112,10,C.,91,candidate only
+C0910_EFT,113,2,D.,93,candidate only
+C0910_EFT,113,9,E.,92,candidate only
+C0910_EFT,113,17,Lesson 3,96,candidate only
+C0910_EFT,113,18,A.,87,candidate only
+C0910_EFT,113,20,B.,76,candidate only
+C0910_EFT,114,5,C.,89,candidate only
+C0910_EFT,114,18,D.,96,candidate only
+C0910_EFT,116,2,Lesson 4,96,candidate only
+C0910_EFT,116,3,A.,86,candidate only
+C0910_EFT,116,9,B.,96,candidate only
+C0910_EFT,117,2,C.,84,candidate only
+C0910_EFT,117,6,D.,95,candidate only
+C0910_EFT,117,15,E.,93,candidate only
+C0910_EFT,117,16,F.,92,candidate only
+C0910_EFT,119,2,Lesson 1,97,candidate only
+C0910_EFT,119,3,A.,94,candidate only
+C0910_EFT,119,5,B.,92,candidate only
+C0910_EFT,121,2,D.,90,candidate only
+C0910_EFT,121,14,E.,88,candidate only
+C0910_EFT,121,15,F.,93,candidate only
+C0910_EFT,122,2,Lesson 2,96,candidate only
+C0910_EFT,122,3,A.,88,candidate only
+C0910_EFT,122,15,B.,88,candidate only
+C0910_EFT,124,2,C.,89,candidate only
+C0910_EFT,124,13,D.,91,candidate only
+C0910_EFT,124,14,E.,91,candidate only
+C0910_EFT,124,20,F.,81,candidate only
+C0910_EFT,125,2,Lesson 3,96,candidate only
+C0910_EFT,125,3,A.,90,candidate only
+C0910_EFT,125,6,B.,96,candidate only
+C0910_EFT,125,13,C.,96,candidate only
+C0910_EFT,126,32,D.,95,candidate only
+C0910_EFT,126,34,E.,96,candidate only
+C0910_EFT,128,2,Lesson 1,96,candidate only
+C0910_EFT,128,3,A.,89,candidate only
+C0910_EFT,128,32,B.,96,candidate only
+C0910_EFT,128,35,C.,75,candidate only
+C0910_EFT,129,28,D.,94,candidate only
+C0910_EFT,129,29,E.,93,candidate only
+C0910_EFT,130,2,Lesson 2,96,candidate only
+C0910_EFT,130,3,A.,93,candidate only
+C0910_EFT,130,7,B.,91,candidate only
+C0910_EFT,130,14,C.,92,candidate only
+C0910_EFT,131,2,D.,83,candidate only
+C0910_EFT,131,14,E.,92,candidate only
+C0910_EFT,131,19,F.,89,candidate only
+C0910_EFT,131,21,G.,89,candidate only
+C0910_EFT,132,2,Lesson 3,95,candidate only
+C0910_EFT,132,3,A.,94,candidate only
+C0910_EFT,132,17,B.,95,candidate only
+C0910_EFT,133,17,C.,96,candidate only
+C0910_EFT,134,2,D.,90,candidate only
+C0910_EFT,134,8,E.,96,candidate only
+C0910_EFT,135,2,Lesson 4,97,candidate only
+C0910_EFT,135,3,A.,91,candidate only
+C0910_EFT,135,5,B.,75,candidate only
+C0910_EFT,136,2,C.,88,candidate only
+C0910_EFT,136,7,D.,92,candidate only
+C0910_EFT,136,16,E.,88,candidate only
+C0910_EFT,138,2,Lesson 1,96,candidate only
+C0910_EFT,138,3,A.,83,candidate only
+C0910_EFT,138,8,B.,81,candidate only
+C0910_EFT,139,2,C.,87,candidate only
+C0910_EFT,139,10,Lesson 2,96,candidate only
+C0910_EFT,139,11,A.,87,candidate only
+C0910_EFT,140,18,Lesson 3,97,candidate only
+C0910_EFT,140,19,A.,85,candidate only
+C0910_EFT,142,2,B.,95,candidate only
+C0910_EFT,142,11,Lesson 4,97,candidate only
+C0910_EFT,142,12,A.,91,candidate only
+C0910_EFT,142,16,B.,89,candidate only
+C0910_EFT,144,2,Lesson 5,96,candidate only
+C0910_EFT,144,3,A.,74,candidate only
+C0910_EFT,144,7,B.,96,candidate only
+C0910_EFT,144,28,C.,86,candidate only
+C0910_EFT,145,7,Lesson 6,95,candidate only
+C0910_EFT,145,8,A.,89,candidate only
+C0910_EFT,145,18,B.,77,candidate only
+C0910_EFT,146,23,Lesson 7,95,candidate only
+C0910_EFT,146,24,A.,88,candidate only
+C0910_EFT,148,2,B.,87,candidate only
+C0910_EFT,148,25,Lesson 8,95,candidate only
+C0910_EFT,148,26,A.,90,candidate only
+C0910_EFT,149,23,B.,95,candidate only
+C0910_EFT,150,2,C.,91,candidate only
+C0910_EFT,150,15,Lesson 9,96,candidate only
+C0910_EFT,150,16,A.,93,candidate only
+C0910_EFT,150,26,B.,83,candidate only
+C0910_EFT,152,12,D.,90,candidate only
+C0910_EFT,152,18,Lesson 10,96,candidate only
+C0910_EFT,152,19,A.,88,candidate only
+C0910_EFT,152,25,B.,96,candidate only
+C0910_EFT,154,2,Lesson 11,96,candidate only
+C0910_EFT,154,3,A.,89,candidate only
+C0910_EFT,157,2,Lesson 1,96,candidate only
+C0910_EFT,157,3,A.,90,candidate only
+C0910_EFT,157,23,B.,96,candidate only
+C0910_EFT,158,10,C.,91,candidate only
+C0910_EFT,159,2,D.,95,candidate only
+C0910_EFT,159,4,E.,96,candidate only
+C0910_EFT,159,14,F.,95,candidate only
+C0910_EFT,160,2,Lesson 2,95,candidate only
+C0910_EFT,160,3,A.,93,candidate only
+C0910_EFT,161,2,B.,94,candidate only
+C0910_EFT,161,4,C.,90,candidate only
+C0910_EFT,161,5,D.,89,candidate only
+C0910_EFT,161,29,E.,92,candidate only
+C0910_EFT,162,2,F.,95,candidate only
+C0910_EFT,162,12,G.,91,candidate only
+C0910_EFT,162,14,Lesson 3,96,candidate only
+C0910_EFT,162,15,A.,85,candidate only
+C0910_EFT,163,13,B.,89,candidate only
+C0910_EFT,164,4,D.,96,candidate only
+C0910_EFT,164,6,E.,96,candidate only
+C0910_EFT,164,24,Lesson 4,96,candidate only
+C0910_EFT,164,25,A.,89,candidate only
+C0910_EFT,164,27,B.,91,candidate only
+C0910_EFT,166,11,D.,94,candidate only
+C0910_EFT,166,14,E.,95,candidate only
+C0910_EFT,170,2,Lesson 1,96,candidate only
+C0910_EFT,170,3,A.,97,candidate only
+C0910_EFT,170,5,B.,90,candidate only
+C0910_EFT,172,28,C.,96,candidate only
+C0910_EFT,173,2,D.,93,candidate only
+C0910_EFT,173,12,E.,96,candidate only
+C0910_EFT,174,2,Lesson 2,96,candidate only
+C0910_EFT,174,3,A.,97,candidate only
+C0910_EFT,175,2,B.,96,candidate only
+C0910_EFT,175,5,C.,96,candidate only
+C0910_EFT,175,20,D.,96,candidate only
+C0910_EFT,175,21,E.,96,candidate only
+C0910_EFT,176,2,Lesson 3,96,candidate only
+C0910_EFT,176,3,A.,96,candidate only
+C0910_EFT,179,5,B.,96,candidate only
+C0910_EFT,179,14,C.,96,candidate only
+C0910_EFT,181,2,Lesson 1,96,candidate only
+C0910_EFT,181,3,A.,95,candidate only
+C0910_EFT,181,10,B.,96,candidate only
+C0910_EFT,183,12,D.,96,candidate only
+C0910_EFT,184,6,E.,91,candidate only
+C0910_EFT,184,9,F.,95,candidate only
+C0910_EFT,185,12,G.,88,candidate only
+C0910_EFT,185,18,H.,96,candidate only
+C0910_EFT,185,22,I.,90,candidate only
+C0910_EFT,186,2,Lesson 2,96,candidate only
+C0910_EFT,186,3,A.,95,candidate only
+C0910_EFT,186,9,B.,96,candidate only
+C0910_EFT,187,19,C.,96,candidate only
+C0910_EFT,188,2,D.,97,candidate only
+C0910_EFT,188,28,E.,91,candidate only
+C0910_EFT,189,14,F.,95,candidate only
+C0910_EFT,189,16,G.,96,candidate only
+C0910_EFT,191,2,Lesson 1,95,candidate only
+C0910_EFT,191,3,A.,90,candidate only
+C0910_EFT,191,9,B.,96,candidate only
+C0910_EFT,192,16,D.,96,candidate only
+C0910_EFT,192,17,E.,96,candidate only
+C0910_EFT,193,2,F.,94,candidate only
+C0910_EFT,193,5,G.,93,candidate only
+C0910_EFT,193,24,H.,93,candidate only
+C0910_EFT,193,26,Listening text 10,96,candidate only
+C0910_EFT,194,7,Lesson 2,97,candidate only
+C0910_EFT,194,8,A.,90,candidate only
+C0910_EFT,194,12,B.,96,candidate only
+C0910_EFT,195,21,C.,93,candidate only
+C0910_EFT,195,24,D.,93,candidate only
+C0910_EFT,196,2,E.,96,candidate only
+C0910_EFT,196,8,F.,96,candidate only
+C0910_EFT,197,13,Lesson 3,97,candidate only
+C0910_EFT,197,14,A.,93,candidate only
+C0910_EFT,197,17,B.,95,candidate only
+C0910_EFT,198,6,C.,87,candidate only
+C0910_EFT,199,15,D.,88,candidate only
+C0910_EFT,199,18,E.,96,candidate only
+C0910_EFT,200,2,F.,95,candidate only
+C0910_EFT,201,20,A.,96,candidate only
+C0910_EFT,205,2,B.,96,candidate only
+C0910_EFT,205,18,C.,94,candidate only
+C0910_EFT,205,26,D.,96,candidate only
+C0910_GC,6,4,A.,96,candidate only
+C0910_GC,7,2,Activity 1,85,candidate only
+C0910_GC,8,2,Activity 2,93,candidate only
+C0910_GC,8,16,B.,96,candidate only
+C0910_GC,9,2,C.,96,candidate only
+C0910_GC,9,10,D.,96,candidate only
+C0910_GC,9,16,Activity 3,90,candidate only
+C0910_GC,9,18,Activity 4,93,candidate only
+C0910_GC,10,2,1/2:,95,candidate only
+C0910_GC,10,3,A.,96,candidate only
+C0910_GC,11,2,B.,95,candidate only
+C0910_GC,13,2,D.,96,candidate only
+C0910_GC,13,18,Activity 1,93,candidate only
+C0910_GC,13,22,Activity 2,90,candidate only
+C0910_GC,14,2,1/3:,96,candidate only
+C0910_GC,14,3,A.,96,candidate only
+C0910_GC,14,10,B.,96,candidate only
+C0910_GC,14,15,Activity 1,93,candidate only
+C0910_GC,14,21,Activity 2,91,candidate only
+C0910_GC,15,4,Activity 3,92,candidate only
+C0910_GC,15,6,Activity 4,82,candidate only
+C0910_GC,16,3,1/4:,96,candidate only
+C0910_GC,16,6,A.,96,candidate only
+C0910_GC,17,11,Activity 1,91,candidate only
+C0910_GC,17,19,B.,96,candidate only
+C0910_GC,18,18,Activity 2,91,candidate only
+C0910_GC,18,19,Activity 3,89,candidate only
+C0910_GC,19,6,A.,96,candidate only
+C0910_GC,21,10,Activity 1,96,candidate only
+C0910_GC,21,23,Activity 2,91,candidate only
+C0910_GC,22,24,Activity 3,89,candidate only
+C0910_GC,23,20,Activity 4,92,candidate only
+C0910_GC,25,14,Activity 5,97,candidate only
+C0910_GC,26,2,Activity 6,97,candidate only
+C0910_GC,27,2,A.,90,candidate only
+C0910_GC,30,7,Activity 1,91,candidate only
+C0910_GC,31,2,Activity 2,92,candidate only
+C0910_GC,31,17,Activity 3,92,candidate only
+C0910_GC,32,4,Activity 4,90,candidate only
+C0910_GC,32,18,Activity 5,97,candidate only
+C0910_GC,33,8,Activity 6,97,candidate only
+C0910_GC,34,2,Activity 7,94,candidate only
+C0910_GC,35,2,Activity 8,85,candidate only
+C0910_GC,35,22,Activity9,96,candidate only
+C0910_GC,36,2,Activity 10,96,candidate only
+C0910_GC,36,7,C.,74,candidate only
+C0910_GC,36,16,Activity 11,96,candidate only
+C0910_GC,37,7,Activity 12,97,candidate only
+C0910_GC,37,10,Activity 13,97,candidate only
+C0910_GC,37,12,Activity 14,97,candidate only
+C0910_GC,38,12,A.,96,candidate only
+C0910_GC,40,19,Activity 1,93,candidate only
+C0910_GC,41,2,Activity 2,93,candidate only
+C0910_GC,41,8,Activity 3,90,candidate only
+C0910_GC,41,13,Activity 4,90,candidate only
+C0910_GC,42,10,4/2:,96,candidate only
+C0910_GC,42,12,A.,96,candidate only
+C0910_GC,44,15,Activity 1,91,candidate only
+C0910_GC,45,2,Activity 2,92,candidate only
+C0910_GC,46,2,4/3:,96,candidate only
+C0910_GC,46,5,A.,92,candidate only
+C0910_GC,47,17,B.,96,candidate only
+C0910_GC,48,6,C.,93,candidate only
+C0910_GC,49,2,Activity 1,91,candidate only
+C0910_GC,49,10,Activity 2,92,candidate only
+C0910_GC,50,2,4/4:,96,candidate only
+C0910_GC,50,4,A.,89,candidate only
+C0910_GC,52,2,Activity 1,80,candidate only
+C0910_GC,53,2,4/5:,96,candidate only
+C0910_GC,53,4,A.,96,candidate only
+C0910_GC,55,2,Activity 1,91,candidate only
+C0910_GC,55,16,Activity 2,92,candidate only
+C0910_GC,56,5,Activity 3,93,candidate only
+C0910_GC,56,11,4/6:,96,candidate only
+C0910_GC,56,13,A.,92,candidate only
+C0910_GC,58,13,Activity 1,91,candidate only
+C0910_GC,58,15,Activity 2,93,candidate only
+C0910_GC,59,11,Activity 3,86,candidate only
+C0910_GC,60,2,4/7:,96,candidate only
+C0910_GC,60,4,A.,97,candidate only
+C0910_GC,61,2,Activity 1,88,candidate only
+C0910_GC,61,11,4/8:,97,candidate only
+C0910_GC,61,13,A.,97,candidate only
+C0910_GC,62,17,Activity 1,91,candidate only
+C0910_GC,63,5,Activity 2,92,candidate only
+C0910_GC,64,2,4/9:,97,candidate only
+C0910_GC,64,4,A.,95,candidate only
+C0910_GC,65,7,Activity 1,96,candidate only
+C0910_GC,65,16,Activity 2,92,candidate only
+C0910_GC,66,2,Activity 3,96,candidate only
+C0910_GC,67,2,4/10:,96,candidate only
+C0910_GC,67,4,A.,80,candidate only
+C0910_GC,67,19,B.,96,candidate only
+C0910_GC,68,19,Activity 1,92,candidate only
+C0910_GC,69,6,Activity 2,92,candidate only
+C0910_GC,70,2,4/11:,94,candidate only
+C0910_GC,70,15,A.,70,candidate only
+C0910_GC,72,12,Activity 1,85,candidate only
+C0910_GC,74,12,Activity 1,90,candidate only
+C0910_GC,75,8,Activity 2,97,candidate only
+C0910_GC,75,18,Activity 3,96,candidate only
+C0910_GC,76,2,Activity 4,97,candidate only
+C0910_GC,77,17,Activity 1,96,candidate only
+C0910_GC,79,5,A.,97,candidate only
+C0910_GC,81,6,Activity 1,93,candidate only
+C0910_GC,81,9,5/2:,89,candidate only
+C0910_GC,81,10,A.,78,candidate only
+C0910_GC,84,7,Activity 1,91,candidate only
+C0910_GC,86,2,5/3:,93,candidate only
+C0910_GC,86,4,A.,97,candidate only
+C0910_GC,88,9,Activity 1,89,candidate only
+C0910_GC,88,21,Activity 2,91,candidate only
+C0910_GC,89,2,5/4:,88,candidate only
+C0910_GC,89,7,A.,93,candidate only
+C0910_GC,90,16,Activity 1,90,candidate only
+C0910_GC,92,2,5/5:,95,candidate only
+C0910_GC,92,4,A.,97,candidate only
+C0910_GC,94,10,Activity 1,87,candidate only
+C0910_GC,96,2,5/6:,90,candidate only
+C0910_GC,96,4,A.,96,candidate only
+C0910_GC,99,2,Activity 1,91,candidate only
+C0910_GC,100,2,Activity 2,91,candidate only
+C0910_GC,101,2,5/7:,90,candidate only
+C0910_GC,101,3,A.,97,candidate only
+C0910_GC,102,3,A.,95,candidate only
+C0910_GC,102,17,B.,95,candidate only
+C0910_GC,102,22,C.,96,candidate only
+C0910_GC,103,2,D.,96,candidate only
+C0910_GC,103,8,E.,96,candidate only
+C0910_GC,103,14,Activity 1,83,candidate only
+C0910_GC,104,3,6/2:,93,candidate only
+C0910_GC,104,9,A.,96,candidate only
+C0910_GC,106,3,B.,96,candidate only
+C0910_GC,106,18,Activity 1,91,candidate only
+C0910_GC,107,6,Activity 2,91,candidate only
+C0910_GC,108,2,6/3:,94,candidate only
+C0910_GC,108,4,A.,88,candidate only
+C0910_GC,110,7,Activity 1,96,candidate only
+C0910_GC,110,14,Activity 2,97,candidate only
+C0910_GC,110,17,Activity 3,96,candidate only
+C0910_GC,111,13,Activity 4,97,candidate only
+C0910_GC,112,6,Activity 5,96,candidate only
+C0910_GC,112,17,6/4:,94,candidate only
+C0910_GC,112,19,A.,96,candidate only
+C0910_GC,114,2,Activity 1,91,candidate only
+C0910_GC,114,17,Activity 2,91,candidate only
+C0910_GC,116,3,A.,97,candidate only
+C0910_GC,116,16,B.,96,candidate only
+C0910_GC,117,15,7/2:,94,candidate only
+C0910_GC,117,17,A.,94,candidate only
+C0910_GC,118,8,B.,96,candidate only
+C0910_GC,120,2,7/3:,92,candidate only
+C0910_GC,120,3,A.,97,candidate only
+C0910_GC,121,4,B.,95,candidate only
+C0910_GC,123,3,A.,90,candidate only
+C0910_GC,123,14,B.,96,candidate only
+C0910_GC,125,6,Activity 1,95,candidate only
+C0910_GC,125,12,D.,96,candidate only
+C0910_GC,127,2,8/2:,94,candidate only
+C0910_GC,127,5,A.,90,candidate only
+C0910_GC,127,15,B.,92,candidate only
+C0910_GC,127,26,Activity 1,92,candidate only
+C0910_GC,128,8,8/3:,96,candidate only
+C0910_GC,128,11,A.,97,candidate only
+C0910_GC,129,4,B.,96,candidate only
+C0910_GC,129,14,Activity 1,84,candidate only
+C0910_GC,130,12,Activity 2,87,candidate only
+C0910_GC,130,25,Activity 3,89,candidate only
+C0910_GC,131,6,A.,97,candidate only
+C0910_GC,132,6,Activity 1,92,candidate only
+C0910_GC,132,7,B.,95,candidate only
+C0910_GC,135,22,Activity 2,97,candidate only
+C0910_GC,136,4,Activity 3,97,candidate only
+C0910_GC,136,12,9/2:,92,candidate only
+C0910_GC,136,14,A.,96,candidate only
+C0910_GC,137,6,Activity 1,85,candidate only
+C0910_GC,137,18,B.,95,candidate only
+C0910_GC,138,20,Activity 2,91,candidate only
+C0910_GC,139,2,Activity 3,89,candidate only
+C0910_GC,140,2,9/3:,97,candidate only
+C0910_GC,140,8,A.,97,candidate only
+C0910_GC,141,2,Activity 1,96,candidate only
+C0910_GC,141,11,Activity 2,96,candidate only
+C0910_GC,141,19,Activity 3,97,candidate only
+C0910_GC,142,2,B.,94,candidate only
+C0910_GC,143,2,Activity 1,83,candidate only
+C0910_GC,143,9,Activity 2,97,candidate only
+C0910_GC,144,2,Activity 3,97,candidate only
+C0910_GC,144,19,Activity 4,97,candidate only
+C0910_GC,145,11,Activity 5,97,candidate only
+C0910_GC,146,2,9/4:,91,candidate only
+C0910_GC,146,5,A.,97,candidate only
+C0910_GC,146,21,Activity 1,96,candidate only
+C0910_GC,148,18,Activity 2,97,candidate only
+C0910_GC,149,11,Activity 3,97,candidate only
+C0910_GC,149,29,I.,94,candidate only
+C0910_GC,150,2,9/5:,66,candidate only
+C0910_GC,150,5,A.,95,candidate only
+C0910_GC,151,11,B.,95,candidate only
+C0910_GC,152,7,D.,95,candidate only
+C0910_GC,152,13,E.,95,candidate only
+C0910_GC,152,18,F.,90,candidate only
+C0910_GC,153,2,Activity 1,97,candidate only
+C0910_GC,153,15,Activity 2,97,candidate only
+C0910_GC,154,14,Activity 3,91,candidate only
+C0910_GC,155,2,9/6:,96,candidate only
+C0910_GC,155,5,A.,96,candidate only
+C0910_GC,156,20,Activity 1,97,candidate only
+C0910_GC,157,17,Activity 2,97,candidate only
+C0910_GC,158,2,9/7:,96,candidate only
+C0910_GC,158,3,A.,97,candidate only
+C0910_GC,158,21,Activity 1,97,candidate only
+C0910_GC,162,2,Activity 2,92,candidate only
+C0910_GC,162,15,Activity 3,97,candidate only
+C0910_GC,163,2,Activity 4,97,candidate only
+C0910_GC,164,2,9/8:,96,candidate only
+C0910_GC,171,2,Activity 1,88,candidate only
+C0910_GC,172,5,A.,96,candidate only
+C0910_GC,174,10,Activity 1,92,candidate only
+C0910_GC,175,6,Activity 2,93,candidate only
+C0910_GC,176,2,Activity 3,90,candidate only
+C0910_GC,179,2,Activity 1,92,candidate only
+C0910_GC,180,2,Activity 2,97,candidate only
+C0910_GC,181,7,Activity 3,96,candidate only
+C0910_GC,182,2,11/2:,96,candidate only
+C0910_GC,182,5,A.,86,candidate only
+C0910_GC,183,2,Activity 1,91,candidate only
+C0910_GC,183,17,Activity 2,93,candidate only
+C0910_GC,187,2,Activity 1,73,candidate only
+C0910_GC,187,19,Activity 2,93,candidate only
+C0910_GC,188,11,Activity 3,96,candidate only
+C0910_GC,189,15,Activity 4,97,candidate only
+C0910_GC,191,2,Activity 5,80,candidate only
+C0910_GC,192,2,Activity 6,89,candidate only
+C0910_GC,193,23,Activity 7,93,candidate only
+C0910_GC,194,17,Activity 8,94,candidate only
+C0910_GC,195,2,Activity 9,97,candidate only
+C0910_GC,196,3,A.,97,candidate only
+C0910_GC,198,2,B.,94,candidate only
+C0910_GC,200,9,Activity 1,96,candidate only
+C0910_GC,201,13,Activity 2,97,candidate only
+C0910_GC,202,14,13/2:,96,candidate only
+C0910_GC,202,15,A.,96,candidate only
+C0910_GC,203,6,Activity 1,97,candidate only
+C0910_GC,203,18,Activity 2,97,candidate only
+C0910_GC,204,8,Activity 3,97,candidate only
+C0910_GC,205,11,Activity 4,97,candidate only
+C0910_GC,206,12,Activity 5,97,candidate only
+C0910_GC,207,2,B.,96,candidate only
+C0910_GC,208,2,Activity 6,97,candidate only
+C0910_GC,209,2,Activity 7,97,candidate only
+C0910_GC,210,2,Activity 8,92,candidate only
+C0910_GC,211,2,Activity 9,96,candidate only
+C0910_GC,217,2,14/2:,96,candidate only
+C0910_GC,217,3,A.,96,candidate only
+C0910_GC,218,13,B.,96,candidate only
+C0910_GC,221,8,D.,94,candidate only
+C0910_GC,222,10,Activity 1,96,candidate only
+C0910_GC,223,2,E.,96,candidate only
+C0910_GC,223,16,Activity 1,96,candidate only
+C0910_GC,224,2,Activity 2,97,candidate only
+C0910_GC,224,5,Activity 3,97,candidate only
+C0910_GC,224,8,Activity 4,97,candidate only
+C0910_GC,224,15,14/3:,96,candidate only
+C0910_GC,224,16,A.,96,candidate only
+C0910_GC,225,2,14/4:,95,candidate only
+C0910_GC,225,4,A.,96,candidate only
+C0910_GC,226,3,A.,96,candidate only
+C0910_GC,226,11,B.,96,candidate only
+C0910_GC,227,8,Activity 1,96,candidate only
+C0910_GC,230,13,Activity 1,97,candidate only
+C0910_GC,230,19,Activity 2,97,candidate only
+C0910_GC,231,2,A.,93,candidate only
+C0910_GC,232,11,B.,75,candidate only
+C0910_GC,232,21,Activity 3,97,candidate only
+C0910_GC,234,3,Activity 1,97,candidate only
+C0910_GC,235,12,Activity 2,97,candidate only
+C0910_GC,242,9,Activity 1,97,candidate only
+C0910_GC,243,17,Activity 2,97,candidate only
+C0910_GC,243,20,Activity 3,96,candidate only
+C0910_GC,244,10,Activity 4,97,candidate only
+C0910_GC,245,4,Activity 5,97,candidate only
+C0910_GC,246,3,17/2:,96,candidate only
+C0910_GC,246,14,Activity 1,97,candidate only
+C0910_GC,247,5,Activity 2,97,candidate only
+C0910_GC,249,2,Activity 3,97,candidate only
+C0910_GC,249,11,Activity 4,97,candidate only
+C0910_GC,250,2,17/3:,96,candidate only
+C0910_GC,250,12,Activity 1,96,candidate only
+C0910_GC,250,22,Activity 2,97,candidate only
+C0910_GC,251,3,A.,96,candidate only
+C0910_GC,251,12,B.,94,candidate only
+C0910_GC,252,9,Activity 3,97,candidate only
+C0910_GC,252,13,Activity 4,97,candidate only
+C0910_GC,252,18,D.,96,candidate only
+C0910_GC,253,9,Activity 5,96,candidate only
+C0910_GC,253,11,E.,95,candidate only
+C0910_GC,254,9,Activity 6,97,candidate only
+C0910_GC,255,3,Activity 7,97,candidate only
+C0910_GC,255,14,17/4:,96,candidate only
+C0910_GC,257,20,Activity 1,96,candidate only
+C0910_GC,257,24,Activity 2,97,candidate only
+C0910_GC,258,2,17/5:,96,candidate only
+C0910_GC,258,5,A.,97,candidate only
+C0910_GC,260,15,Activity 1,96,candidate only
+C0910_GC,261,2,17/6:,95,candidate only
+C0910_GC,261,22,Activity 1,97,candidate only
+C0910_GC,263,7,Activity 2,97,candidate only
+C0910_GC,263,13,17/7:,96,candidate only
+C0910_GC,264,25,Activity 1,96,candidate only
+C0910_GC,265,2,17/8:,96,candidate only
+C0910_GC,265,4,A.,96,candidate only
+C0910_GC,265,21,B.,96,candidate only
+C0910_GC,266,13,C.,95,candidate only
+C0910_GC,267,14,Activity 1,95,candidate only
+C0910_GC,268,4,A.,97,candidate only
+C0910_GC,268,16,A.,96,candidate only
+C0910_GC,269,19,B.,94,candidate only
+C0910_GC,271,2,Activity 1,96,candidate only
+C0910_GC,271,4,Activity 2,97,candidate only
+C0910_GC,271,10,18/2:,96,candidate only
+C0910_GC,271,11,A.,95,candidate only
+C0910_GC,273,6,B.,96,candidate only
+C0910_GC,276,2,Activity 1,97,candidate only
+C0910_GC,276,8,Activity 2,97,candidate only
+C0910_GC,276,14,Activity 3,97,candidate only
+C0910_GC,276,18,Activity 4,97,candidate only
+C0910_GC,277,2,Activity 5,97,candidate only
+C0910_GC,277,11,Activity 6,97,candidate only
+C0910_GC,278,22,Activity 1,95,candidate only
+C0910_GC,279,5,Activity 2,97,candidate only
+C0910_GC,279,20,Activity 3,95,candidate only
+C0910_GC,280,6,Activity 4,96,candidate only
+C0910_GC,280,17,Activity 5,95,candidate only
+C0910_GC,281,3,Activity 6,97,candidate only
+C0910_GC,281,10,Activity 7,97,candidate only
+C0910_GC,285,22,Activity 1,96,candidate only
+C0910_GC,288,2,Activity 2,97,candidate only
+C0910_GC,289,16,Activity 3,96,candidate only
+C0910_GC,290,2,Activity 4,97,candidate only
+C0910_GC,291,2,Activity 5,97,candidate only
+C0910_GC,294,16,Activity 1,97,candidate only
+C0910_GC,295,18,Activity 2,97,candidate only
+C0910_GC,296,6,Activity 3,94,candidate only
+C0910_GC,296,19,Activity 4,96,candidate only
+C0910_GC,299,2,Activity 5,97,candidate only
+C0910_GC,301,9,Activity 6,97,candidate only
+C0910_GC,302,11,Activity 7,96,candidate only
+C0910_GC,304,2,Activity 8,97,candidate only

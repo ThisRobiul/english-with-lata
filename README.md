@@ -1,4 +1,4 @@
-# English with Lata
+# English with Lota
 
 [Learning site](https://english.shebayan.com/) · [Private classroom](https://english.shebayan.com/classroom/login) · [Case study](docs/CASE_STUDY.md) · [QA](docs/QA_REPORT.md)
 

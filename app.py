@@ -431,6 +431,8 @@ def home():
     if u.role == "owner":
         return view(
             "owner",
+            pending=Attempt.query.filter_by(closed=True, released=False).count(),
+            scheduled=Task.query.filter(Task.opens > now()).count(),
             batches=Batch.query.all(),
             students=User.query.filter_by(role="student").all(),
             tasks=Task.query.order_by(Task.id.desc()).all(),
@@ -445,7 +447,11 @@ def home():
         "student",
         b=b,
         tasks=Task.query.filter_by(batch=b.id).all() if b.active else [],
-        posts=Post.query.filter_by(grade=b.grade, status="published").all(),
+        posts=(
+            Post.query.filter_by(grade=b.grade, status="published").all()
+            if b.active
+            else []
+        ),
         attempts={a.task: a for a in Attempt.query.filter_by(student=u.id)},
         now=now(),
     )
@@ -563,6 +569,53 @@ def item():
     return go()
 
 
+@app.post("/bank-import")
+def bank_import():
+    guard(True)
+    text = field("csv", 75000)
+    rows = []
+    seen = set()
+    try:
+        lines = list(csv.reader(io.StringIO(text), strict=True))
+        if not 1 <= len(lines) <= 100:
+            abort(400)
+        for no, line in enumerate(lines, 1):
+            grade, paper, topic, stem, options, key, why, marks = [
+                x.strip() for x in line
+            ]
+            if (
+                grade not in ("6", "7", "8", "9", "10")
+                or paper not in ("1", "2")
+                or not 0 < len(topic) <= 120
+                or not 0 < len(key) <= 2000
+                or len(why) > 2000
+                or len(options) > 1200
+            ):
+                abort(400)
+            q = question(stem, options, key, why, int(marks))
+            fp = digest(grade + paper + " ".join(stem.casefold().split()))
+            if fp in seen or Item.query.filter_by(fingerprint=fp).first():
+                return go(f"সারি {no} আগেই আছে। এই ফাইল থেকে কিছু যোগ হয়নি।")
+            seen.add(fp)
+            rows.append(
+                Item(
+                    grade=int(grade),
+                    paper=int(paper),
+                    topic=topic,
+                    body=q,
+                    fingerprint=fp,
+                )
+            )
+    except (ValueError, csv.Error):
+        return go("আটটি কলাম ও সঠিক নম্বর দিন। কিছু যোগ হয়নি।")
+    if request.form.get("confirm") != digest(text):
+        return view("preview", rows=rows, raw=text, checksum=digest(text))
+    db.session.add_all(rows)
+    audit("import " + str(len(rows)))
+    db.session.commit()
+    return go(f"{len(rows)}টি প্রশ্ন যুক্ত হয়েছে।")
+
+
 @app.post("/schedule")
 def schedule():
     guard(True)
@@ -576,15 +629,26 @@ def schedule():
         pool = pool.filter_by(topic=field("topic"))
     ids = request.form.getlist("items")
     if ids:
+        if len(ids) > 50 or not all(
+            i.isascii() and i.isdigit() and len(i) < 10 for i in ids
+        ):
+            abort(400)
         rows = pool.filter(Item.id.in_(ids)).all()
         if len(rows) != len(ids) or set(ids) != {str(x.id) for x in rows}:
             abort(400)
+        rows = sorted(rows, key=lambda x: ids.index(str(x.id)))
     else:
         count = num("count", 1, 50)
-        rows = pool.all()
+        rows = pool.order_by(Item.id).all()
         if count > len(rows):
-            return go("প্রয়োজনীয় প্রশ্ন নেই। শ্রেণি, পত্র বা সংখ্যা বদলান।")
-        rows = random.SystemRandom().sample(rows, count)
+            return go(
+                f"প্রয়োজন {count}টি, পাওয়া গেছে {len(rows)}টি। আরও {count-len(rows)}টি প্রশ্ন প্রয়োজন।"
+            )
+        seed = field("seed", 48, True)
+        if seed:
+            rows = sorted(rows, key=lambda x: digest(seed + "-" + str(x.id)))[:count]
+        else:
+            rows = random.SystemRandom().sample(rows, count)
     total = sum(i.body["marks"] for i in rows)
     start = dt("start")
     end = dt("end")
@@ -605,7 +669,10 @@ def schedule():
             ends=end,
             total=total,
             minutes=num("minutes", 1, 43200),
-            snapshot=[x.body for x in rows],
+            snapshot=[
+                dict(x.body, item_id=x.id, topic=x.topic, paper=x.paper, version=1)
+                for x in rows
+            ],
         )
     )
     audit("schedule")
