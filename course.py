@@ -109,6 +109,9 @@ for r in records:
                     example + " · " + pos + " · " + m,
                 ]
             )
+from eft import extend
+
+extend(add, catalog, records)
 for r in records:
     for stem, opts, key, why in r["q"]:
         assert len(set(opts)) == len(opts) and opts.count(key) == 1 and why, stem
@@ -138,7 +141,11 @@ with open("docs/coverage.csv", "w") as f:
                     sum("qa" in r for r in a),
                     sum(r["k"] == "Writing" for r in a),
                     "reference only",
-                    "pending",
+                    (
+                        "Ready for Teacher Review"
+                        if any(x.get("guide") for x in a)
+                        else "pending"
+                    ),
                     "partial" if a else "not mapped",
                 ]
             )

@@ -11,3 +11,5 @@ main[tabindex="-1"]:focus{outline:none}
 .word .usage{grid-column:1/-1;color:var(--muted);font:17px/1.5 Georgia,serif}.word small{display:block}
 
 #workspace:has(>noscript){min-height:100vh}
+.worksheet{display:none}.pair{display:block;width:100%;margin:.5rem 0}.pair[aria-invalid=true]{border:2px solid #a72c23}.afterReading .tools{flex-wrap:wrap}.usage small{display:block;font:16px/1.65 system-ui,sans-serif}
+@media print{body:has(>.worksheet)>:not(.worksheet){display:none!important}.worksheet{display:block;color:black;font-size:11pt}.worksheet li{break-inside:avoid;margin:6pt 0}.worksheet h3{break-after:avoid}}

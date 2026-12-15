@@ -1,0 +1,54 @@
+পরিচয় জানতে চাওয়া, কথার গুরুত্বপূর্ণ শব্দে জোর দেওয়া এবং পেশা ও এই মুহূর্তের কাজ আলাদা করা।|কেউ ঢাকায় থাকে কিন্তু আজ বগুড়া থেকে এসেছে। তার বাড়ি আর আজকের যাত্রা নিয়ে দুটি প্রশ্ন কী হবে?|নাম, নিজের দেশ বা শহর এবং এই মুহূর্তের কাজ লিখে তিন কলামের ছক পূরণ করো।|James — England — মেলায় পরিচিত হচ্ছে। Robert — Australia — ঢাকায় কর্মকর্তার সঙ্গে কথা বলছে। Sajed — Sylhet — নতুন সহপাঠীর সঙ্গে কথা বলছে।
+9|A i · A1|Meeting at a book fair|মামুন পরিচয় করাচ্ছে। চারপাশের শব্দে আকাশ নামটি ধরতে পারেনি। সে ভদ্রভাবে সমস্যাটি জানায়। জেমস পুরো নাম বলার পর আকাশ তার দেশ জানতে চায়।|তিন বন্ধু মিলে স্টেশনে পরিচয়ের অভিনয় করো। নামটি আবার জানতে চাওয়ার সময় name শব্দে জোর দাও।
+noise|নয়েজ|গোলমাল|noun|nɔɪz|sound|silence|The noise woke my brother.|গোলমালে আমার ভাই জেগে উঠল।
+stranger|স্ট্রেইনজার|অপরিচিত ব্যক্তি|noun|ˈstreɪndʒə|unknown person|acquaintance|A stranger asked for directions.|একজন অপরিচিত লোক পথ জানতে চাইলেন।
+catch|ক্যাচ|শুনে বুঝতে পারা|verb|kætʃ|hear clearly|miss|Did you catch the last word?|শেষ শব্দটি কি বুঝতে পেরেছ?
+Why does Akash need the name again?|There is too much noise|James is leaving|The fair is closed|Mamun is absent|ভিড়ের শব্দে আকাশ নামটি স্পষ্ট শোনেনি।
+James comes from Australia.|False|জেমস ইংল্যান্ড থেকে এসেছে। অস্ট্রেলিয়ার কথা পরের সংলাপে।
+What could Akash say politely?|আকাশ কীভাবে অনুরোধ করতে পারে?|Could you repeat your name, please?|অনুগ্রহ করে নামটি আবার বলবেন?
+Where ___ James from?|is|are|do|James একবচন। পরিচয় জানতে be-এর রূপ is বসে।
+
+10|A ii · A2|Two places, two questions|ঢাকা বিমানবন্দরে কর্মকর্তা রবার্ট স্মিথের পরিচয় নেন। অস্ট্রেলিয়া তার নিজের দেশ। লন্ডন হলো যে জায়গা থেকে সে এবার যাত্রা করেছে। প্রশ্নে now থাকায় সময়ের সীমা বদলেছে।|দেশের নাম ও যাত্রার শহর আলাদা করে লেখো। জোড়ায় একবার come আর একবার coming ব্যবহার করে প্রশ্ন করো।
+officer|অফিসার|কর্মকর্তা|noun|ˈɒfɪsə|official|—|The officer checked my form.|কর্মকর্তা আমার ফর্মটি পরীক্ষা করলেন।
+passenger|প্যাসিনজার|যাত্রী|noun|ˈpæsɪndʒə|traveller|—|Each passenger needs a ticket.|প্রতিটি যাত্রীর একটি টিকিট দরকার।
+stay|স্টেই|অবস্থানকাল|noun|steɪ|visit|—|We enjoyed our stay in Sylhet.|সিলেটে থাকার সময়টা আমরা উপভোগ করেছি।
+Which city did Robert travel from on this trip?|London|Dhaka|Sylhet|Khulna|বর্তমান যাত্রার শুরুর শহর লন্ডন।
+Robert names Australia as his country of origin.|True|নিজের দেশের প্রশ্নে রবার্ট অস্ট্রেলিয়া বলে।
+Why does the officer ask about two places?|কর্মকর্তা কেন দুটি স্থানের তথ্য চান?|He wants to know Robert’s home country and his point of departure.|তার নিজের দেশ ও এবারের যাত্রার শুরুর স্থান জানতে চান।
+Where ___ you coming from now?|are|do|is|চলমান কাজ বোঝাতে you-এর সঙ্গে are এবং coming বসে।
+
+10|A iii · continues p11 · A3|A classmate in Khulna|রহিম শ্রেণির ক্যাপ্টেন। নতুন সহপাঠী সাজেদ সিলেট থেকে খুলনায় এসেছে। পরের পৃষ্ঠায় বন্ধুত্বের প্রস্তাবে রহিমের জবাবটি লক্ষ করো।|সাজেদের বাড়ি জানতে be দিয়ে আরেকটি প্রশ্ন বানাও। তারপর নতুন সহপাঠীকে স্বাগত জানাও।
+captain|ক্যাপ্টিন|দলনেতা|noun|ˈkæptɪn|leader|—|Our captain introduced the team.|আমাদের অধিনায়ক দলটির পরিচয় দিল।
+transferred|ট্র্যান্সফার্ড|বদলি হওয়া|verb|trænsˈfɜːd|relocated|—|My aunt was transferred to Rajshahi.|আমার খালা রাজশাহীতে বদলি হলেন।
+annual|অ্যানুয়াল|বার্ষিক|adjective|ˈænjuəl|yearly|—|Our annual picnic is in January.|আমাদের বার্ষিক বনভোজন জানুয়ারিতে।
+Why is Sajed in Khulna?|His father changed his work location|He is at a book fair|He is visiting an airport|He has a match|বাবার বদলির কারণে সাজেদ খুলনায়।
+Rahim treats Sajed as a friend.|True|রহিমের শেষ কথায় আন্তরিকতা প্রকাশ পায়।
+How can Rahim ask about Sajed’s hometown in another way?|অন্যভাবে বাড়ি জানতে কী বলবে?|Which town are you from, Sajed?|সাজেদ, তুমি কোন শহর থেকে এসেছ?
+Sajed ___ from Sylhet.|comes|come|coming|একবচন কর্তা ও সাধারণ বর্তমান কালে comes বসে।
+
+11|A iv · A4 on p12|An architect’s new project|মামুনের আত্মীয় রুমা স্থপতি। সে সাধারণত অফিস আর বিপণিকেন্দ্রের নকশা করে। এখন ঢাকার উপকণ্ঠে একটি স্কুলের নকশা করছে। পেশা পাল্টায়নি, প্রকল্প পাল্টেছে।|রুমার নিয়মিত কাজ ও এবারের প্রকল্প নিয়ে আলাদা বাক্য বলো।
+architect|আর্কিটেক্ট|স্থপতি|noun|ˈɑːkɪtekt|building designer|—|An architect planned our library.|একজন স্থপতি আমাদের গ্রন্থাগারের নকশা করেছেন।
+designs|ডিজাইন্‌জ|নকশা করে|verb|dɪˈzaɪnz|plans|—|Rita designs gardens.|রিতা বাগানের নকশা করে।
+outskirts|আউটস্কার্টস|শহরের প্রান্ত|noun|ˈaʊtskɜːts|fringes|centre|We live on the outskirts of town.|আমরা শহরের প্রান্তে থাকি।
+What is different about Ruma’s current project?|It is a school|It is a shop|It is an office|It is an airport|রুমার চলতি কাজটি বিদ্যালয়ের নকশা।
+Ruma has stopped being an architect.|False|ভবনের ধরন বদলেছে, পেশা নয়।
+Where is the planned school?|পরিকল্পিত স্কুলটি কোথায়?|It is on the edge of Dhaka.|ঢাকার উপকণ্ঠে।
+Ruma ___ a school at the moment.|is designing|design|are designing|at the moment চলমান কাজ নির্দেশ করে। একবচনে is ও ক্রিয়ার ing রূপ লাগে।
+
+11|A v · A4 on p12|Why is the child crying?|রাবেয়া টিভি দেখছেন আর তহমিনা গল্প পড়ছে। শিশুর কান্নার জন্য তাঁরা ভিন্ন সম্ভাবনা বলছেন। শিশুর মায়ের কাজ সম্পর্কে তথ্যটি নিশ্চিত, কান্নার কারণটি অনুমান।|দুটি সম্ভাবনার আগে Maybe বসাও। তারপর শিশুর মায়ের পেশাগত কাজের বাক্যটি চিহ্নিত করো।
+hungry|হাংগ্রি|ক্ষুধার্ত|adjective|ˈhʌŋɡri|in need of food|full|The hungry child ate a banana.|ক্ষুধার্ত শিশুটি একটি কলা খেল।
+part-time|পার্ট টাইম|খণ্ডকালীনভাবে|adverb|ˌpɑːt ˈtaɪm|for limited hours|full-time|My uncle works part-time.|আমার চাচা খণ্ডকালীন কাজ করেন।
+maybe|মেইবি|হয়তো|adverb|ˈmeɪbi|perhaps|—|I think maybe she is asleep.|আমার মনে হয় সে হয়তো ঘুমিয়ে আছে।
+What is Tahmina doing when the child cries?|Reading a story|Watching television|Working in a library|Drawing a plan|তহমিনা গল্পের বই পড়ছে। টিভি দেখছেন মা।
+Both speakers know for certain why the child cries.|False|তাঁরা দুটি সম্ভাবনা বলেছেন, নিশ্চিত সিদ্ধান্ত নয়।
+Where does the child’s mother work?|শিশুটির মা কোথায় কাজ করেন?|She has a part-time job at the Town Hall Library.|তিনি টাউন হল লাইব্রেরিতে খণ্ডকালীন কাজ করেন।
+What ___ the child’s mother do for work?|does|is|do|পেশার প্রশ্নে একবচন কর্তার আগে does এবং পরে মূল ক্রিয়া do বসে।
+
+12|Language Focus · B|A job and an action|একই দেশের মানুষের পরিচয়ে অঞ্চল বলা যায়। পেশা জানতে সাধারণ বর্তমান আর চোখের সামনে ঘটতে থাকা কাজ জানতে ঘটমান বর্তমান ব্যবহার করো। ছবিতে পোশাক দেখে কাজ অনুমান করার আগে হাত ও আশপাশের জিনিস দেখো।|হারুন, নাদিয়া, রশিদ ও সুমনার পেশা আর ছবির কাজের ছক আঁকো। প্রত্যেকের জন্য একটি করে নেতিবাচক বাক্য বলো। যেমন, Nadia is not reading now.
+pilot|পাইলট|বিমানচালক|noun|ˈpaɪlət|aviator|—|The pilot greeted the passengers.|বিমানচালক যাত্রীদের অভিবাদন জানালেন।
+lawyer|লয়্যার|আইনজীবী|noun|ˈlɔɪə|legal adviser|—|A lawyer explained the rule.|একজন আইনজীবী নিয়মটি বুঝিয়ে দিলেন।
+profession|প্রফেশন|পেশা|noun|prəˈfeʃən|occupation|—|Teaching is her profession.|শিক্ষকতা তাঁর পেশা।
+Who is pictured playing a sport?|Nadia|Harun|Rashid|Sumana|নাদিয়ার ছবিতে নেট ও র‌্যাকেট দেখা যায়।
+Rashid is shown treating a patient.|False|রশিদ চিকিৎসক হলেও ছবিতে খাবার টেবিলে আছেন।
+What is Sumana doing in the picture?|ছবিতে সুমনা কী করছেন?|She is shopping at a market.|তিনি বাজারে কেনাকাটা করছেন।
+Choose the sentence about a profession.|He is a pilot.|He is shopping.|He is eating.|a pilot পেশার নাম। অন্য দুটি বাক্য চলমান কাজ বোঝায়।
