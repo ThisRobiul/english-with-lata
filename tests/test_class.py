@@ -164,3 +164,35 @@ def test_expiry_reset_headers_and_limits():
     for i in range(6):
         r = c.post("/login", data={})
     assert r.status_code == 429
+
+
+def test_https_activation():
+    with app.app_context():
+        db.drop_all()
+        migrate()
+        token = secrets.token_urlsafe(32)
+        db.session.add(Invite(digest=digest(token), expires=now() + 60))
+        db.session.commit()
+    c = app.test_client()
+    origin = "https://localhost"
+    page = c.get("/login", base_url=origin)
+    csrf = BeautifulSoup(page.data, "html.parser").select_one("[name=csrf_token]")[
+        "value"
+    ]
+    data = dict(csrf_token=csrf, token=token, name="sample_owner", password=pw)
+
+    def submit(ref, **kwargs):
+        return c.post(
+            "/activate",
+            base_url=origin,
+            headers={"Referer": ref} if ref else {},
+            data={**data, **kwargs},
+        )
+
+    assert submit(None).status_code == 400
+    assert submit("https://elsewhere.invalid/").status_code == 400
+    assert page.headers["Referrer-Policy"] == "same-origin"
+    assert submit(origin + "/login", name="test name").status_code == 400
+    assert submit(origin + "/login").status_code == 303
+    with app.app_context():
+        assert User.query.filter_by(role="owner").count() == 1

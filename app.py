@@ -17,6 +17,7 @@ from flask import (
 )
 from flask_sqlalchemy import SQLAlchemy
 from flask_wtf import CSRFProtect
+from flask_wtf.csrf import CSRFError
 from sqlalchemy import UniqueConstraint, update
 from sqlalchemy.engine import URL
 from sqlalchemy.exc import IntegrityError
@@ -282,7 +283,7 @@ def headers(r):
             "Cache-Control": "private, no-store",
             "X-Robots-Tag": "noindex",
             "X-Content-Type-Options": "nosniff",
-            "Referrer-Policy": "no-referrer",
+            "Referrer-Policy": "same-origin",
             "Content-Security-Policy": "default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'",
         }
     )
@@ -304,6 +305,18 @@ def conflict(e):
 @app.errorhandler(404)
 @app.errorhandler(429)
 def fail(e):
+    if isinstance(e, CSRFError):
+        flash(
+            "সেশন যাচাই হয়নি। পুরোনো ট্যাব বন্ধ করে লগইন পাতা নতুন করে খুলুন। একই সাইটের কুকি চালু রাখুন।"
+        )
+    elif e.code == 429:
+        flash("চেষ্টার সীমা শেষ। ৫ মিনিট পর চেষ্টা করুন।")
+    elif request.endpoint == "activate":
+        flash(
+            "কোডটি সঠিক, অব্যবহৃত ও ২৪ ঘণ্টার মধ্যে আছে কি না দেখুন।"
+            if e.code == 403
+            else "আইডিতে ৩–৪৮টি ইংরেজি অক্ষর, সংখ্যা, _ বা - দিন। স্পেস বা ইমেইল নয়। পাসওয়ার্ড ১২–১২৮ অক্ষর দিন।"
+        )
     return view("error", code=e.code), e.code
 
 
