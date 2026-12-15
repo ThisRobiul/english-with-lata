@@ -196,3 +196,36 @@ def test_https_activation():
     assert submit(origin + "/login").status_code == 303
     with app.app_context():
         assert User.query.filter_by(role="owner").count() == 1
+
+
+def test_https_origin_on_proxy():
+    with app.app_context():
+        db.drop_all()
+        migrate()
+    c = app.test_client()
+    origin = "https://localhost"
+    page = c.get("/login", base_url=origin)
+    csrf = BeautifulSoup(page.data, "html.parser").select_one("[name=csrf_token]")[
+        "value"
+    ]
+    data = dict(
+        csrf_token=csrf,
+        token="invalid-synthetic-check",
+        name="SyntheticCheck",
+        password=pw,
+    )
+
+    def post(host, body):
+        return c.post("/activate", base_url=origin, data=body, headers={"Origin": host})
+
+    for h in [
+        "https://localhost.invalid",
+        "http://localhost",
+        "https://localhost:8443",
+        "null",
+    ]:
+        assert post(h, data).status_code == 400
+    assert post(origin, {**data, "csrf_token": "wrong"}).status_code == 400
+    assert post(origin, data).status_code == 403
+    with app.app_context():
+        assert User.query.count() == 0
