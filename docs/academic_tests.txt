@@ -27,3 +27,4 @@ PASS 29 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, pri
 PASS 30 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
 PASS 31 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
 PASS 32 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+PASS 33 6 blocks 18 words 54 questions 18 route-width checks, matching, notes, print DOM, assessment

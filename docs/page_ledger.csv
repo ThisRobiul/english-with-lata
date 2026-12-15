@@ -97,13 +97,13 @@ C06_EFT,95,90,False,body candidate,65,23,review,section source reviewed
 C06_EFT,96,91,True,body candidate,65,20,review,section source reviewed
 C06_EFT,97,92,False,body candidate,89,35,extracted,section source reviewed
 C06_EFT,98,93,True,body candidate,87,37,extracted,section source reviewed
-C06_EFT,99,94,False,body candidate,66,30,review,pending
-C06_EFT,100,95,True,body candidate,78,15,extracted,pending
-C06_EFT,101,96,True,body candidate,78,30,extracted,pending
-C06_EFT,102,97,True,body candidate,72,20,review,pending
-C06_EFT,103,98,True,body candidate,55,21,review,pending
-C06_EFT,104,99,True,body candidate,63,18,review,pending
-C06_EFT,105,100,True,body candidate,94,30,extracted,pending
+C06_EFT,99,94,False,body candidate,66,30,review,section source reviewed
+C06_EFT,100,95,True,body candidate,78,15,extracted,section source reviewed
+C06_EFT,101,96,True,body candidate,78,30,extracted,section source reviewed
+C06_EFT,102,97,True,body candidate,72,20,review,section source reviewed
+C06_EFT,103,98,True,body candidate,55,21,review,section source reviewed
+C06_EFT,104,99,True,body candidate,63,18,review,section source reviewed
+C06_EFT,105,100,True,body candidate,94,30,extracted,section source reviewed
 C06_EFT,106,101,True,back matter or end,90,37,extracted,pending
 C06_EFT,107,102,True,back matter or end,94,38,extracted,pending
 C06_EFT,108,103,True,back matter or end,91,38,extracted,pending

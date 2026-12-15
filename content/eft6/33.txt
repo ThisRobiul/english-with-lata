@@ -1,0 +1,54 @@
+গল্পে কাজের ক্রম, চরিত্রের ধারণা ও বিরামচিহ্নের ব্যবহার খুঁজে দেখো।|বীজ বোনার পরদিন চারা না দেখলে তুমি কী ভাববে?|ঘটনা, টোডের ধারণা ও দৃশ্যমান প্রমাণ আলাদা কলামে লেখো।|অপেক্ষা — বীজ ভয় পাচ্ছে বলে টোডের ধারণা — প্রথমে চারা দেখা যায়নি। শেষে সবুজ চারা দেখা যায়। ভয় কাটার প্রমাণ পাওয়া যায় না।
+94|A · Arnold Lobel · Opening|A neighbour’s gift|ফ্রগের বাগান দেখে টোডের নিজের বাগান করার ইচ্ছা জাগে। ফ্রগ তাকে বীজ দেয়। ফ্রগের পরিশ্রমের কথা আর টোডের সময় নিয়ে প্রশ্নটি পাশাপাশি পড়ো।|কে পরিশ্রমের কথা বলে আর কে ফল দেখার সময় জানতে চায়? প্রথমটি ফ্রগ, দ্বিতীয়টি টোড। টোডের প্রশ্নটি পরের পাতার অধৈর্য আচরণের ইঙ্গিত।
+garden|গার্ডেন|বাগান|noun|ˈɡɑːdən|plot for growing plants|—|We keep a garden behind the house.|বাড়ির পেছনে আমাদের বাগান আছে।
+seeds|সিড্‌জ়|বীজগুলো|plural noun|siːdz|grains for sowing|—|These seeds came from a pumpkin.|এই বীজগুলো কুমড়া থেকে এসেছে।
+wish|উইশ|কামনা করা|verb|wɪʃ|desire|—|I wish I had a balcony.|ইশ, আমার যদি বারান্দা থাকত!
+What does Frog offer to help Toad begin?|Flower seeds|A finished garden|A wooden fence|A basket of fruit|বীজ থেকেই টোড নিজের বাগান শুরু করতে পারবে।
+Toad already owns the garden he admires at the start.|False|প্রথম বাগানটি ফ্রগের।
+What does Toad want after seeing Frog’s work?|ফ্রগের কাজ দেখে টোড কী চায়?|He wants a garden of his own.|সে নিজের বাগান চায়।
+Frog gives Toad some flower ___.|seeds|seeded|seeding|এখানে some-এর পরে একাধিক গণনীয় বীজ বোঝানো হয়েছে।
+
+95|A · Rising action|A louder voice|বীজ বুনে টোড কিছুক্ষণ হাঁটে। এরপর মাটির কাছে মুখ এনে তার আদেশ ক্রমে জোরালো করে। বড় হরফ ও বিস্ময়চিহ্ন দেখে কোথায় স্বর চড়েছে বোঝো।|পাতার শুরু ও শেষের স্বর তুলনা করো। শেষে কণ্ঠস্বর বদলায়, কিন্তু তখনও চারা দেখা যায় না। একই কথা ধীরে ও জোরে বলে পার্থক্য দেখাও।
+plant|প্লান্ট|বোনা বা রোপণ করা|verb|plɑːnt|sow or put in soil|uproot|We plant beans in March.|আমরা মার্চে শিম বুনি।
+ground|গ্রাউন্ড|মাটির উপরিভাগ|noun|ɡraʊnd|earth|—|Leaves covered the ground.|পাতা মাটি ঢেকে দিয়েছিল।
+shout|শাউট|চিৎকার করা|verb|ʃaʊt|yell|whisper|Please do not shout in the hall.|হলঘরে চিৎকার কোরো না।
+What do the capital letters near the end of page 95 suggest?|Toad is shouting.|Toad has fallen asleep.|A new chapter begins.|The flowers have opened.|একই নির্দেশের তীব্রতা বেড়েছে বলে বড় হরফ ব্যবহার হয়েছে।
+Toad sees shoots as soon as he plants the seeds.|False|বারবার বলার পরও তখন চারা দেখা যায়নি।
+Why does Toad move his head near the soil?|টোড মাটির কাছে মুখ আনে কেন?|He is trying to speak directly to the seeds.|সে বীজকে সরাসরি বলতে চায়।
+Yesterday Toad ___ the seeds at home.|planted|plant|planting|অতীতের সমাপ্ত কাজে planted বসে।
+
+96|A · Advice|A guess in the dark|ফ্রগ বীজকে কয়েক দিন সময় দিতে বলে। আলো ও বৃষ্টির কথাও বলে। রাতে টোড ভাবে অন্ধকারই সমস্যা। বীজের ভয় গল্পে মানুষের অনুভূতি আরোপের উদাহরণ।|দুটি কথা শ্রেণিবদ্ধ করো। জানালা দিয়ে দেখা একটি ঘটনা। বীজ ভয় পাচ্ছে কথাটি চরিত্রের ব্যাখ্যা। বৈজ্ঞানিক সিদ্ধান্ত হিসেবে নিও না।
+afraid|অ্যাফ্রেইড|ভীত|adjective|əˈfreɪd|frightened|unafraid|My cat is afraid of thunder.|আমার বিড়াল বজ্রধ্বনি ভয় পায়।
+dark|ডার্ক|অন্ধকার|noun|dɑːk|darkness|light|I found the switch in the dark.|অন্ধকারে সুইচটি খুঁজে পেলাম।
+shine|শাইন|আলো দেওয়া|verb|ʃaɪn|give light|—|The stars shine above the trees.|গাছের ওপরে তারা জ্বলজ্বল করে।
+What does Frog suggest after hearing the noise?|Give the seeds time.|Dig the seeds up.|Shout more often.|Move the garden indoors.|ফ্রগ কয়েক দিন অপেক্ষা করে প্রকৃতিকে কাজ করতে দিতে বলে।
+The narrator proves that seeds feel fear like people.|False|ভয় পাওয়ার বিষয়টি চরিত্রদের কল্পনা।
+What worries Toad at night?|রাতে টোডের কী নিয়ে দুশ্চিন্তা হয়?|He thinks the seeds may fear the dark.|তার ধারণা বীজ হয়তো অন্ধকার ভয় পায়।
+Toad thinks the seeds ___ afraid.|are|is|am|seeds বহুবচন বলে are লাগে।
+
+97|A · Sequence|Four ways to offer comfort|টোড বীজের মন ভালো করার চেষ্টা করে। এক দিনের কাজ আরেক দিনের কাজ থেকে আলাদা করতে পুনরাবৃত্ত সময়সূচক কথাগুলো দাগাও। শেষে সে আবার মাটি পরীক্ষা করে।|গান গাওয়া আর বাদ্য বাজানো আলাদা কাজ। সঠিক ক্রম — গল্প পড়া, গান গাওয়া, কবিতা পড়া, বাদ্য বাজানো। এই পাতার শেষে ফল মেলেনি।
+story|স্টোরি|গল্প|noun|ˈstɔːri|tale|—|My uncle told a story about a fox.|আমার চাচা শিয়ালের গল্প বললেন।
+poems|পোয়েম্‌জ়|কবিতাগুলো|plural noun|ˈpəʊɪmz|pieces of verse|—|We read poems about rain.|আমরা বৃষ্টি নিয়ে কবিতা পড়ি।
+music|মিউজ়িক|সংগীত|noun|ˈmjuːzɪk|musical sounds|—|I enjoy music after school.|স্কুলের পর গানবাজনা উপভোগ করি।
+Which activity follows singing in Toad’s sequence?|Reading poems|Planting the first seeds|Meeting Frog for the first time|Falling asleep immediately|গান গাওয়ার পরের দিন সে কবিতা পড়ে।
+Toad plays music before reading the long story.|False|গল্প দিয়ে চেষ্টা শুরু হয় এবং সংগীত আসে পরে।
+What does the repeated reference to the next day show?|পরের দিনের কথা বারবার আসায় কী বোঝা যায়?|Several days pass while Toad keeps trying.|টোডের চেষ্টা করতে করতে কয়েক দিন কেটে যায়।
+The past tense of sing in Toad’s story is ___.|sang|sung|singing|সাধারণ অতীতে sang হয়। sung অতীত কৃদন্ত।
+
+98|A · Ending on p99 · A1|Evidence of growth|ক্লান্ত টোড ঘুমিয়ে পড়ে। ফ্রগ ডেকে তোলার পর সে ছোট সবুজ চারা দেখতে পায়। শেষ কথায় বাগান করার পরিশ্রম সম্পর্কে শুরুর মন্তব্যটি ফিরে আসে।|A1-এ বীজ পাওয়ার পর প্রথম কাজ বোনা, তাই c। শেষে চারা ওঠার আগে গান গাওয়া হয়েছিল বলে গানই কারণ এমন সিদ্ধান্ত নেওয়া যায় না।
+tired|টায়ার্ড|ক্লান্ত|adjective|ˈtaɪəd|weary|rested|I felt tired after the walk.|হাঁটার পর ক্লান্ত লাগল।
+asleep|অ্যাস্লিপ|ঘুমন্ত|adjective|əˈsliːp|sleeping|awake|The puppy fell asleep on a mat.|কুকুরছানাটি মাদুরে ঘুমিয়ে পড়ল।
+grow|গ্রো|বড় হওয়া|verb|ɡrəʊ|develop|shrink|Young trees grow in our yard.|আমাদের উঠোনে ছোট গাছ বড় হয়।
+What finally shows Toad that his garden has started?|Small green plants|A louder song|An empty seed bag|A new window|সবুজ চারাই বেড়ে ওঠার দৃশ্যমান প্রমাণ।
+Frog wakes Toad to show him a change in the garden.|True|ফ্রগের ডাকের পর টোড চারা দেখতে পায়।
+What does Toad finally agree with Frog about?|শেষে টোড কোন বিষয়ে ফ্রগের সঙ্গে একমত হয়?|Making a garden takes hard work.|বাগান করতে অনেক পরিশ্রম লাগে।
+Toad ___ asleep after his efforts.|fell|falling|fallen|অতীতে fall asleep হয় fell asleep।
+
+100|A2 · A3 · A4 · A5|Pair words and mark speech|A2-এ play music, water plants, plant seeds, read stories ও work hard মেলে। A3-এ বিবৃতির শেষে পূর্ণচ্ছেদ, প্রশ্নে প্রশ্নচিহ্ন, তীব্র আবেগে বিস্ময়চিহ্ন, সম্বোধনে কমা ও সরাসরি কথায় উদ্ধৃতি খুঁজে দেখো।|A4-এ Bobby, Farid, Neel ও February বড় অক্ষরে শুরু করো। বক্তা বদলালে নতুন অনুচ্ছেদ দাও। নমুনা — Rina asked, “Is it today?” Ali replied, “Yes!” A5-এ Toad চরিত্রের নাম, সাধারণ toad কুনোব্যাঙ। অন্য পাঁচটি শব্দ আগের অংশে মিলিয়ে নাও।
+comma|কমা|স্বল্প বিরতির চিহ্ন|noun|ˈkɒmə|short pause mark|—|Put a comma after the name in a greeting.|সম্বোধনে নামের পরে কমা দাও।
+question|কোয়েসচন|প্রশ্ন|noun|ˈkwestʃən|query|answer|My question is about the ending.|আমার প্রশ্নটি সমাপ্তি নিয়ে।
+toad|টোড|কুনোব্যাঙ|noun|təʊd|a rough-skinned amphibian|—|A toad sat under a leaf.|পাতার নিচে একটি কুনোব্যাঙ বসে ছিল।
+Which pair means giving moisture to growing plants?|water plants|read stories|play music|work hard|water এখানে পানি দেওয়ার ক্রিয়া।
+The month name in A4 should start with a small letter.|False|ইংরেজিতে মাসের নাম বড় অক্ষরে শুরু হয়।
+Which marks enclose a speaker’s exact words?|বক্তার হুবহু কথা কোন চিহ্নে ঘেরা থাকে?|Quotation marks.|উদ্ধৃতি চিহ্নে।
+Which form correctly begins a direct question about Neel’s visit? ___ Neel come yesterday?|Did|Does|Has|গতকালের ঘটনা নিয়ে মূল ক্রিয়া come-এর আগে Did বসে।
