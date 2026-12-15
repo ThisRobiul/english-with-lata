@@ -1,0 +1,18 @@
+একই অক্ষরের দুই স্বরধ্বনি আলাদা করে ছোট বার্তা পড়ো।|hop আর hope বললে ঠোঁটের নড়াচড়ায় কী পার্থক্য পাও?|ঘরে বন্ধুর জন্য দুটি বাক্য লেখো। /əʊ/ আছে এমন দুটি শব্দ চিহ্নিত করো।|I left a note by the phone. Please call me. প্রথম বাক্যে note ও phone।
+84|A · A1 · Sound pairs|Follow the changing vowel|ব্রিটিশ উচ্চারণে hop-এর /ɒ/ একটি স্বর। hope বলার সময় /ə/ থেকে /ʊ/-এর দিকে মুখ বদলায়। এই দুই অংশ মিলেও শব্দটি এক দলেই উচ্চারিত হয়।|জোড়ায় not ও note বলো। সঙ্গী দীর্ঘ বানান শুনে নয়, ধ্বনি শুনে কোনটি বলেছ লিখবে। এরপর boat ও snow-এর মিল খুঁজবে। দুটোতেই /əʊ/।
+hop|হপ|এক পায়ে লাফানো|verb|hɒp|jump on one foot|—|Can you hop over this line?|তুমি কি এক পায়ে লাফিয়ে এই দাগ পার হতে পারো?
+hope|হোপ|আশা করা|verb|həʊp|wish for|—|I hope we can play today.|আশা করি আজ আমরা খেলতে পারব।
+boat|বোট|নৌকা|noun|bəʊt|small vessel|—|Our boat carried six people.|আমাদের নৌকায় ছয়জন যাত্রী ছিল।
+Which word has the vowel sound of hope in British English?|snow|rod|rob|hop|snow-এর শেষ অংশে /əʊ/ শোনা যায়। অন্য তিনটিতে /ɒ/।
+The vowel stays the same when we change not to note.|False|not-এ /ɒ/ বদলে note-এ /əʊ/ হয়।
+What do boat and hope share?|boat ও hope-এর কী মিল?|Both have the vowel sound /əʊ/.|দুটোতেই /əʊ/ স্বরধ্বনি আছে।
+The boat ___ on the water now.|is|are|am|একটি নৌকার জন্য বর্তমান কালে is লাগে।
+
+85|A2 · A3 · A message|Find the clues in a note|শিলা দেরি করছে। লেখক লেখার সরঞ্জাম কিনতে বেরোনোর আগে কোথায় বার্তা রাখলেন, তা প্রথম অংশে খুঁজে নাও। বার্তার পরের অংশে খাবার কোথায় আর কোন কাজটি করতে হবে আলাদা করো।|স্থান, বার্তা, যন্ত্র, পানীয়, পাত্র, কাজ ও চুলা ক্রমে home, note, phone, coke, bowl, close, stove মেলে। close ক্রিয়ায় শেষে /z/। খাবারের নামের ওপর জোর দিয়ে বাক্যশেষে থামো।
+note|নোট|সংক্ষিপ্ত লিখিত বার্তা|noun|nəʊt|short message|—|I found a note under my book.|বইয়ের নিচে একটি চিরকুট পেলাম।
+bowl|বোল|বাটি|noun|bəʊl|deep dish|—|Put the cherries in a bowl.|চেরিগুলো একটি বাটিতে রাখো।
+close|ক্লোজ়|বন্ধ করা|verb|kləʊz|shut|open|Please close my pencil case.|আমার পেনসিলের বাক্সটি বন্ধ করো।
+What delayed the meeting in the note activity?|Shila was late.|The shop was shut.|The phone was broken.|The tea was cold.|শিলা সময়মতো আসেনি বলেই অপেক্ষার মাঝে লেখক বাইরে যাওয়ার সিদ্ধান্ত নেন।
+The fruit in the message is on the table.|True|টেবিলের ওপর ফলের বাটি থাকার তথ্যটি বার্তায় আছে।
+Why does the writer leave a message for Shila?|লেখক শিলার জন্য বার্তা রাখেন কেন?|The writer is going out and wants Shila to know what is available.|লেখক বাইরে যাচ্ছেন এবং শিলাকে জানাতে চান তার জন্য কী রাখা আছে।
+Please ___ the lid after taking a biscuit.|close|closes|closing|অনুরোধে please-এর পরে ক্রিয়ার মূল রূপ বসে।
