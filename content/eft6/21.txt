@@ -1,0 +1,36 @@
+ছবি থেকে স্থাপনা চেনা, পাঠের তথ্য দিয়ে প্রশ্ন ও ছক তৈরি এবং বর্ণনায় উপযুক্ত কাল ও বাচ্য বাছাই করা।|ছবির তিনটি স্থাপনা আকার ও নির্মাণসামগ্রীর দিক থেকে কীভাবে আলাদা? কোন তথ্য চোখে দেখা যায় আর কোনটির জন্য লেখা পড়তে হয়?|C2-এর পাঁচ সারিতে নির্মাতা ও স্থাপনা, স্থাপনার ধরন, বইয়ে দেওয়া আয়তন, মমতাজের মৃত্যুর সময় এবং নির্মাণকাল লেখো।|শাহজাহান ও তাজমহল। সাদা মার্বেলের সমাধি। পাঠে প্রায় ১০০৩ একর বা ৪০৫ হেক্টর লেখা আছে। মমতাজ অল্প বয়সে মারা যান। পাঠে নির্মাণকাল ২১ বছর। আয়তনের সংখ্যাটি উৎসের ভাষা বোঝার জন্য, স্বতন্ত্রভাবে যাচাইকৃত পরিমাপ নয়।
+63|A · B Listening|Recognising monuments|ছবিতে বাঁ থেকে পিরামিড, তাজমহল ও আইফেল টাওয়ার রয়েছে। B অংশে মিসরের রাজা-রানি, গিজা ও কায়রো সম্পর্কিত দৃশ্যমান সূত্র আছে। শূন্যস্থানের শব্দ জানতে মূল অডিও প্রয়োজন।|অডিও শুনতে পাওয়ার আগে কোন ফাঁকে নাম আর কোনটিতে সংখ্যা বা বিশেষণ লাগতে পারে তা ভাবো। শোনার পর বইয়ে উত্তর মিলিয়ে নাও। এখানে কোনো অনুমিত শ্রবণ-উত্তর দেওয়া হয়নি।
+pyramids|পিরামিড্‌জ|পিরামিডগুলো|noun|ˈpɪrəmɪdz|pyramid-shaped monuments|—|The picture shows pyramids in Egypt.|ছবিতে মিসরের পিরামিড দেখা যায়।
+huge|হিউজ|বিশাল|adjective|hjuːdʒ|enormous|tiny|We saw a huge structure.|আমরা একটি বিশাল স্থাপনা দেখলাম।
+famous|ফেইমাস|বিখ্যাত|adjective|ˈfeɪməs|well known|unknown|The town is famous for its museum.|শহরটি জাদুঘরের জন্য বিখ্যাত।
+Which place in B is described as being near Cairo?|Giza|Paris|Agra|Sylhet|শূন্যস্থান ছাড়াও দৃশ্যমান লাইনে গিজার অবস্থানের সূত্র আছে।
+The middle picture in A shows the Eiffel Tower.|False|মধ্যের ছবিটি তাজমহলের।
+Which country is named in the pyramid passage?|পিরামিডের পাঠে কোন দেশ আছে?|The text names Egypt.|এখানে মিসরের নাম আছে।
+These pyramids ___ huge.|are|is|has|these pyramids বহুবচন।
+
+63|C · C1–C2 p64|Questions about the Taj|প্রথম অনুচ্ছেদে আগ্রার সমাধি ও শাহজাহানের শোকের যোগসূত্র আছে। দ্বিতীয়টিতে শিল্পরীতি, কারিগর, আয়তন ও সময় নিয়ে তথ্য। বইয়ের আয়তনের সংখ্যাটি আলাদা যাচাই ছাড়া সাধারণ জ্ঞানের উত্তর হিসেবে ব্যবহার কোরো না।|C1-এর ছয়টি প্রশ্ন বানাও। What is the Taj? Where is it? How much land does the passage mention? When did Mumtaz die? Why was it built? How many years did it take? C2-এর ছকে অর্থ না বদলে ছোট উত্তর দাও।
+marble|মার্বল|মার্বেল পাথর|noun|ˈmɑːbəl|decorative stone|—|The floor is made of marble.|মেঝেটি মার্বেল পাথরের তৈরি।
+tomb|টুম|সমাধি|noun|tuːm|burial monument|—|Visitors walked around the tomb.|দর্শনার্থীরা সমাধির চারপাশে হাঁটলেন।
+artisans|আর্টিজ্যান্‌জ|দক্ষ কারিগর|noun|ˌɑːtɪˈzænz|craft workers|—|Local artisans made the panels.|স্থানীয় কারিগরেরা ফলকগুলো তৈরি করেছেন।
+Why was the Taj built according to C?|In memory of Mumtaz|To sell marble|To house a market|For a sports event|স্ত্রীর স্মৃতি ও ভালোবাসার কথা প্রথম অনুচ্ছেদে এসেছে।
+Section C describes the Taj as a building in Paris.|False|C-তে আগ্রার উল্লেখ আছে। প্যারিস আসে D-তে।
+Which three artistic influences does C name?|C-তে কোন তিন অঞ্চলের শিল্পপ্রভাব এসেছে?|The text names Persia, Turkey and India.|পারস্য, তুরস্ক ও ভারত।
+How many years did construction ___?|take|took|takes|did-এর পর take হয়।
+
+64|D · Verb forms|Time clues in a tower description|নির্মাণের নির্দিষ্ট সালটি অতীতের সংকেত। এখনকার পরিচয় ও নিয়মিত ঘটনার জন্য বর্তমান কাল লাগে। যিনি কাজ করেছেন তার বদলে স্থাপনাকে কর্তা করলে passive প্রয়োজন হতে পারে। বইয়ের উচ্চতার তথ্যটি বর্তমান পরিমাপ হিসেবে ব্যবহার কোরো না।|সম্ভাব্য ক্রম was, considered, is, visit, has, has, remains, be accessed, named, designed, built। is considered ও is named-এ is আগেই আছে। can-এর পরে be accessed হয়। কোন কর্তার জন্য visit আর কোনটির জন্য has বলো।
+lattice|ল্যাটিস|জালির মতো কাঠামো|noun|ˈlætɪs|criss-cross framework|—|The metal lattice casts a shadow.|ধাতুর জালি ছায়া ফেলে।
+structure|স্ট্রাকচার|স্থাপনা|noun|ˈstrʌktʃə|construction|—|The structure stands by the river.|স্থাপনাটি নদীর ধারে অবস্থিত।
+levels|লেভেল্‌জ|তলাগুলো|noun|ˈlevəlz|floors|—|The building has three levels.|ভবনটির তিনটি তলা আছে।
+What does D say visitors need to reach the highest level?|A lift|A boat|A bicycle|A bus|পাঠে ওপরের স্তরে লিফটের কথা বলা আছে।
+The passage connects the tower’s name with an engineer.|True|শেষ বাক্যে Gustave Eiffel-এর নাম আছে।
+Which year in D signals a completed event?|D-এর কোন সালটি শেষ হওয়া ঘটনার সংকেত?|The year is 1889.|সালটি ১৮৮৯।
+The tower ___ built in 1889.|was|is|has|অতীতের নির্দিষ্ট সাল, একবচন কর্তা ও passive হওয়ায় was built।
+
+64|E · Looking ahead|Can something small be a wonder?|মং প্রু পুরোনো স্থাপনার কথা শুনে বিস্মিত। নীরা আজকের বিস্ময়ের কথা তোলে। তার মতে আকারে ছোট হলেও কোনো কিছু আশ্চর্যজনক হতে পারে। সে উদাহরণ পরের পাঠের জন্য রেখে দেয়।|দুজনের ভূমিকায় কথাগুলো বলো। একটি ছোট আবিষ্কার নিজের পছন্দে নিয়ে দুই বাক্যে তার বিশেষত্ব বোঝাও। এটি নিজের উদাহরণ বলে জানাও।
+surprised|সারপ্রাইজ্‌ড|বিস্মিত|adjective|səˈpraɪzd|astonished|unsurprised|I was surprised by the model.|মডেলটি দেখে আমি বিস্মিত হলাম।
+incredible|ইনক্রেডিবল|অবিশ্বাস্য|adjective|ɪnˈkredəbl|amazing|ordinary|The tiny machine is incredible.|ছোট যন্ত্রটি অবিশ্বাস্য।
+modern|মডার্ন|আধুনিক|adjective|ˈmɒdən|present-day|ancient|We studied modern inventions.|আমরা আধুনিক আবিষ্কার নিয়ে পড়েছি।
+What is Nira’s main point?|Size alone does not determine wonder|Only old buildings matter|All wonders are towers|All new objects are huge|আকারে ছোট হলেও আধুনিক বিস্ময় চমকপ্রদ হতে পারে।
+Nira promises more information in the next lesson.|True|শেষ কথায় পরের পাঠের ইঙ্গিত আছে।
+Who asks Nira to explain her idea?|কে নীরার বক্তব্যের ব্যাখ্যা চায়?|Mong Pru asks what she means.|মং প্রু তার কথার অর্থ জানতে চায়।
+These inventions are not as large ___ towers.|as|than|like|সমান মাত্রার তুলনায় as…as গঠনটি ব্যবহৃত হয়।
