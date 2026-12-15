@@ -1,0 +1,55 @@
+ছবি দেখে পেশা শনাক্ত করা, সেবাদানকারীর কাজ বর্ণনা করা এবং দৈনন্দিন ঘটনা থেকে অতীতের ঘটনা আলাদা করা।|তোমার এলাকায় এক দিনও ময়লা সংগ্রহ না হলে কারা সমস্যায় পড়বে? কেন?|বুলবুলের কাজ নিয়ে চারটি ঘর পূরণ করো। স্থান, দিন শুরুর সময়, অনুপস্থিতির কারণ ও পরিণাম।|ঢাকার শংকর এলাকা। ভোর পাঁচটায় ওঠে। দুই দিন অসুস্থ ছিল। বাড়ির সামনে আবর্জনা জমে এলাকা অস্বাস্থ্যকর হয়।
+13|A · Pictures|Six people at work|হাতের জিনিস এবং আশপাশ দেখে পেশা চেনো। প্রথম তিনটি ছবিতে ঝাড়ু, চিঠি দেওয়া ও রোগীর সেবার সূত্র আছে। পরের তিনটিতে খাবার পরিবেশন, যাত্রী বহন ও সংবাদপত্র বিক্রি দেখা যায়।|ছবি ঢেকে সঙ্গীকে কাজটির একটি সূত্র দাও। সে পেশাটি বলবে। ক্রম মিলিয়ে দেখো। cleaner, postman, nurse, waitress, rickshaw-puller, newspaper hawker।
+occupation|অকিউপেইশন|পেশা|noun|ˌɒkjəˈpeɪʃən|job|—|Write your occupation here.|এখানে আপনার পেশা লিখুন।
+nurse|নার্স|সেবাকর্মী|noun|nɜːs|healthcare worker|—|The nurse checked my pulse.|নার্স আমার নাড়ি পরীক্ষা করলেন।
+hawker|হকার|ফেরিওয়ালা|noun|ˈhɔːkə|street vendor|—|A hawker sells fruit near our gate.|একজন ফেরিওয়ালা আমাদের ফটকের কাছে ফল বিক্রি করেন।
+Which picture shows someone delivering mail?|Picture 2|Picture 1|Picture 5|Picture 6|দ্বিতীয় ছবিতে চিঠি হাতে দেওয়া হচ্ছে।
+The person in picture five sells newspapers.|False|পাঁচ নম্বরে রিকশাচালক। পত্রিকা বিক্রেতা ছয় নম্বরে।
+What tells you that the first person is a cleaner?|প্রথম ব্যক্তির পেশার সূত্র কী?|The person is using a broom.|ব্যক্তিটি ঝাড়ু ব্যবহার করছেন।
+The nurse ___ patients.|helps|help|helping|একজন নার্সের অভ্যাসগত কাজ বোঝাতে helps হয়।
+
+14|A1 · Complete and perform|Who provides the service?|পেশার নাম শুনে কাজের বস্তু, সময় বা স্থান কোনটি বাদ আছে দেখো। every-এর পরে সময় আর at the-এর পরে এখানে সেবা দেওয়ার জায়গা লাগে।|শূন্যস্থানগুলোতে অর্থ অনুযায়ী streets, morning, letters, place ও restaurant মিলিয়ে নাও। একজন প্রশ্ন করো, অন্যজন পেশা না বলে কাজটি বলো।
+delivers|ডিলিভার্‌জ|পৌঁছে দেয়|verb|dɪˈlɪvəz|brings|—|Mita delivers parcels by bicycle.|মিতা সাইকেলে পার্সেল পৌঁছে দেয়।
+serves|সার্ভজ|পরিবেশন করে|verb|sɜːvz|provides|—|The café serves lunch at noon.|ক্যাফেটি দুপুরে খাবার পরিবেশন করে।
+restaurant|রেস্টরন্ট|খাবারের দোকান|noun|ˈrestrɒnt|eating place|—|We ate at a small restaurant.|আমরা একটি ছোট রেস্তোরাঁয় খেলাম।
+Which word identifies a time in the dialogue?|Morning|Letters|Streets|Place|morning দিনের একটি অংশ।
+The postman and the waiter deliver the same thing.|False|একজন ডাক পৌঁছান, অন্যজন খাবার পরিবেশন করেন।
+What service does a rickshaw-puller provide?|রিকশাচালক কী সেবা দেন?|A rickshaw-puller carries passengers between places.|তিনি যাত্রীদের এক জায়গা থেকে আরেক জায়গায় নিয়ে যান।
+What ___ a waiter serve?|does|do|are|a waiter একবচন। প্রশ্নে does বসালে serve-এর মূল রূপ থাকে।
+
+14|B · Paragraph 1|Bulbul’s working morning|বুলবুলের ঘুম থেকে ওঠার সময় আর কাজের স্থান আলাদা করে পড়ো। বাসিন্দারা বাড়ির সামনে পাত্র রাখে। বুলবুল এক বাড়ি থেকে আরেক বাড়িতে গিয়ে সেগুলোর ভেতরের ময়লা গাড়িতে তোলে। গন্ধ সত্ত্বেও সে কাজটির গুরুত্ব বোঝে।|কে কোন কাজটি করে তা বোঝাতে দুই কলাম লেখো। বাসিন্দারা পাত্র রাখে, বুলবুল ময়লা সংগ্রহ করে। তারপর কাজের ধাপগুলো first, next ও finally দিয়ে বলো।
+rubbish|রাবিশ|আবর্জনা|noun|ˈrʌbɪʃ|waste|—|Put the rubbish in a bag.|আবর্জনা একটি ব্যাগে রাখো।
+bins|বিন্‌জ|ময়লা রাখার পাত্র|noun|bɪnz|containers|—|The bins have green lids.|পাত্রগুলোর ঢাকনা সবুজ।
+collect|কালেক্ট|সংগ্রহ করা|verb|kəˈlekt|gather|distribute|We collect paper for recycling.|আমরা পুনর্ব্যবহারের জন্য কাগজ সংগ্রহ করি।
+dirty|ডার্টি|নোংরা|adjective|ˈdɜːti|unclean|clean|My shoes are dirty after the rain.|বৃষ্টির পরে আমার জুতো নোংরা হয়েছে।
+What happens to the waste after Bulbul empties the bins?|It goes into his van|It stays at each door|It is sold as paper|It goes into a river|বুলবুল পাত্র থেকে ময়লা বের করে গাড়িতে তোলে।
+Bulbul wakes up at five in the morning.|True|প্রথম অনুচ্ছেদে ঘুম থেকে ওঠার সময় দেওয়া আছে। এটি কাজ শেষের সময় নয়।
+Why does Bulbul keep working despite the smell?|গন্ধ সত্ত্বেও সে কাজ চালিয়ে যায় কেন?|He values his work and wants a clean neighbourhood.|সে কাজের মূল্য বোঝে এবং এলাকা পরিষ্কার রাখতে চায়।
+Bulbul ___ from house to house every morning.|walks|walk|walking|every morning নিয়মিত কাজ বোঝায়। Bulbul একবচন বলে walks হয়।
+
+15|B · Paragraph 2 · B1|Two days without collection|গত মাসের অসুস্থতার ঘটনাটি গল্পের সময় বদলে দেয়। দুই দিন বুলবুল না আসায় কীভাবে ময়লা জমল তা লক্ষ করো। সুস্থ হয়ে সে কাজ শেষ করে বুঝল, অল্প বিরতিতেও পুরো এলাকার ক্ষতি হয়।|B1-এর ছয়টি উত্তর জোড়ায় বলো। সময় ও পাত্রের অবস্থান, কাজের মূল্য, অসুস্থতার ফল, ভবিষ্যতের আশঙ্কা এবং ধন্যবাদ জানানোর বাক্য রাখো। যেমন, Thank you for keeping our lane clean.
+piles|পাইল্‌জ|স্তূপ|noun|paɪlz|heaps|—|We saw piles of leaves.|আমরা পাতার স্তূপ দেখলাম।
+unhygienic|আনহাইজিনিক|অস্বাস্থ্যকর|adjective|ˌʌnhaɪˈdʒiːnɪk|unsanitary|hygienic|An open waste pit is unhygienic.|খোলা ময়লার গর্ত অস্বাস্থ্যকর।
+sick|সিক|অসুস্থ|adjective|sɪk|ill|well|My friend was sick yesterday.|আমার বন্ধু গতকাল অসুস্থ ছিল।
+How long did illness keep Bulbul away?|Two days|A month|Five days|One week|গত মাস হলো ঘটনার সময়। অনুপস্থিতির দৈর্ঘ্য দুই দিন।
+Bulbul leaves the accumulated waste untouched after returning.|False|ফিরে এসে সে সব পাত্র থেকে ময়লা সংগ্রহ করে।
+What would happen if the collection stopped again?|আবার কাজ বন্ধ হলে কী হতে পারে?|Waste would build up outside the houses again.|বাড়িগুলোর বাইরে আবার আবর্জনা জমবে।
+Last month the area ___ dirty.|became|becomes|becoming|last month অতীত বোঝায়। become-এর অতীত became।
+
+15|B2 · Composition|Writing about a helper|কাজটি কী, কখন ও কীভাবে করা হয়, কাজের প্রতি মনোভাব এবং সবার উপকার নিয়ে ভাবো। মানুষটি না এলে কী হয় বললে তাঁর অবদান স্পষ্ট হয়। নিজের মতামত দিয়ে শেষ করো।|সাতটি সূত্র নিয়ে পাঁচ থেকে সাত বাক্য লেখো। নিজস্ব মডেল — Our school gardener starts early. She waters the young plants with a small can. She enjoys watching them grow. Without her care, the beds would dry out. I admire her patience. নিজের লেখায় নতুন পেশা বেছে নাও। ৫ নম্বরে তথ্য ২, বিন্যাস ১, ক্রিয়া ১, বানান ও যতিচিহ্ন ১।
+person|পার্সন|ব্যক্তি|noun|ˈpɜːsən|individual|—|One person can make a difference.|একজন মানুষও পরিবর্তন আনতে পারেন।
+stops|স্টপ্‌স|থামায়|verb|stɒps|ceases|starts|The driver stops the bus.|চালক বাসটি থামান।
+composition|কম্পোজিশন|রচনা|noun|ˌkɒmpəˈzɪʃən|short essay|—|My composition describes a farmer.|আমার রচনায় একজন কৃষকের বর্ণনা আছে।
+Which detail in the model shows the gardener’s impact?|The beds would dry out without her|She owns a shop|She delivers letters|She drives a van|বাগানের যত্ন বন্ধ হলে কী ঘটে তা কাজের গুরুত্ব বোঝায়।
+The model ends with the writer’s opinion.|True|শেষ বাক্যে লেখকের মুগ্ধতা প্রকাশ পেয়েছে।
+What does the gardener enjoy in the model?|মডেলের মালী কী উপভোগ করেন?|She enjoys seeing the plants grow.|তিনি গাছের বৃদ্ধি দেখতে ভালোবাসেন।
+She enjoys ___ the plants grow.|watching|watch|to watching|enjoy-এর পরে কাজ বোঝালে ক্রিয়ার ing রূপ হয়।
+
+16|Language Focus 1–2 · B3|Routine or past event?|প্রথম ঘরে প্রতিদিনের কাজ, দ্বিতীয় ঘরে আগের ঘটনা দেখো। সাধারণ বর্তমানের হ্যাঁ-বোধক বাক্যে তৃতীয় পুরুষ একবচনে সাধারণত s বা es লাগে। অতীতের ক্রিয়ায় এই s যোগ হয় না। be-এর অতীত was বা were।|B অংশে ক্রিয়াগুলো চিহ্নিত করো। দুই দিকেই রূপ বদলাও। collects → collected, wakes up → woke up, takes → took, puts → put, got → get, became → become, came → come। কর্তা দেখে বর্তমান রূপে s লাগবে কি না ঠিক করো।
+routine|রুটিন|নিয়মিত কাজের ধারা|noun|ruːˈtiːn|usual pattern|—|Reading is part of my routine.|পড়া আমার দৈনন্দিন কাজের অংশ।
+past|পাস্ট|অতীত|noun|pɑːst|earlier time|future|We learn from the past.|আমরা অতীত থেকে শিখি।
+verbs|ভার্ব্‌জ|ক্রিয়াপদ|noun|vɜːbz|action or state words|—|Underline the verbs in blue.|ক্রিয়াপদগুলোর নিচে নীল দাগ দাও।
+Which pair shows a change from routine to past?|takes → took|took → takes|came → comes|got → gets|takes বর্তমানের একবচন আর took অনিয়মিত অতীত।
+Every past-tense verb ends in ed.|False|woke ও took অনিয়মিত অতীতের উদাহরণ।
+Why does collects have an s in a routine sentence about Bulbul?|বুলবুলের অভ্যাস বোঝালে collects-এ s কেন?|The subject is third-person singular.|কর্তা তৃতীয় পুরুষ একবচন।
+Yesterday he ___ up before sunrise.|woke|wakes|wake|yesterday অতীতের সংকেত। wake-এর অতীত woke।
