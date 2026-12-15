@@ -33,3 +33,4 @@ PASS C06_GC 2 9 cards 27 route-width checks 29 questions
 PASS C06_GC 3 4 cards 12 route-width checks 14 questions
 PASS C06_GC 4 3 cards 9 route-width checks 11 questions
 PASS C06_GC 5 4 cards 12 route-width checks 14 questions
+PASS C06_GC 6 6 cards 18 route-width checks 20 questions
