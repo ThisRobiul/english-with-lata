@@ -1,0 +1,27 @@
+আমন্ত্রণ, অনুরোধ ও ধন্যবাদ জানানোর ভাষা আলাদা করো।|অতিথিকে আনতে গেলে আগে কোন তথ্যটি জানা দরকার?|দুটি চিঠির উদ্দেশ্য এবং একটি করে প্রমাণ লেখো।|Invitation — a request for arrival details. Thanks — a happy memory of the visit.
+92|A · Language Focus · A1 on p93|A summer invitation|খালার চিঠি পেয়ে ইব্রাহিম উচ্ছ্বসিত। ছুটিতে গ্রামে গিয়ে সমবয়সী মাহেরের সঙ্গে সময় কাটানোর সুযোগ এসেছে। আমিনা ও করিম বাসস্টেশনে নিতে আসবেন বলে পৌঁছানোর সময় জানতে চান।|A1-এর উত্তরে আমন্ত্রণের কথা বলো। যানবাহন হিসেবে বাস অনুমান করা যায় বাসস্টেশনের উল্লেখ থেকে। চিঠিতে যাত্রার টিকিটের বিবরণ নেই।
+aunt|আন্ট|খালা বা ফুফু প্রভৃতি আত্মীয়া|noun|ɑːnt|sister of a parent|—|My aunt lives near a lake.|আমার খালা হ্রদের কাছে থাকেন।
+cousin|কাজ়ন|চাচাতো, মামাতো, খালাতো বা ফুফাতো ভাইবোন|noun|ˈkʌzən|child of a parent’s sibling|—|My cousin and I collect stamps.|আমার খালাতো ভাই আর আমি ডাকটিকিট সংগ্রহ করি।
+arrive|অ্যারাইভ|পৌঁছানো|verb|əˈraɪv|reach a place|depart|We will arrive before sunset.|আমরা সূর্যাস্তের আগে পৌঁছাব।
+Who is close to Ibrahim in age?|Maher|Amina|Karim|His mother|চিঠিতে মাহেরের সঙ্গে ইব্রাহিমের বয়সের মিল বলা হয়েছে।
+Ibrahim reads the invitation only once.|False|শুরুর অংশে বারবার পড়ার কথা আছে।
+Why does the family need Ibrahim’s arrival time?|পরিবারটির ইব্রাহিমের পৌঁছানোর সময় জানা দরকার কেন?|They plan to meet him at the bus station.|তাঁরা তাকে বাসস্টেশনে নিতে যাবেন।
+Please tell us when you ___ tomorrow.|arrive|arrives|arriving|you-এর সঙ্গে সাধারণ বর্তমান কালে arrive বসে।
+
+93|A2 · A3 · Invitation writing|Invite a friend|কাউকে কোনো কাজ করতে বললে would like you to-এর পরে মূল ক্রিয়া দাও। বিনীত প্রশ্নে Would you please-এর পরে সরাসরি ক্রিয়া বসে।|A2 অনুশীলন — I would like you to visit us. Would you please bring a kite? A3 নমুনা — Dear Rumi, Please join us on Friday. We can fly kites and draw by the pond. Please tell me when to meet you. Yours, Nila.
+invite|ইনভাইট|আমন্ত্রণ জানানো|verb|ɪnˈvaɪt|ask someone to come|—|I will invite my neighbour.|আমি প্রতিবেশীকে আমন্ত্রণ জানাব।
+plan|প্ল্যান|পরিকল্পনা করা|verb|plæn|arrange|—|We plan a picnic every year.|আমরা প্রতিবছর বনভোজনের পরিকল্পনা করি।
+together|টুগেদার|একসঙ্গে|adverb|təˈɡeðə|with each other|apart|We bake bread together.|আমরা একসঙ্গে রুটি বানাই।
+Which detail makes an invitation easier to act on?|A day to visit|The price of paper|The colour of ink|A page number|দিন জানা থাকলে অতিথি সময় ঠিক করতে পারে।
+A3 asks the writer to mention shared activities.|True|বন্ধুর সঙ্গে কী করবে তা জানাতে বলা হয়েছে।
+What two activities does Nila suggest in our example?|আমাদের নমুনায় নীলা কোন দুটি কাজের কথা বলেছে?|Flying kites and drawing.|ঘুড়ি ওড়ানো ও ছবি আঁকা।
+Would you please ___ your kite?|bring|to bring|bringing|please-এর পর এখানে মূল ক্রিয়া bring লাগে।
+
+93|B · B1 · B2 · Thank-you letter|A memory from the visit|শহরে বড় হওয়া লেখকের কাছে গ্রামের জীবন ছিল নতুন অভিজ্ঞতা। দুলারির দুধ দোয়ানো শেখার আনন্দ ও মাহেরকে মনে পড়া কৃতজ্ঞতার কারণ বুঝতে সাহায্য করে।|B1-এ b সবচেয়ে মানানসই। B2-তে city boy শহরে বেড়ে ওঠা ছেলে, a whole new world একেবারে নতুন অভিজ্ঞতা, miss someone কারও অভাব বোধ করা। উৎসে পরিচয়ে Ibrahim হলেও স্বাক্ষর Robin। জুনের আমন্ত্রণের আগে এপ্রিলের তারিখ রয়েছে উত্তরে। নাম ও সময়ক্রম দিয়ে নম্বর দিও না।
+proud|প্রাউড|গর্বিত|adjective|praʊd|pleased with an achievement|ashamed|I felt proud of my drawing.|নিজের আঁকা ছবি নিয়ে আমি গর্বিত ছিলাম।
+milk|মিল্ক|দুধ দোয়ানো|verb|mɪlk|draw milk from|—|They milk the cows at dawn.|তারা ভোরে গরুর দুধ দোয়ায়।
+miss|মিস|কারও অভাব বোধ করা|verb|mɪs|feel someone’s absence|—|I miss my friends during holidays.|ছুটিতে আমার বন্ধুদের কথা মনে পড়ে।
+What is the main purpose of the second letter?|To express thanks|To order milk|To sell a cow|To cancel the trip|শেষের কৃতজ্ঞতা ও সুখস্মৃতিই মূল উদ্দেশ্যের প্রমাণ।
+The writer had milked Dulari many times before this visit.|False|প্রথমবার দুধ দোয়ানোর স্মৃতি এখানে গুরুত্বপূর্ণ।
+What does a new world mean in this letter?|চিঠিতে নতুন জগৎ বলতে কী বোঝায়?|Country life was unfamiliar to the city visitor.|শহর থেকে আসা অতিথির কাছে গ্রামের জীবন অপরিচিত ছিল।
+Thank you for ___ me to your home.|inviting|invite|invited|for অব্যয়ের পরে inviting বসে।
