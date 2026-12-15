@@ -1,0 +1,19 @@
+কবিতার বক্তার অনুভূতির পরিবর্তন বোঝা, ক্রিয়ার মূল ও অতীত রূপ আলাদা করা এবং স্বর পরিবর্তন করে আবৃত্তি করা।|অনেক বিকল্প থাকলে সিদ্ধান্ত নেওয়া কি সব সময় সহজ হয়? নিজের পরিবারের কথা প্রকাশ না করেও কবিতার বক্তার দৃষ্টিতে উত্তর দাও।|প্রথম স্তবক ও শেষ স্তবক থেকে সময়, সমস্যা, সিদ্ধান্ত ও অনুভূতি আলাদা করো।|গত রাতের স্বপ্ন। মা-বাবা বাছাইয়ের দ্বিধা। জেগে ওঠার আগেই পরিচিত মা-বাবাকেই বেছে নেওয়া। শেষে বিস্ময় ও আনন্দ।
+83|A · André · Stanzas 1–2|A surprising choice|Gwendolyn Brooks-এর কবিতার বক্তা প্রথমে স্বপ্নের কথা বলে। অনেক মানুষের ভিন্ন চেহারা দেখে কাকে বাছবে তা বুঝে উঠতে পারে না। দ্বিতীয় স্তবকে জেগে ওঠার ঠিক আগে নিজের সিদ্ধান্ত বুঝতে পারে। পরিচিত মানুষদেরই বেছে নেওয়ায় শেষের আনন্দ ও বিস্ময় তৈরি হয়।|প্রথমে দ্বিধা আর শেষে আনন্দ বোঝায় এমন ইংরেজি শব্দ চিহ্নিত করো। কবিতার নাম ও কবির নাম আলাদা করে বলো। বক্তা আর কবি একই ব্যক্তি বলে ধরে নিয়ো না।
+dream|ড্রিম|স্বপ্ন|noun|driːm|vision during sleep|—|I remembered my dream.|আমার স্বপ্নটি মনে ছিল।
+choose|চুজ|বেছে নেওয়া|verb|tʃuːz|select|reject|We can choose a story.|আমরা একটি গল্প বেছে নিতে পারি।
+wondered|ওয়ান্ডার্ড|ভেবেছিল|verb|ˈwʌndəd|asked oneself|—|I wondered which path to take.|কোন পথে যাব ভাবছিলাম।
+glad|গ্ল্যাড|আনন্দিত|adjective|ɡlæd|happy|sad|She was glad to see us.|আমাদের দেখে সে আনন্দিত হয়েছিল।
+What makes the final choice surprising to the speaker?|It is the same family as before|There is no choice at all|The dream lasts a year|Everyone disappears|অনেক বিকল্পের পর নিজের পরিচিত মা-বাবাকেই বেছে নেয়।
+The speaker is certain about the choice from the start.|False|প্রথম স্তবকে কী করবে বুঝতে না পারার কথা আছে।
+When does the speaker reach a decision?|বক্তা কখন সিদ্ধান্তে পৌঁছায়?|Just before waking up.|জেগে ওঠার ঠিক আগে।
+The speaker ___ a dream last night.|had|has|having|last night অতীত বোঝায়, তাই had।
+
+83|A1 · A2|Finding verbs and reading aloud|A1-এ ছকে মূল রূপ ও অতীত রূপের জোড়া চাওয়া হয়েছে। কবিতায় to-এর পরের pick, choose ও do মূল রূপ। would take-এ take-ও মূল রূপ। এগুলো আলাদা করে বর্তমান কালের ঘটনা নয়।|জোড়াগুলো মিলাও। have/had, dream/dreamed, pick/picked, choose/chose, wonder/wondered, do/did, be/were, seem/seemed, spring/sprang, know/knew, take/took, surprise/surprised, make/made। would হলো modal। A2-তে প্রথম ভাগে দ্বিধা রেখে থামো, শেষে glad ও had-এর মিল শুনে পড়ো।
+sprang|স্প্র্যাং|হঠাৎ জেগে উঠেছিল|verb|spræŋ|woke suddenly in context|—|I sprang awake at the sound.|শব্দে আমি হঠাৎ জেগে উঠলাম।
+knew|নিউ|জানত|verb|njuː|was aware of|—|She knew the answer.|সে উত্তরটি জানত।
+stout|স্টাউট|স্থূলকায়|adjective|staʊt|heavily built|thin|The drawing shows a stout figure.|ছবিতে একটি স্থূলকায় অবয়ব আছে।
+Which pair completes the example row for choose?|Choose and chose|Choose and chosen|Choose and choosed|Choose and choosing|choose-এর simple past chose। chosen হলো past participle।
+The word take after would is a base form.|True|modal-এর পর মূল ক্রিয়া লাগে।
+What is the base form of sprang?|sprang-এর মূল রূপ কী?|The base form is spring.|মূল ক্রিয়াটি spring।
+Yesterday the child ___ a picture.|chose|choose|chosen|অতীতের সম্পন্ন কাজে chose লাগে।
