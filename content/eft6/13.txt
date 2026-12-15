@@ -1,0 +1,46 @@
+বিজয় দিবসের পাঠে ঘটনাক্রম বোঝা, শ্রদ্ধা প্রকাশের শব্দ শেখা, সাক্ষাৎকার নেওয়া ও নিজের ভাষায় স্মৃতি লেখা।|কোনো জাতীয় দিবসে অনুষ্ঠান করা আর কাউকে স্মরণ করা কীভাবে একসঙ্গে ঘটতে পারে?|দিবস, স্থান, মানুষ ও কাজ দিয়ে সাভারের স্মরণ অনুষ্ঠানের ছক লেখো।|১৬ ডিসেম্বর, সাভারের জাতীয় স্মৃতিসৌধ, নানা পেশার মানুষ, ফুল দিয়ে শহিদদের শ্রদ্ধা জানানো।
+42|A · Paragraph 1 · A2 p43|Why the day matters|প্রথম অনুচ্ছেদে ১৯৭১ সালের নয় মাসের মুক্তিযুদ্ধের পর ১৬ ডিসেম্বরের বিজয়ের তাৎপর্য এসেছে। লেখক দেশের মানুষের ত্যাগ ও প্রাণহানির কথা স্মরণ করিয়েছেন। স্বাধীনতা দিবস ও বিজয় দিবসের নাম গুলিয়ে ফেলো না।|A2-এর প্রথম ও শেষ প্রশ্নের জন্য দিনটির তাৎপর্য ও পাঠে উল্লিখিত প্রাণহানির সংখ্যা বের করো। বইয়ে three million লেখা আছে, বাংলায় ত্রিশ লাখ। সংখ্যাটির পাশে according to the passage লেখো।
+remarkable|রিমার্কাবল|উল্লেখযোগ্য|adjective|rɪˈmɑːkəbəl|notable|ordinary|It was a remarkable day for our school.|আমাদের বিদ্যালয়ের জন্য দিনটি উল্লেখযোগ্য ছিল।
+pride|প্রাইড|গর্ব|noun|praɪd|a sense of honour|shame|We take pride in our language.|আমরা আমাদের ভাষা নিয়ে গর্ব করি।
+independence|ইনডিপেনডেন্স|স্বাধীনতা|noun|ˌɪndɪˈpendəns|freedom|dependence|The poem is about independence.|কবিতাটি স্বাধীনতা নিয়ে।
+How long did the struggle described in the first paragraph last?|Nine months|Nine days|One month|Six weeks|বইয়ের nine-month-long কথাটি সময়কাল নির্দেশ করে।
+The opening connects national pride with remembrance.|True|গর্বের পাশাপাশি মানুষের ত্যাগের কথাও আছে।
+Which date is central to the account of victory?|বিজয়ের বর্ণনায় কোন তারিখটি প্রধান?|It is 16 December 1971.|দিনটি ১৯৭১ সালের ১৬ ডিসেম্বর।
+The struggle lasted ___ nine months.|for|since|at|সময়ের দৈর্ঘ্য বোঝাতে for, শুরুর বিন্দু বোঝাতে since।
+
+42|A · Paragraphs 2–3 through p43 · A1–A3|Ways to remember|দ্বিতীয় অনুচ্ছেদে ভোর থেকে পতাকা ও বিভিন্ন অনুষ্ঠানের বিবরণ আছে। তৃতীয় অনুচ্ছেদে জাতীয় প্যারেড গ্রাউন্ড আর সাভারের স্মৃতিসৌধের ভূমিকা আলাদা। পরের পৃষ্ঠায় মানুষের ফুল দেওয়া, গান ও স্মরণ করার কথা আছে।|A1-এর শব্দে আরও আছে dedicate উৎসর্গ করা, patriotic দেশপ্রেমমূলক ও sacrifice ত্যাগ। A2-তে স্মৃতিসৌধের নাম এবং শ্রদ্ধার কারণ লেখো। A3-এর জন্য শিক্ষক বা পরিবারের কাছ থেকে মুক্তিযুদ্ধকালে অনুপ্রেরণা দেওয়া গানের নাম ও সূত্র জেনে তালিকা করো। গানের কথা কপি কোরো না।
+homage|হমিজ|শ্রদ্ধা নিবেদন|noun|ˈhɒmɪdʒ|tribute|disrespect|The pupils paid homage to the martyrs.|শিক্ষার্থীরা শহিদদের প্রতি শ্রদ্ধা জানাল।
+martyrs|মার্টার্‌জ|শহিদেরা|noun|ˈmɑːtəz|people who died for a cause|—|We remember the martyrs.|আমরা শহিদদের স্মরণ করি।
+commemorate|কমেমোরেইট|স্মরণ করা|verb|kəˈmeməreɪt|honour the memory of|forget|We commemorate the day with songs.|আমরা গানের মাধ্যমে দিনটি স্মরণ করি।
+monument|মনিউমেন্ট|স্মৃতিস্তম্ভ|noun|ˈmɒnjumənt|memorial|—|Visitors stood beside the monument.|দর্শনার্থীরা স্মৃতিস্তম্ভের পাশে দাঁড়ালেন।
+Which place is associated with the national memorial in A?|Savar|Khulna|Sylhet|Birishiri|সাভারে জাতীয় স্মৃতিসৌধের কথা বলা হয়েছে।
+The parade ground and the memorial serve exactly the same purpose in A.|False|একটিতে কুচকাওয়াজ, অন্যটিতে শ্রদ্ধা নিবেদনের কথা আছে।
+Why do people bring flowers to the memorial?|মানুষ স্মৃতিসৌধে ফুল নিয়ে যায় কেন?|They want to honour those who gave their lives.|যাঁরা প্রাণ দিয়েছেন তাঁদের সম্মান জানাতে।
+People gather ___ pay tribute.|to|for to|by to|উদ্দেশ্য প্রকাশে to-এর পর মূল ক্রিয়া হয়।
+
+43|B · Listening pp43–44|Shanta recalls a visit|শিক্ষক প্রথমে জাতীয় দিবস নিয়ে জানতে চান। এরপর শান্তা গত বছরের একটি অভিজ্ঞতা বলে। মুদ্রিত অংশে ভিড়, লম্বা সারি, ফুল ও গণকবরের প্রসঙ্গ আছে। তার প্রতিক্রিয়া আর শিক্ষকের শেষ মন্তব্য আলাদা করে পড়ো।|শিক্ষকের পাঠ বা অনুমোদিত অডিও শুনে পৃষ্ঠা ৪৩–৪৪-এর ফাঁকা ঘর পূরণ করবে। প্রথমবার স্থান ও সময়, দ্বিতীয়বার ক্রিয়া ও অনুভূতির শব্দ শোনো। রেকর্ডিং যাচাই হয়নি। অনুশীলনের প্রশ্নগুলো দৃশ্যমান লাইনের ওপর নির্ভর করছে।
+queue|কিউ|সারি|noun|kjuː|line|—|We joined the queue near the gate.|আমরা ফটকের কাছে সারিতে দাঁড়ালাম।
+wreaths|রিথ্‌স|পুষ্পস্তবক|noun|riːðz|circular arrangements of flowers|—|The students carried wreaths.|শিক্ষার্থীরা পুষ্পস্তবক বহন করল।
+inspiration|ইনস্পিরেইশন|অনুপ্রেরণা|noun|ˌɪnspəˈreɪʃən|encouragement|discouragement|Her courage gave us inspiration.|তাঁর সাহস আমাদের অনুপ্রেরণা দিল।
+Which clue suggests that many people were waiting?|A long queue|An empty field|A closed gate|A silent bus|শান্তা দীর্ঘ সারির কথা বলেছে।
+The printed dialogue mentions both young and old visitors.|True|শান্তার বর্ণনায় বিভিন্ন বয়সের মানুষ আছে।
+What did Shanta carry with her group?|শান্তারা কী সঙ্গে নিয়েছিল?|They had flowers with them.|তাদের সঙ্গে ফুল ছিল।
+Shanta ___ hands with visitors in her account.|shook|shake|shaking|অতীতের অভিজ্ঞতায় shake-এর রূপ shook।
+
+45|C · D|Matching and interviewing|C-তে শুধু কাছাকাছি অর্থ নয়, শব্দের কাজও দেখো। যেমন, sacrifice ক্রিয়া হলে to give up-এর সঙ্গে মেলে। D-তে ছয়টি প্রশ্নের উদ্দেশ্য হলো ঘটনা, উপলক্ষ, স্থান, সঙ্গী, কাজ ও বিশেষত্ব জানা।|C-এর মিল — celebrate/observe, wreath/garland, graveyard/cemetery, independence/freedom, martyr/কোনো আদর্শের জন্য প্রাণদানকারী, sacrifice/to give up, inspiration/encouragement। D-এর সাক্ষাৎকারে নামের বদলে ছদ্মনাম লিখে ছয়টি উত্তর নাও।
+celebrate|সেলিব্রেইট|উদ্‌যাপন করা|verb|ˈselɪbreɪt|observe|—|We celebrate the day together.|আমরা একসঙ্গে দিনটি উদ্‌যাপন করি।
+graveyard|গ্রেইভইয়ার্ড|কবরস্থান|noun|ˈɡreɪvjɑːd|cemetery|—|Trees surround the graveyard.|কবরস্থানটি গাছ দিয়ে ঘেরা।
+accompanied|অ্যাকাম্পানিড|সঙ্গে গিয়েছিল|verb|əˈkʌmpənid|went with|—|A friend accompanied me to the event.|এক বন্ধু আমার সঙ্গে অনুষ্ঠানে গিয়েছিল।
+Which interview question asks about a companion?|Who went with you?|When was it?|Why was it special?|Where did you go?|who দিয়ে সঙ্গীর পরিচয় জানতে চাওয়া হয়েছে।
+C uses independence and freedom as a matching pair.|True|এখানে দুটি বিশেষ্যই স্বাধীনতা বোঝায়।
+How could you ask about the importance of an event?|ঘটনার গুরুত্ব জানতে কী বলবে?|Why did that day matter to you?|সেদিনটি তোমার কাছে গুরুত্বপূর্ণ ছিল কেন?
+Where did your friend ___ that morning?|go|went|goes|did-এর পরে মূল ক্রিয়া go লাগে।
+
+45|E · F · Two writing tasks|Two voices, one occasion|E-তে সঙ্গীর অভিজ্ঞতা লিখবে। F-তে নিজের কথা। একই অনুচ্ছেদে হঠাৎ I থেকে she-তে চলে গেলে বক্তা বদলে যায়। সময়, স্থান, কাজ আর অনুভূতির ক্রম রাখো।|E-এর নমুনা — My friend attended a school programme. She recited a poem and felt proud. F-এর নমুনা — I joined my classmates on Victory Day. Our teacher told us a story. We sang together, and I felt grateful. নিজের সত্য অভিজ্ঞতা অনুযায়ী বদলাও। প্রতি লেখায় তথ্য ২, দৃষ্টিকোণ ১, কাল ১, ভাষা ১।
+experience|ইক্সপিয়ারিয়েন্স|অভিজ্ঞতা|noun|ɪkˈspɪəriəns|personal event|—|My first performance was a new experience.|প্রথমবার মঞ্চে ওঠা আমার জন্য নতুন অভিজ্ঞতা ছিল।
+feelings|ফিলিংজ|অনুভূতি|noun|ˈfiːlɪŋz|emotions|—|I shared my feelings in a letter.|চিঠিতে নিজের অনুভূতির কথা জানালাম।
+partner|পার্টনার|সঙ্গী|noun|ˈpɑːtnə|companion|—|My partner asked six questions.|আমার সঙ্গী ছয়টি প্রশ্ন করেছিল।
+Whose experience belongs in task E?|The interview partner’s|Only the writer’s|The bus driver’s|An unknown tourist’s|E-এর তথ্য আসে D-এর সাক্ষাৎকার থেকে।
+Task F asks for feelings as well as actions.|True|কী করেছিলে এবং কেমন লেগেছিল দুটিই চাওয়া হয়েছে।
+Which pronoun can begin a personal account in F?|নিজের অভিজ্ঞতা কোন সর্বনাম দিয়ে শুরু করা যায়?|I can begin with the pronoun I.|আমি বোঝাতে I দিয়ে শুরু করা যায়।
+Our teacher ___ us a story that day.|told|tell|telling|that day এখানে অতীতের দিন, তাই tell থেকে told।
