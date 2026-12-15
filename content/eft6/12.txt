@@ -1,0 +1,46 @@
+পর্যটনস্থল বর্ণনা, মূল পাঠে স্থান ও দূরত্ব খোঁজা এবং তথ্যের ভিত্তিতে ছোট ভ্রমণ অনুচ্ছেদ লেখা।|কোনো স্থান কম পরিচিত হলে কি সেটি কম সুন্দর হয়? নিজের এলাকার একটি উদাহরণ ভাবো।|বইয়ের ভ্রমণবর্ণনা থেকে জেলা, ঢাকার তুলনায় অবস্থান, যাতায়াত ও স্থানীয় বাহন লেখো।|নেত্রকোনা, ঢাকার প্রায় ১৭০ কিমি উত্তরে। বইয়ে মহাখালী থেকে বাসে পাঁচ থেকে ছয় ঘণ্টা এবং স্থানীয়ভাবে রিকশার উল্লেখ আছে। এটি পাঠের তথ্য, বর্তমান সময়সূচি নয়।
+39|A · Pair discussion|A place I would like to visit|প্রথম প্রশ্নে অভিজ্ঞতা থাকলে ভ্রমণের স্মৃতি বলবে। না থাকলে কোথায় যেতে চাও এবং কী দেখবে বলবে। দ্বিতীয় প্রশ্নে ছবি তোলা, দর্শনীয় স্থান দেখা বা স্মারক সংগ্রহের মতো পছন্দের পেছনে একটি কারণ দাও।|প্রথমে সঙ্গীর অভিজ্ঞতা জানতে চাও। উত্তরের ওপর ভিত্তি করে What did you see? অথবা What would you like to see? বলো। শেষে সঙ্গীর পছন্দ নিয়ে দুটি বাক্য লেখো।
+souvenirs|সুভানিয়ার্‌জ|স্মরণিকা|noun|ˌsuːvəˈnɪəz|keepsakes|—|We bought clay birds as souvenirs.|আমরা স্মরণিকা হিসেবে মাটির পাখি কিনলাম।
+sight-seeing|সাইটসিইং|দর্শনীয় স্থান ঘোরা|noun|ˈsaɪtsiːɪŋ|touring|—|We spent a day sight-seeing.|আমরা এক দিন দর্শনীয় স্থান ঘুরলাম।
+visit|ভিজিট|বেড়াতে যাওয়া|verb|ˈvɪzɪt|go to see|—|I hope to visit a tea garden.|আমি একটি চা-বাগানে বেড়াতে যেতে চাই।
+Which activity could leave you with a small object to remember a place by?|Collecting souvenirs|Reading a timetable|Counting buses|Waiting indoors|স্মরণিকা ভ্রমণের স্মৃতি ধরে রাখে।
+A learner who has never travelled can discuss a place they hope to see.|True|প্রশ্নের দ্বিতীয় বিকল্পটি ভবিষ্যৎ ইচ্ছা নিয়ে।
+What could you ask a friend who took photos?|ছবি তুলেছে এমন বন্ধুকে কী জানতে চাইবে?|Which view did you photograph first?|কোন দৃশ্যটির ছবি তুমি প্রথমে তুলেছিলে?
+I would like ___ the hills.|to see|saw|seeing|would like-এর পরে কাজ বোঝাতে to see হয়।
+
+39|B · Paragraphs 1–2 through p40|A less familiar landscape|শুরুতে দেশের পরিচিত জায়গার পাশে কম পরিচিত গন্তব্যের কথা এসেছে। পরের অনুচ্ছেদে সোমেশ্বরী নদী, গারো পাহাড়ের নৈকট্য ও দূরে মেঘালয় দেখা যাওয়ার কথা আছে। পৃষ্ঠা বদলালেও একই অনুচ্ছেদে উপত্যকা ও পুরোনো খনির বিবরণ চলে।|নদী, পাহাড়, উপত্যকা ও খনির জন্য চারটি ঘর লেখো। কোন নদীর আরেক নাম পুরোনো সোমেশ্বরী তা পৃষ্ঠা ৪০-এর শুরুতে মিলিয়ে নাও।
+remote|রিমোট|দূরবর্তী|adjective|rɪˈməʊt|distant|nearby|They stayed in a remote village.|তারা একটি দূরবর্তী গ্রামে ছিল।
+landscape|ল্যান্ডস্কেইপ|প্রাকৃতিক দৃশ্য|noun|ˈlændskeɪp|scenery|—|The landscape changed after the rain.|বৃষ্টির পর প্রাকৃতিক দৃশ্য বদলে গেল।
+abandoned|অ্যাব্যান্ডন্ড|পরিত্যক্ত|adjective|əˈbændənd|deserted|occupied|An abandoned building stood by the field.|মাঠের পাশে একটি পরিত্যক্ত ভবন ছিল।
+valley|ভ্যালি|উপত্যকা|noun|ˈvæli|low land between hills|—|Clouds filled the valley.|মেঘে উপত্যকা ভরে গেল।
+Which Indian state is visible from the area in the text?|Meghalaya|Assam|Sikkim|Tripura|বর্ণনায় মেঘালয়ের পাহাড় দেখা যাওয়ার কথা আছে।
+The text mentions abandoned coal mines.|True|দ্বিতীয় অনুচ্ছেদের শেষের দিকে কয়লাখনির উল্লেখ আসে।
+Which river does the text also call old Someshwari?|পাঠে কোন নদীকে পুরোনো সোমেশ্বরী বলা হয়েছে?|It identifies the Kangsa River.|কংস নদীর কথা বলা হয়েছে।
+The hills ___ visible from here.|are|is|was|hills বহুবচন বলে are।
+
+40|B · Paragraphs 3–4 · B1 pp40–41|Culture and changing colours|শুধু পাহাড় আর নদী নয়, মানুষ ও সংস্কৃতিও বর্ণনার অংশ। হাজং, গারো, আচিক ও মান্দি নামগুলো বইয়ে এসেছে। সাংস্কৃতিক একাডেমির ভূমিকা লক্ষ করো। পরের অনুচ্ছেদে ঋতুবদলে নদীর রং এবং প্রাসাদ, মন্দির, বাগান ও বনের উল্লেখ আছে।|B1-এর প্রশ্নে একবচনে there is, বহুবচনে there are, can-এর সংক্ষিপ্ত উত্তরে you can ব্যবহার করো। পাহাড়ের জন্য ceramic hill, রাজ্যের জন্য Meghalaya এবং মন্দিরের জন্য বইয়ের Ramkrisna ও Loknath নাম খুঁজে নাও।
+preserving|প্রিজার্ভিং|সংরক্ষণ করা|verb|prɪˈzɜːvɪŋ|protecting|destroying|We are preserving old songs.|আমরা পুরোনো গান সংরক্ষণ করছি।
+traditions|ট্র্যাডিশন্‌জ|ঐতিহ্যসমূহ|noun|trəˈdɪʃənz|customs|—|Our village has many traditions.|আমাদের গ্রামে অনেক ঐতিহ্য আছে।
+attraction|অ্যাট্র্যাকশন|আকর্ষণের বিষয়|noun|əˈtrækʃən|draw|—|The garden is a local attraction.|বাগানটি স্থানীয় আকর্ষণ।
+What changes with the seasons in the passage?|The colour of the river|The name of the district|The distance to Dhaka|The name of the academy|ঋতুর সঙ্গে নদীর রঙের পরিবর্তনের কথা এসেছে।
+The cultural academy only organises bus trips.|False|একাডেমি স্থানীয় সংস্কৃতি ও ঐতিহ্য রক্ষা এবং প্রসারের সঙ্গে যুক্ত।
+What makes the area interesting beyond its scenery?|প্রকৃতি ছাড়াও এলাকার আকর্ষণ কী?|Local communities and their traditions add cultural interest.|স্থানীয় জনগোষ্ঠী ও তাদের ঐতিহ্য সাংস্কৃতিক গুরুত্ব যোগ করে।
+Are there any temples? Yes, there ___.|are|is|do|প্রশ্নের বহুবচন are সংক্ষিপ্ত উত্তরেও থাকে।
+
+40|B · Final paragraph · B2 p41|Following the journey|শেষ অনুচ্ছেদে ঢাকা থেকে যাওয়ার পথ এবং গন্তব্যে ঘোরার বাহন আলাদা। প্রথমটির সঙ্গে বাসস্ট্যান্ড ও সময় যুক্ত। দ্বিতীয়টির সঙ্গে স্থানীয় পথঘাট চেনার প্রসঙ্গ আছে। B2-এর প্রথম দুটি উত্তর পেতে আগের অনুচ্ছেদও লাগবে।|পাঁচটি প্রশ্নের উত্তর সাজাও। নেত্রকোনা, প্রায় ১৭০ কিমি, সাংস্কৃতিক ঐতিহ্য সংরক্ষণ ও প্রসার, মহাখালী থেকে বাস এবং কম পরিচিত প্রাকৃতিক সৌন্দর্য। প্রতিটির প্রমাণের পাশে অনুচ্ছেদ লিখো।
+direct|ডাইরেক্ট|সরাসরি|adjective|dəˈrekt|without a transfer|indirect|We caught a direct bus.|আমরা সরাসরি যাওয়ার বাস ধরলাম।
+transportation|ট্র্যান্সপোর্টেইশন|যাতায়াত|noun|ˌtrænspɔːˈteɪʃən|transport|—|Boats provide transportation here.|এখানে নৌকা যাতায়াতের সুবিধা দেয়।
+located|লোকেইটিড|অবস্থিত|adjective|ləʊˈkeɪtɪd|situated|—|The museum is located near a bridge.|জাদুঘরটি একটি সেতুর কাছে অবস্থিত।
+Where does the text say the direct bus starts in Dhaka?|Mohakhali|The airport|The riverbank|The palace|শেষ অনুচ্ছেদে মহাখালী বাসস্ট্যান্ডের উল্লেখ আছে।
+The text places Shusong Durgapur south of Dhaka.|False|ঢাকার উত্তরে বলা হয়েছে।
+Why does the writer mention rickshaw-pullers?|লেখক রিকশাচালকদের কথা বলেন কেন?|They know local places well.|তাঁরা এলাকার জায়গাগুলো ভালো চেনেন।
+The trip usually ___ five to six hours in the passage.|takes|take|taking|the trip একবচন, তাই takes।
+
+41|C · Phrase matching · D|Write a short travel description|C-তে প্রতিটি বিশেষণ কোন নামকে বর্ণনা করছে দেখো। crystal clear জলের স্বচ্ছতা আর modest movement ধীর স্রোত বোঝায়। D-তে নাম ও অবস্থান দিয়ে শুরু করে দৃশ্য, বিশেষত্ব এবং যাতায়াত নিয়ে লিখতে পারো।|C-এর মিল ১–c, ২–e, ৩–a, ৪–f, ৫–d, ৬–g, ৭–b। মৌলিক মডেল — A small lake lies beside our village. Tall trees shade its banks. In winter I watch birds from the path. I walk there with my family. নিজের চেনা জায়গা নিয়ে পাঁচ বাক্য লেখো। তথ্য ২, ক্রম ১, বিশেষণ ১ ও শুদ্ধ ভাষা ১।
+crystal clear|ক্রিস্টাল ক্লিয়ার|একেবারে স্বচ্ছ|adjective phrase|ˌkrɪstəl ˈklɪə|transparent|cloudy|The water was crystal clear.|পানি একেবারে স্বচ্ছ ছিল।
+modest|মডিস্ট|মৃদু|adjective|ˈmɒdɪst|gentle|strong|We noticed a modest rise in the water level.|আমরা পানির উচ্চতায় সামান্য বৃদ্ধি লক্ষ করলাম।
+alluring|অ্যালিউরিং|মনকাড়া|adjective|əˈljʊərɪŋ|attractive|unappealing|The island looked alluring at sunset.|সূর্যাস্তে দ্বীপটি মনকাড়া দেখাচ্ছিল।
+Which phrase describes a gentle flow in C?|Modest movement|Crystal clear|Modes of transportation|Remote countryside|movement চলাচল, আর modest এখানে মৃদু বোঝায়।
+Activity D asks for a description of a place the learner knows.|True|নিজের পরিচিত কোনো পর্যটনস্থান নিয়ে লিখতে বলা হয়েছে।
+What detail makes the model lake easy to imagine?|মডেলের হ্রদ কল্পনা করতে কোন তথ্য সাহায্য করে?|Tall trees cast shade along its banks.|তীরের লম্বা গাছগুলো ছায়া দেয়।
+A small lake ___ beside our village.|lies|lie|lying|a small lake একবচন। lie-এর বর্তমান একবচন lies।
