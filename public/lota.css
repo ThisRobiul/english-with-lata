@@ -13,3 +13,22 @@ main[tabindex="-1"]:focus{outline:none}
 #workspace:has(>noscript){min-height:100vh}
 .worksheet{display:none}.pair{display:block;width:100%;margin:.5rem 0}.pair[aria-invalid=true]{border:2px solid #a72c23}.afterReading .tools{flex-wrap:wrap}.usage small{display:block;font:16px/1.65 system-ui,sans-serif}
 @media print{body:has(>.worksheet)>:not(.worksheet){display:none!important}.worksheet{display:block;color:black;font-size:11pt}.worksheet li{break-inside:avoid;margin:6pt 0}.worksheet h3{break-after:avoid}}
+
+@media screen and (max-width: 520px) {
+  main .tabs:has(> :nth-child(4)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    padding: 5px 0;
+  }
+  main .tabs:has(> :nth-child(4)) > * {
+    width: 100%;
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+    padding: 6px;
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: normal;
+  }
+}
