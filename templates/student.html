@@ -1,0 +1,25 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ 'শিক্ষার্থী নিবন্ধন' if join else 'আমার স্কোর' }} · English with Lota</title>
+<link rel="icon" href="/stars-v33/lota-star.svg"><link rel="stylesheet" href="/stars-v33/lota.css"></head>
+<body class="private"><main class="studentPage">
+<div class="quizTools"><a href="/">← English with Lota</a><a href="{{url_for('login' if join else 'home')}}">{{'লগইন' if join else 'ক্লাসরুম'}} →</a></div>
+{% if join %}
+<article class="joinBox"><img src="/stars-v33/wings.svg" width="142" alt=""><small>STUDENT CLUB</small><h1>শিক্ষার্থী অ্যাকাউন্ট খোলো</h1>
+<p>শিক্ষকের কাছ থেকে তোমার ব্যাচের একবারের কোড নাও। কোডটি ২৪ ঘণ্টা কাজ করে।</p>
+<form method="post" action="{{url_for('activate')}}"><input type="hidden" name="csrf_token" value="{{csrf_token()}}">
+<label>আমন্ত্রণ কোড<input name="token" type="password" required autocomplete="one-time-code"></label>
+<label>নিজের আইডি<input name="name" required autocomplete="username" pattern="[A-Za-z0-9_\-]{3,48}" maxlength="48" placeholder="reader_26"></label>
+<small>আসল নামের বদলে ৩–৪৮টি ইংরেজি অক্ষর, সংখ্যা, _ বা - ব্যবহার করো।</small>
+<label>পাসওয়ার্ড<input type="password" name="password" minlength="12" maxlength="128" autocomplete="new-password" required></label>
+<small>অন্তত ১২টি অক্ষর। অন্য কাউকে পাসওয়ার্ড বলবে না।</small>
+<button class="btn">অ্যাকাউন্ট তৈরি করি →</button></form>
+<p>এরপর আইডি ও পাসওয়ার্ড দিয়ে লগইন করো। নিজের স্কোর দেখতে ‘আমার স্কোর’ খোলো।</p></article>
+{% else %}
+<section class="scoreHero"><small>MY PROGRESS</small><h1>আমার স্কোর</h1>মোট অনুশীলন {{count}} বার　<a class="btn" href="/#test">কুইজ খেলি →</a></section>
+<p>এগুলো নিজের অনুশীলনের ফল। ক্লাসের পরীক্ষার নম্বর আলাদাভাবে ক্লাসরুমে দেখো।</p>
+{% for r in rows %}<article class="scoreLine"><div><small>Class {{r.grade}} · {{r.created|date}}</small><h2>{{r.title}}</h2>
+<progress aria-label="প্রাপ্ত নম্বর" value="{{r.points}}" max="{{r.total}}"></progress></div><strong>{{r.points}}/{{r.total}}<small>{{(100*r.points/r.total)|round|int}}%</small></strong></article>
+{% else %}<article>এখানে এখনো কোনো ফল নেই। লগইন করে একটি কুইজ শেষ করো।</article>{% endfor %}
+<div class="row">{% if page>1 %}<a href="?page={{page-1}}">← নতুন ফল</a>{% endif %}{% if more %}<a href="?page={{page+1}}">পুরোনো ফল →</a>{% endif %}</div>
+<form method="post" action="{{url_for('logout')}}"><input type="hidden" name="csrf_token" value="{{csrf_token()}}"><button>লগআউট</button></form>
+{% endif %}</main></body></html>

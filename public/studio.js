@@ -34,6 +34,7 @@ const pathsForGrade=[
 return show(`<section class="sky"><div class="welcome"><span class="skyTag">✦　দাখিল ২০২৬　·　${names[g-6]} শ্রেণি</span><h1>চলো, ইংরেজি শিখি<br><em>গল্পে আর খেলায়!</em></h1>
 <p>${r.id===state.resume?'যেখানে থেমেছিলে':'প্রথম পাঠ'}　·　<strong>${r.title}</strong></p>
 <div class="actions"><a class="btn" href="${link(r)}">${r.id===state.resume?'আবার শুরু করি':'পাঠ শুরু করি'}　→</a><a class="btn alt" href="#games/${g}">খেলে শিখি</a></div></div><img src="/wings.svg" width="560" height="335" alt="" fetchpriority="high"></section>
+<section class="club"><div><b>✦　আমার শেখার খাতা</b><small>লগইন করে কুইজ খেললে স্কোর অ্যাকাউন্টে থাকবে।</small></div><div><a href="/classroom/join">অ্যাকাউন্ট খোলো</a><a href="/classroom/login">লগইন</a><a href="/classroom/scores">★ আমার স্কোর</a></div></section>
 <div class="between strand"><h2>তোমার শ্রেণি</h2><a href="#me">★　${done}টি কুইজ সম্পন্ন　›</a></div>
 ${gradeStrip('home')}<div class="between strand"><h2>আজ কী শিখবে?</h2><a href="#search">পাঠ খুঁজে নাও　↗</a></div>
 <div class="lanes">${pathsForGrade.map(([path,title,copy,count],i)=>`<a class="lane" href="#${path}/${g}"><i aria-hidden="true">${badges[i]}</i><div><b>${title}</b><span>${copy}</span><small>${count}　→</small></div></a>`).join('')}</div>
@@ -111,7 +112,7 @@ let ts=applicable('Reading')
 return show(gradeStrip('words')+'<h1>Vocabulary Lab</h1><p>শব্দ শুনে বলো। অর্থ মনে রাখার জন্য পাঠের সঙ্গে মিলিয়ে দেখো।</p>'+ts.map((t,j)=>'<details '+(!j?'open':'')+'><summary>'+t.title+' · '+t.words.length+'</summary>'+t.words.map((_,i)=>wordRow(t,i)).join('')+button('কুইজ','take',t.id)+'</details>').join('')+head('Extra','অতিরিক্ত চর্চা')+here()[0].words.map(word).join(''),'Vocabulary Lab')}
 if(p==='search'){show('<h1>পাঠ ও শব্দ খুঁজুন</h1><label>বাংলা বা ইংরেজিতে লিখুন<input id="lookup" type="search" autocomplete="off"></label><div id="hits" class="panel"></div>','Search');$('#lookup').oninput=lookup;return lookup()}
 if(p==='me'){render();let saved=allTerms.filter(t=>state.terms?.[wordKey(t.r,t.i)]);let recent=course.find(t=>t.id===state.resume)
-main.insertAdjacentHTML('afterbegin','<section class="panel"><div class="cap">This device</div><h2>নিজের পাঠ</h2>'+(recent?row(recent):'প্রথমে একটি পাঠ খোলো।')+'<p>কুইজ সম্পন্ন · '+Object.keys(state.done||{}).length+'</p><a href="/classroom/">ক্লাসের কাজ ও ফল →</a>'+course.filter(t=>state.pins?.[t.id]).map(row).join('')+'<details><summary>বইয়ের শব্দ · '+saved.length+'</summary>'+(saved.length?button('শব্দ ঝালাই করি','revisit'):'')+saved.map(t=>wordRow(t.r,t.i)).join('')+'</details></section>');return}
+main.insertAdjacentHTML('afterbegin','<section class="panel"><div class="cap">This device</div><h2>নিজের পাঠ</h2>'+(recent?row(recent):'প্রথমে একটি পাঠ খোলো।')+'<p>কুইজ সম্পন্ন · '+Object.keys(state.done||{}).length+'</p><a href="/classroom/">ক্লাসের কাজ ও ফল →</a>　<a href="/classroom/scores">★ আমার স্কোর →</a>'+course.filter(t=>state.pins?.[t.id]).map(row).join('')+'<details><summary>বইয়ের শব্দ · '+saved.length+'</summary>'+(saved.length?button('শব্দ ঝালাই করি','revisit'):'')+saved.map(t=>wordRow(t.r,t.i)).join('')+'</details></section>');return}
 render()
 }
 function lookup(){let key=$('#lookup').value.toLowerCase().trim().normalize()

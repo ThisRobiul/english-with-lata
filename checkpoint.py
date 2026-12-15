@@ -43,7 +43,10 @@ def snapshot():
     with conn.cursor() as cur:
         cur.execute("START TRANSACTION WITH CONSISTENT SNAPSHOT")
         cur.execute("SHOW TABLES")
-        if {r[0] for r in cur.fetchall()} != required:
+        tables = {r[0] for r in cur.fetchall()}
+        if 'practice_result' in tables:
+            required.add('practice_result')
+        if tables != required:
             return "Unexpected schema"
         with zipfile.ZipFile(target, "x", zipfile.ZIP_DEFLATED) as z:
             for t in sorted(required):
@@ -62,6 +65,8 @@ def snapshot():
                 root / "app.py",
                 root / "passenger_wsgi.py",
                 root / "requirements.txt",
+                root / "scorebook.py",
+                root / "templates/student.html",
                 root / "templates/class.html",
                 *web.iterdir(),
             ]:

@@ -47,7 +47,40 @@ show('<h1>পাতা পাওয়া যায়নি</h1><a href="#home">ফ�
 
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function say(t){if(!window.speechSynthesis)return alert('কণ্ঠসেবা নেই। লেখাটি পড়ো।');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.78;speechSynthesis.speak(u)}
-function start(name,q,mode=-1){unlockAudio();run={name,q,mode,i:0,score:0,miss:[]};ask()}
+async function prepareScore(){
+ if(location.protocol==='file:')return {signed:false}
+ try{
+  let res=await fetch('/classroom/practice-session',{cache:'no-store'})
+  if(!res.ok)return null
+  return await res.json()
+ }catch{return null}
+}
+async function storeScore(r,el){
+ const auth=await r.auth
+ if(auth?.signed===false){
+  if(r.sourceId){state.done??={};state.done[r.sourceId]=[r.score,r.q.length]}
+  state.xp=(state.xp??state.history.reduce((sum,row)=>sum+row[1],0))+r.score
+  state.history.unshift([r.name,r.score,r.q.length,Date.now()])
+  state.history.length=Math.min(state.history.length,100);save()
+  el.innerHTML='এই ব্রাউজারের ফল · <a href="#me">আগের ফল</a><br><a href="/classroom/login">পরের কুইজের আগে লগইন করো →</a>'
+  return
+ }
+ if(!auth?.student){el.textContent=auth?'স্কোর সংরক্ষণে সক্রিয় শিক্ষার্থী অ্যাকাউন্ট প্রয়োজন।':'অ্যাকাউন্ট যাচাই করা যায়নি। স্কোর সংরক্ষিত হয়নি।';return}
+ try{
+  const body=new URLSearchParams({csrf_token:auth.csrf,ticket:auth.ticket,attempt:r.attempt,title:r.name.slice(0,180),points:r.score,total:r.q.length,grade:r.grade})
+  const res=await fetch('/classroom/scores',{method:'POST',body})
+  if(!res.ok||!(await res.json()).saved)throw Error()
+  el.innerHTML='✓ অ্যাকাউন্টে রাখা হয়েছে　<a href="/classroom/scores">আমার স্কোর →</a>'
+ }catch{
+  el.textContent='স্কোর সংরক্ষণ হয়নি। '
+  const retry=document.createElement('button')
+  retry.textContent='আবার চেষ্টা করো'
+  retry.onclick=()=>{el.textContent='সংরক্ষণ চলছে…';storeScore(r,el)}
+  el.append(retry)
+ }
+}
+function attemptInfo(){return {auth:prepareScore(),grade:state.g,attempt:Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join('')}}
+function start(name,q,mode=-1){unlockAudio();run={...attemptInfo(),name,q,mode,i:0,score:0,miss:[]};ask()}
 function game(n){unlockAudio();
 if(typeof course!=='undefined'){
 let source=course.filter(t=>t.g===Math.min(9,state.g)),bank=source.flatMap(t=>t.words||[])
@@ -57,7 +90,7 @@ if([0,1,2,4,5,7].includes(n)){
 let pairs=shuffle(bank).filter((w,i,a)=>a.findIndex(x=>x[0]===w[0]||x[2]===w[2])===i).slice(0,6)
 if(n===2)return start(games[n],pairs.map(([e,p,m,pos,ex])=>{let seq=shuffle(ex.split(' '));if(seq.join(' ')===ex)seq.reverse();return ['Use “'+e+'” · '+m,seq,ex,ex]}),2)
 if(n===5||n===7)return start(games[n],pairs.map(([e,p,m,pos,ex])=>[n===5?ex.replace(e,'____')+' ('+m+')':ex,pairs.map(x=>x[0]),e,ex+' · '+m]),n)
-if(n===4){run={deck:shuffle(pairs.slice(0,4).flatMap(([e,p,m],i)=>[[e,i],[m,i]])),open:null,done:[],tries:0};return memory()}
+if(n===4){run={...attemptInfo(),deck:shuffle(pairs.slice(0,4).flatMap(([e,p,m],i)=>[[e,i],[m,i]])),open:null,done:[],tries:0};return memory()}
 if(n===0)return start(games[n],pairs.map(([e,p,m])=>[e,pairs.map(x=>x[2]),m,e+' · '+p]),0)
 return start(games[n],pairs.map(([e,p,m])=>{let seq=shuffle(e).join('');return [m+' · '+(seq===e?e.split('').reverse().join(''):seq),[e],e,p]}),1)
 }
@@ -67,7 +100,7 @@ if(n===0)q=here()[0].q.slice(3)
 if(n===1)q.forEach(r=>{let s=shuffle(r[2]).join('');r[0]+=' · '+(s===r[2]?s.split('').reverse().join(''):s)})
 if(n===2)q=w.map(([e,m,p,ex,tr])=>{let a=shuffle(ex.split(' '));if(a.join(' ')===ex)a.reverse();return [tr,a,ex,ex]})
 if(n===3)q=shuffle(here().slice(1).flatMap(l=>l.q)).slice(0,6)
-if(n===4){let deck=shuffle(w.slice(0,4).flatMap(([e,m],i)=>[[e,i],[m,i]]));run={deck,open:null,done:[],tries:0};return memory()}
+if(n===4){let deck=shuffle(w.slice(0,4).flatMap(([e,m],i)=>[[e,i],[m,i]]));run={...attemptInfo(),deck,open:null,done:[],tries:0};return memory()}
 if(n===5)q.forEach((r,i)=>{r[0]=w[i][3].replace(new RegExp('\\b'+r[2]+'\\b','i'),'___')})
 if(n===6)q=[['quiet ↔ opposite',['noisy','silent','calm'],'noisy','নীরবের বিপরীত কোলাহলপূর্ণ।'],['genuine ≈ similar',['real','false','late'],'real','দুটিই আসল বোঝায়।'],['wet ↔ opposite',['dry','damp','soft'],'dry','ভেজা ও শুকনো বিপরীত।'],['postpone ≈ similar',['delay','begin','cancel'],'delay','পিছিয়ে দেওয়া।'],['choose ≈ similar',['select','hide','forget'],'select','বেছে নেওয়া।']]
 if(n===7)q.forEach((r,i)=>r[0]=w[i][3])
@@ -75,8 +108,9 @@ start(games[n],shuffle(q),n)}
 function memory(){
 let r=run;show('<article><a href="#games">← বের হও</a><h2>Vocabulary Memory · '+r.done.length+'/4</h2>চেষ্টা '+r.tries+'<div class="grid">'+r.deck.map(([t,id],i)=>r.done.includes(id)?'<p class="good">'+t+' ✓</p>':button(r.open===i||r.other===i?t:'কার্ড '+(i+1),'flip',i)).join('')+'</div>'+(r.other!=null?button('মেলেনি · আবার চেষ্টা','hide'):'')+'</article>')
 if(r.done.length===4){r.name=games[4];r.score=4;r.q=Array(4);r.miss=[];r.mode=4;finish()}}
-function finish(){let r=run;if(r.sourceId){state.done??={};state.done[r.sourceId]=[r.score,r.q.length]}state.xp=(state.xp??state.history.reduce((sum,row)=>sum+row[1],0))+r.score;state.history.unshift([r.name,r.score,r.q.length]);state.history.length=Math.min(state.history.length,100);save()
-show('<article class="results"><div class="medal" aria-hidden="true">'+(r.score===r.q.length?'🏆':'🌱')+'</div><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+(r.miss.length?button('ভুলগুলো আবার করি','errors'):'')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>')}
+function finish(){let r=run
+const pct=Math.round(100*r.score/r.q.length)
+show('<article class="results"><div class="report"><div class="percent" style="--pct:'+pct+'%">'+bn(pct)+'%</div><div><small>কুইজের ফলাফল</small><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1><b>✓ সঠিক '+bn(r.score)+'　·　আবার দেখো '+bn(r.miss.length)+'</b></div></div><p id="sync" role="status">স্কোর যাচাই চলছে…</p>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+(r.miss.length?button('ভুলগুলো আবার করি','errors'):'')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>');storeScore(r,$('#sync'))}
 let ticker, audioCtx
 function unlockAudio(){
  if(state.muted)return

@@ -121,3 +121,14 @@ main article.quizBox{max-width:780px;margin:16px auto;border-radius:26px;padding
 @keyframes stamp{0%{transform:scale(.45) rotate(-15deg)}70%{transform:scale(1.12)}}
 @media(max-width:480px){.quizBox .dial{width:70px}.quizTools{font-size:14px}.quizBox #spell{width:100%}}
 }
+.club,.scoreHero,.report,.scoreLine{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#e8f5ff;border:1px solid #cfe5f7;margin:16px 0;padding:18px 22px;border-radius:20px}
+.club small,.scoreLine small{display:block}.club>div+div{display:flex;flex-wrap:wrap;gap:8px}
+.club a{font-size:14px;padding:9px 12px;background:white;border-radius:12px;box-shadow:0 2px #c5dced}
+.club a:last-child,.scoreHero{background:#154669;color:white}.scoreHero{display:block}.scoreHero h1{color:white}
+.report{justify-content:flex-start;background:linear-gradient(120deg,#e1f9f3,#fff6cf);flex-wrap:wrap}
+.percent{display:grid;place-items:center;flex:none;width:112px;height:112px;border-radius:50%;font-size:27px;font-weight:bold;color:#065e57;background:radial-gradient(closest-side,white 82%,transparent 83%),conic-gradient(#0d8875 var(--pct),#c9e5db 0)}
+.report h1,.scoreLine h2{font-size:clamp(19px,3vw,26px);margin:5px 0}
+#sync{background:#f2f6fb;padding:14px;border-radius:12px}
+body.private .studentPage{width:min(92%,680px);margin:auto;padding:24px 0}
+.joinBox img{float:right;width:26%}.joinBox label,.joinBox input,.joinBox button{display:block;width:100%;margin:12px 0 5px}.joinBox input{padding:12px}.scoreLine strong{color:#076457;font-size:22px;text-align:right}.scoreLine div{min-width:0}.scoreLine progress{max-width:100%;accent-color:#008976}
+@media(max-width:985px){.club{align-items:start;flex-direction:column;gap:10px}.club a{font-size:13px;padding:9px}.club,.scoreLine{padding:14px}.scoreLine strong{flex:none}.report{padding:14px}.percent{width:90px;height:90px}}

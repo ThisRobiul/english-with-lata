@@ -6,3 +6,7 @@ from app import app as application, migrate
 
 with application.app_context():
     migrate()
+
+import scorebook  # personal practice routes; provision table before serving
+with application.app_context():
+    scorebook.PracticeResult.__table__.create(scorebook.db.engine, checkfirst=True)
