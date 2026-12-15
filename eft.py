@@ -43,7 +43,7 @@ def extend(add, catalog, records):
                     questions.extend(
                         [
                             [
-                                term + " — প্রসঙ্গে কোন অর্থটি মানায়?",
+                                example + " — " + term + " শব্দের অর্থ কী?",
                                 [v[2] for v in words],
                                 meaning,
                                 example + " · " + bn,

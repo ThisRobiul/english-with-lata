@@ -1,0 +1,45 @@
+কাছাকাছি উচ্চারণের শব্দ আলাদা করা, বাক্যে জোর দিয়ে বলা এবং শেষে e যোগ হলে বানান, ধ্বনি ও অর্থের পরিবর্তন চেনা।|pen ও pain বলার সময় মুখের ভেতরে স্বরটি কি একই জায়গায় স্থির থাকে? IPA আর নিজের কণ্ঠ মিলিয়ে দেখো। বাংলা হরফে সব পার্থক্য ধরা পড়ে না।|A-এর শব্দগুলোকে /e/, /eɪ/ ও /æ/ ধ্বনি অনুযায়ী তিন দলে সাজাও।|/e/ — shed, pepper, test, wet, pen। /eɪ/ — shade, paper, taste, wait, pain, mane। /æ/ — man। কিছু অভিধানে /e/ ধ্বনিকে /ɛ/ লেখা হয়।
+37|A · Listening · A1 p38|From shed to shade|প্রথম পাঁচ জোড়ায় বাঁয়ের মূল স্বর /e/ থেকে ডানের /eɪ/ আলাদা। /eɪ/ উচ্চারণে স্বর সরে যায়। শেষ জোড়ায় man-এর /æ/ আছে, তাই সব বাঁয়ের শব্দ একই স্বরে পড়বে না। pepper ও paper-এ প্রথম অংশে জোর।|প্রথমে ছবি দেখে অর্থ বলো। তারপর একজন জোড়ার যেকোনো শব্দ পড়বে, অন্যজন ছবিটি দেখাবে। shed ও shade, pepper ও paper, test ও taste দিয়ে শুরু করো। ডিভাইসের কণ্ঠ মূল অডিও নয়।
+shed|শেড|ছাউনিঘর|noun|ʃed|small shelter|—|The tools are in the shed.|সরঞ্জামগুলো ছাউনিঘরে আছে।
+shade|শেইড|ছায়া|noun|ʃeɪd|shelter from sunlight|sunlight|We sat in the shade.|আমরা ছায়ায় বসলাম।
+pepper|পেপার|মরিচ|noun|ˈpepə|capsicum|—|She cut a green pepper.|সে একটি সবুজ ক্যাপসিকাম কাটল।
+paper|পেইপার|কাগজ|noun|ˈpeɪpə|writing material|—|Fold the paper in half.|কাগজটি অর্ধেক করে ভাঁজ করো।
+test|টেস্ট|পরীক্ষা|noun|test|exam|—|The spelling test begins soon.|বানান পরীক্ষা শিগগির শুরু হবে।
+taste|টেইস্ট|স্বাদ|noun|teɪst|flavour|—|The fruit has a sweet taste.|ফলটির স্বাদ মিষ্টি।
+Which word has a moving vowel like the one in shade?|Taste|Shed|Test|Pen|taste ও shade-এ /eɪ/ শোনা যায়।
+Pepper and paper have identical stressed vowels.|False|প্রথমটিতে /e/, দ্বিতীয়টিতে /eɪ/।
+How does shed differ from shade in meaning?|shed ও shade-এর অর্থে কী পার্থক্য?|A shed is a structure. Shade is an area out of direct sunlight.|একটি ঘরজাতীয় কাঠামো, অন্যটি সরাসরি রোদ পড়ে না এমন জায়গা।
+The fruit has ___ sweet taste.|a|an|many|এখানে sweet-এর শুরুতে ব্যঞ্জনধ্বনি। এক ধরনের স্বাদ বোঝাতে a বসে।
+
+37|A · Last three pairs · A2 p38|Listening inside sentences|wet ও wait-এ একই শুরু ও শেষ থাকলেও স্বর বদলায়। pen ও pain-এও তাই। man ও mane-এ স্বরের পরিবর্তনটি আলাদা। A2-তে বাক্যের অর্থ ধরে শব্দ চিনে পরে দাগ দেওয়া স্বর শুনবে।|A2-এর পাঁচ বাক্যে met ও mate, papers ও pens, face ও name, Later ও met, waiting শব্দগুলোর স্বর চিহ্নিত করো। same, day এবং station-এর প্রথম স্বরও দেখো। শেষ বাক্যে অপেক্ষা বোঝাতে কোন শব্দ আছে?
+wet|ওয়েট|ভেজা|adjective|wet|damp|dry|My socks are wet.|আমার মোজা ভেজা।
+wait|ওয়েইট|অপেক্ষা করা|verb|weɪt|stay until something happens|—|Please wait outside.|দয়া করে বাইরে অপেক্ষা করো।
+pen|পেন|কলম|noun|pen|writing instrument|—|This pen writes in green ink.|এই কলমে সবুজ কালি দিয়ে লেখা যায়।
+pain|পেইন|ব্যথা|noun|peɪn|ache|comfort|The actor described the pain.|অভিনেতা ব্যথার কথা বর্ণনা করলেন।
+man|ম্যান|পুরুষ মানুষ|noun|mæn|adult male|—|A man waved at us.|একজন পুরুষ আমাদের দিকে হাত নাড়লেন।
+mane|মেইন|কেশর|noun|meɪn|long neck hair|—|The horse has a dark mane.|ঘোড়াটির গাঢ় রঙের কেশর আছে।
+Which word in the last picture pair has the vowel /æ/?|Man|Mane|Pain|Wait|man-এর উচ্চারণ /mæn/। mane-এর /meɪn/।
+In A2 the word met has the same vowel as pen.|True|met ও pen-এ /e/ ধ্বনি আছে।
+Which word in A2 describes staying until friends arrive?|বন্ধুরা আসা পর্যন্ত অপেক্ষার কোন শব্দটি আছে?|The word is waiting.|waiting মানে অপেক্ষা করা হচ্ছে।
+They were ___ for a friend.|waiting|wait|waits|were-এর সঙ্গে অতীতের চলমান কাজে waiting বসে।
+
+38|A3 · Five contrast pairs|Listen for the vowel|west–waste, debt–date, let–late, get–gate ও tell–tail জোড়ায় দ্বিতীয় শব্দে /eɪ/। debt-এর b উচ্চারিত হয় না। শুধু অক্ষর গুনে উচ্চারণ ঠিক করা যায় না।|সঙ্গীকে একেক জোড়ার প্রথম বা দ্বিতীয় শব্দ বলো। সে ১ বা ২ লিখবে। পরে বানান দেখে জবাব মিলিয়ে নাও। অর্থের সূত্র দিয়ে late ও gate আলাদা করো।
+debt|ডেট|ঋণ|noun|det|money owed|—|He paid his debt.|সে তার ঋণ শোধ করেছে।
+date|ডেইট|তারিখ|noun|deɪt|calendar day|—|Write the date at the top.|ওপরে তারিখ লেখো।
+west|ওয়েস্ট|পশ্চিম|noun|west|direction of sunset|east|The sun sets in the west.|সূর্য পশ্চিমে অস্ত যায়।
+waste|ওয়েইস্ট|অপচয় করা|verb|weɪst|squander|save|Do not waste water.|পানি অপচয় কোরো না।
+Which word contains a silent b?|Debt|Date|Gate|Tell|debt-এর উচ্চারণ /det/। b শোনা যায় না।
+Tell and tail share the same initial consonant.|True|দুটির শুরুতেই /t/ আছে, স্বর আলাদা।
+How can you tell let and late apart by ear?|শুনে let ও late কীভাবে আলাদা করবে?|Listen for /e/ in let and /eɪ/ in late.|প্রথমটির একক স্বর আর দ্বিতীয়টির পরিবর্তনশীল স্বর শোনো।
+Please do not ___ time.|waste|wastes|wasted|do not-এর পরে মূল ক্রিয়া বসে।
+
+38|A4 · Add final e|One letter changes the word|এই পাঁচটি উদাহরণে শেষে নীরব e যোগ হলে আগের a-এর ধ্বনি /æ/ থেকে /eɪ/ হয়। অর্থও বদলে যায়। সব ইংরেজি শব্দে এই নিয়ম খাটে না। have-এ শেষের e থাকলেও স্বর /æ/।|a–e মিলিয়ে দেখো। can → cane, hat → hate, at → ate, Sam → same, mad → made। নতুন শব্দটি বসিয়ে আবার পড়ো। গতকালের খাবারের কথা বোঝালে ate কেন লাগছে?
+cane|কেইন|হাঁটার ছড়ি|noun|keɪn|walking stick|—|He carried a wooden cane.|তিনি কাঠের ছড়ি নিয়ে চললেন।
+hate|হেইট|খুব অপছন্দ করা|verb|heɪt|dislike strongly|love|I hate wasting food.|খাবার নষ্ট করা আমি খুব অপছন্দ করি।
+ate|এইট|খেয়েছিল|verb|eɪt|had food|—|We ate lunch together.|আমরা একসঙ্গে দুপুরের খাবার খেয়েছিলাম।
+same|সেইম|একই|adjective|seɪm|identical|different|We read the same book.|আমরা একই বই পড়ি।
+made|মেইড|তৈরি করেছিল|verb|meɪd|created|—|Rafi made a kite.|রাফি একটি ঘুড়ি তৈরি করেছিল।
+Which original form becomes a past-tense verb meaning consumed food?|At|Hat|Can|Sam|at-এর শেষে e যোগে ate হয়। এটি eat-এর অতীত।
+Adding e to mad gives a word pronounced /meɪd/.|True|made-এ /eɪ/ আছে। শেষে আলাদা e শোনা যায় না।
+What changes when hat becomes hate?|hat থেকে hate হলে কী বদলায়?|The vowel changes and a noun becomes a verb here.|স্বর বদলায় আর এখানে বিশেষ্য থেকে ক্রিয়া হয়।
+Yesterday we ___ lunch at school.|ate|eat|eats|yesterday-এর জন্য eat-এর অতীত ate বসে।
