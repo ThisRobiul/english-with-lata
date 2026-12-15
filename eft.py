@@ -5,22 +5,29 @@ from pathlib import Path
 
 
 def extend(add, catalog, records):
-    book = "C06_EFT"
+
     with open("docs/review_queue.csv", "w") as out:
         w = csv.writer(out)
         w.writerow(
             "book lesson print pdf activity title ID vocabulary closed distinct_QA rights academic".split()
         )
-        for path in sorted(
-            Path("content/eft6").glob("*.txt"), key=lambda p: int(p.stem)
-        ):
-            u = int(path.stem)
+        paths = list(Path("content/eft6").glob("*.txt")) + list(Path("content/eft7").glob("*.txt"))
+        for path in sorted(paths, key=lambda p:(p.parent.name,*map(int,p.stem.split("-")))):
+            grade = int(path.parent.name[-1])
+            book = f"C0{grade}_EFT"
+            u = int(path.stem.split("-")[0])
             title, p, *_ = catalog[book][u - 1]
             end = catalog[book][u][1] - 1
             data = path.read_text().strip()
             assert not any(c in data for c in "<>")
             first, rest = data.split("\n", 1)
             sections = rest.strip().split("\n\n")
+            if grade == 7:
+                p=int(sections[0].split("|",1)[0])
+                end=int(sections[-1].split("|",1)[0])
+            lesson = title
+            if grade == 7:
+                lesson,first = first.split("|",1)
             goal, prep, task, key = first.split("|")
             for block in sections:
                 rows = [l.split("|") for l in block.splitlines()]
@@ -57,13 +64,13 @@ def extend(add, catalog, records):
                         ]
                     )
                 add(
-                    6,
+                    grade,
                     u,
                     "Reading",
                     name,
                     p=page,
                     a=label,
-                    lesson=title,
+                    lesson=lesson,
                     bn=note,
                     task=activity,
                     words=[
@@ -81,7 +88,7 @@ def extend(add, catalog, records):
                         u,
                         page,
                         page + 5,
-                        label,
+                        (lesson+" · " if grade==7 else "")+label,
                         name,
                         records[-1]["id"],
                         len(words),

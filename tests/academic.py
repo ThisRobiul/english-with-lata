@@ -18,13 +18,15 @@ threading.Thread(target=srv.serve_forever, daemon=True).start()
 url = "http://127.0.0.1:" + str(srv.server_port)
 u = int(sys.argv[1])
 all_records = json.loads(Path("public/course.js").read_text().split("=", 1)[1][:-1])
-rs = [x for x in all_records if x["b"] == "C06_EFT" and x["u"] == u]
+grade = int(sys.argv[2]) if len(sys.argv)>2 else 6
+lesson = sys.argv[3] if len(sys.argv)>3 else ""
+rs = [x for x in all_records if x["b"] == f"C0{grade}_EFT" and x["u"] == u and x["lesson"].startswith(lesson)]
 assert rs and all(
     x["teacher"] == "pending" and x["access"] == "source_reference" for x in rs
 )
 stems = [" ".join(q[0].casefold().split()) for x in rs for q in x["q"]]
 assert len(set(stems)) == len(stems)
-out = Path("../review6") / str(u)
+out = Path(f"../review{grade}") / (str(u)+lesson.replace(" ","-"))
 out.mkdir(exist_ok=True, parents=True)
 errors = []
 with sync_playwright() as pw:
@@ -46,7 +48,7 @@ with sync_playwright() as pw:
     for width in [360, 768, 1440]:
         p.set_viewport_size(dict(width=width, height=850))
         for x in rs:
-            p.goto(url + "/#study/" + x["id"] + "/6")
+            p.goto(url + "/#study/" + x["id"] + f"/{grade}")
             p.wait_for_selector('[data-act=match][data-v="' + x["id"] + '"]')
             assert "undefined" not in p.inner_text("main")
             assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), (
@@ -77,6 +79,8 @@ with sync_playwright() as pw:
         p.click("[data-act=" + action + "]")
         printed = p.evaluate("window.sample")
         assert all(t["title"] in printed for t in rs)
+        if lesson:
+            assert not any(x["title"] in printed for x in all_records if x["b"]==rs[0]["b"] and x["u"]==u and x not in rs)
         assert (rs[0]["q"][0][3] in printed) == (action == "keys")
     p.click("[data-act=finalLesson]")
     for i in range(3 * len(rs)):

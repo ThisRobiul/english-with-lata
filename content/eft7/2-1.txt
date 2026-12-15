@@ -1,0 +1,27 @@
+Lesson 1 · Find Your Word|অভিধানে প্রথম অক্ষর থেকে ধাপে ধাপে শব্দ খুঁজে অর্থ ও ব্যবহার বোঝো।|অভিধান থাকা আর দ্রুত ব্যবহার করতে পারা কি একই দক্ষতা?|তিনটি শব্দ বর্ণানুক্রমে সাজিয়ে কোন অক্ষরে সিদ্ধান্ত নিলে লেখো।|bag, bait, bat। ba-এর পর g, i ও t এই ক্রমে আসে।
+11|A · Dictionary dialogue|Two readers, two difficulties|রূপার কাছে অভিধান আছে, কিন্তু অর্থ খুঁজতে অনেক সময় লাগে। আবদুল্লাহ অনেক শব্দ ও সংকেত দেখে বিভ্রান্ত হয়। শিক্ষক একটি পাতা ধরে পদ্ধতি দেখাতে চান।|নাম ও সমস্যার দুটি কলামে লেখো। Rupa — slow lookup. Abdullah — confusion about signs. এরপর সঙ্গীকে নিজের অসুবিধা জানাও।
+dictionary|ডিকশনারি|অভিধান|noun|ˈdɪkʃənəri|word reference book|—|I checked the spelling in a dictionary.|অভিধানে বানান মিলিয়েছি।
+confused|কনফিউজ়ড|বিভ্রান্ত|adjective|kənˈfjuːzd|puzzled|clear-headed|I felt confused by the symbols.|চিহ্নগুলো দেখে বিভ্রান্ত হয়েছিলাম।
+quickly|কুইকলি|দ্রুত|adverb|ˈkwɪkli|rapidly|slowly|Rafi found the page quickly.|রাফি দ্রুত পাতাটি পেল।
+Why does Rupa need help despite having a dictionary?|Finding a meaning takes her a long time.|She has no books.|She cannot find her desk.|Her dictionary has no pages.|অভিধান থাকলেও দ্রুত অর্থ খোঁজায় তার সমস্যা।
+Abdullah finds the many signs confusing.|True|সে চিহ্ন ও শব্দের সংখ্যা নিয়ে সমস্যার কথা বলেছে।
+What does the teacher choose as a starting point?|শিক্ষক কী দিয়ে শুরু করতে চান?|A page from a dictionary.|অভিধানের একটি পাতা।
+Does Rupa ___ a dictionary?|have|has|having|Does থাকলে অন্য ক্রিয়া মূল রূপে হয়।
+
+12|B · C–E on p13|Follow the alphabet|নমুনা অভিধান পাতার ওপরে Bb দেখো। একই প্রথম অক্ষর হলে দ্বিতীয় অক্ষর, সেটিও মিললে পরের অক্ষর দেখবে। একটি শব্দ আরেকটির শুরুতে হুবহু থাকলে ছোটটি আগে।|C-তে বড় ও ছোট হাতের B চিহ্নিত করো। D-তে শিক্ষকের সাজানোর নিয়ম খুঁজে বলো। E-তে bag, bait, bat, batch, bet, book। bat শেষ হওয়ার পর batch-এ আরও অক্ষর আছে।
+letter|লেটার|বর্ণ|noun|ˈletə|alphabetic symbol|—|The first letter of kite is k.|kite-এর প্রথম বর্ণ k।
+order|অর্ডার|ক্রম|noun|ˈɔːdə|sequence|disorder|Put the names in order.|নামগুলো ক্রমে সাজাও।
+bold|বোল্ড|মোটা হরফে ছাপা|adjective|bəʊld|heavy in print|light|Look at the bold entries.|মোটা হরফের ভুক্তিগুলো দেখো।
+Which comes immediately after bat in the six-word exercise?|batch|bait|bet|book|bat পুরোটা batch-এর শুরুতে আছে। অন্য দুটি শব্দে দ্বিতীয় বর্ণ বদলায়।
+Book comes before bet alphabetically.|False|দ্বিতীয় অক্ষর e বর্ণানুক্রমে o-এর আগে।
+Why does bag come before bait?|bag কেন bait-এর আগে?|The first difference is g before i.|প্রথম অমিল তৃতীয় বর্ণে, g আগে আসে।
+The first two letters of bait ___ b and a.|are|is|am|two letters বহুবচন।
+
+13|F · Entry analysis|Use more than the definition|BA, baby ও bachelor-এর ভুক্তিতে বানান, অর্থ, ব্যাকরণের সংকেত ও ব্যবহারের উদাহরণ আলাদা করে খুঁজবে। সব ভুক্তিতে প্রতিটি তথ্য থাকে না। কোনো চিহ্ন না পেলে অনুমান কোরো না।|তিন সারির ছকে প্রথমে শব্দ ও তার ধরন বসাও। BA একটি সংক্ষিপ্ত রূপ। শিশুর অর্থে baby একটি গণনীয় noun, বহুবচন babies। অবিবাহিত পুরুষ অর্থে bachelor-ও গণনীয়। নমুনা পাতায় কোন অর্থ আগে আছে যাচাই করো।
+definition|ডেফিনিশন|সংজ্ঞা|noun|ˌdefɪˈnɪʃən|statement of meaning|—|Write a short definition of island.|island-এর ছোট একটি সংজ্ঞা লেখো।
+abbreviation|অ্যাব্রিভিয়েশন|সংক্ষিপ্ত রূপ|noun|əˌbriːviˈeɪʃən|short form|full form|This abbreviation saves space.|এই সংক্ষিপ্ত রূপটি জায়গা বাঁচায়।
+plural|প্লুরাল|বহুবচন|noun|ˈplʊərəl|form for more than one|singular|The plural of leaf is leaves.|leaf-এর বহুবচন leaves।
+Which item in F is an abbreviation?|BA|baby|bachelor|chapter|BA পূর্ণ কথার সংক্ষিপ্ত রূপ।
+A dictionary entry may supply grammar information.|True|পদ ও বহুবচনের তথ্য খোঁজার নির্দেশ আছে।
+What can an example show beyond a definition?|সংজ্ঞার বাইরে উদাহরণ কী দেখাতে পারে?|It shows how a word fits into a sentence.|বাক্যে শব্দটি কীভাবে বসে দেখায়।
+The two ___ are asleep.|babies|babys|baby|ব্যঞ্জনবর্ণের পরে y বদলে ies হয়।

@@ -38,12 +38,12 @@ rows.forEach(([title,p,type,n],idx)=>{
 })
 show(s+head('Extra practice','অতিরিক্ত মৌলিক অনুশীলন')+list(here().filter(l=>l.k===k)),k+' • Class '+g)
 }
-function lessonGroup(r){return course.filter(x=>x.b===r.b&&x.u===r.u&&x.k===r.k)}
+function lessonGroup(r){return course.filter(x=>x.b===r.b&&x.u===r.u&&x.k===r.k&&(r.b!=="C07_EFT"||r.u===1||x.lesson===r.lesson))}
 function worksheet(r,withKey){
  const items=lessonGroup(r)
  const sheet=document.createElement('div')
  sheet.className='worksheet'
- sheet.innerHTML='<h1>English with Lota</h1><h2>'+r.topic+' · '+(withKey?'উত্তর ও ব্যাখ্যা':'নিজে করি')+'</h2><p>Class '+r.g+' · English for Today · 2026</p>'+items.map(t=>'<section><h3>'+t.title+' · '+source(t)+'</h3><p>'+t.qa[0]+(withKey?' — '+t.qa[2]+' '+t.qa[3]:' __________________')+'</p><ol>'+t.q.map((q,i)=>'<li>'+q[0]+'<br>'+(withKey?q[2]+' · '+q[3]:shuffle(q[1]).join(' / '))+'</li>').join('')+'</ol></section>').join('')+(r.guide?'<p>'+r.guide[2]+(withKey?' '+r.guide[3]:'')+'</p>':'')
+ sheet.innerHTML='<h1>English with Lota</h1><h2>'+(r.lesson||r.topic)+' · '+(withKey?'উত্তর ও ব্যাখ্যা':'নিজে করি')+'</h2><p>Class '+r.g+' · English for Today · 2026</p>'+items.map(t=>'<section><h3>'+t.title+' · '+source(t)+'</h3><p>'+t.qa[0]+(withKey?' — '+t.qa[2]+' '+t.qa[3]:' __________________')+'</p><ol>'+t.q.map((q,i)=>'<li>'+q[0]+'<br>'+(withKey?q[2]+' · '+q[3]:shuffle(q[1]).join(' / '))+'</li>').join('')+'</ol></section>').join('')+(r.guide?'<p>'+r.guide[2]+(withKey?' '+r.guide[3]:'')+'</p>':'')
  document.body.append(sheet)
  try{window.print()}finally{sheet.remove()}
 }
