@@ -569,10 +569,28 @@ def item():
     return go()
 
 
+@app.get("/bank-export")
+def bank_export():
+    guard(True)
+    entries = [
+        dict(id=i.id, grade=i.grade, paper=i.paper, topic=i.topic, **i.body)
+        for i in Item.query.filter_by(active=True).order_by(Item.id)
+    ]
+    return Response(
+        json.dumps(dict(version=1, questions=entries), ensure_ascii=False),
+        mimetype="application/json",
+        headers={"Content-Disposition": "attachment; filename=teaching-bank.json"},
+    )
+
+
 @app.post("/bank-import")
 def bank_import():
     guard(True)
-    text = field("csv", 75000)
+    text = (
+        field("csv", 75000).replace("\r\n", "\n").replace("\r", "\n").lstrip("\ufeff")
+    )
+    if not text:
+        abort(400)
     rows = []
     seen = set()
     try:
@@ -616,6 +634,32 @@ def bank_import():
     return go(f"{len(rows)}টি প্রশ্ন যুক্ত হয়েছে।")
 
 
+def exact_paper(rows, count, total):
+    """Choose distinct items with the requested count and marks in priority order."""
+    if not 1 <= count <= min(len(rows), 50) or not count <= total <= count * 100:
+        return []
+    reachable = [1] + [0] * count
+    parent = {}
+    mask = (1 << (total + 1)) - 1
+    for ix, row in enumerate(rows):
+        marks = row.body["marks"]
+        for n in range(min(count, ix + 1), 0, -1):
+            fresh = (reachable[n - 1] << marks) & mask & ~reachable[n]
+            reachable[n] |= fresh
+            while fresh:
+                bit = fresh & -fresh
+                parent[n, bit.bit_length() - 1] = row
+                fresh ^= bit
+        if (count, total) in parent:
+            result = []
+            for n in range(count, 0, -1):
+                pick = parent[n, total]
+                result.append(pick)
+                total -= pick.body["marks"]
+            return result[::-1]
+    return []
+
+
 @app.post("/schedule")
 def schedule():
     guard(True)
@@ -646,9 +690,14 @@ def schedule():
             )
         seed = field("seed", 48, True)
         if seed:
-            rows = sorted(rows, key=lambda x: digest(seed + "-" + str(x.id)))[:count]
+            rows.sort(key=lambda x: digest(seed + "-" + str(x.id)))
         else:
-            rows = random.SystemRandom().sample(rows, count)
+            random.SystemRandom().shuffle(rows)
+        rows = exact_paper(rows, count, num("total", 1, 5000))
+        if not rows:
+            return go(
+                "এই প্রশ্নসংখ্যা ও মোট নম্বর একসঙ্গে মেলেনি। নম্বর বদলান বা নিজে প্রশ্ন বাছুন।"
+            )
     total = sum(i.body["marks"] for i in rows)
     start = dt("start")
     end = dt("end")

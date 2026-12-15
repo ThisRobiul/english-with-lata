@@ -1,27 +1,33 @@
 id,book,heading,title,activity,printed,pdf,reference_type,questions,words
-C06_EFT-1-220b16a7,C06_EFT,Going to a New Madrasah,Tamim’s introduction,A · Form,1,6,section,6,5
-C06_EFT-1-7ac14323,C06_EFT,Going to a New Madrasah,A new classroom,B · Prose,2,7,section,6,5
-C06_EFT-1-a16ddf10,C06_EFT,Going to a New Madrasah,Let’s Play,C · Poem,3,8,section,4,3
-C06_EFT-3-3d95bf97,C06_EFT,At a Railway Station,Waiting for the train,A · Prose,7,12,section,9,8
-C06_EFT-3-0052d82c,C06_EFT,At a Railway Station,The farewell,A ¶2 · Departure,7,12,section,6,5
-C07_EFT-1-fdece513,C07_EFT,"Attention, Please",Greeting a class,A · Dialogue,2,7,section,5,4
-C07_EFT-1-d3338e39,C07_EFT,"Attention, Please",Borrowing a pen,A1 · Dialogue,3,8,section,4,3
-C07_EFT-1-497a37e8,C07_EFT,"Attention, Please",Declining politely,A2 · Dialogue,3,8,section,4,3
-C07_EFT-1-bd143c23,C07_EFT,"Attention, Please",A quiet place to study,A3 · Dialogue,3,8,section,4,3
-C07_EFT-1-2e1405d7,C07_EFT,"Attention, Please",Sharing chores,A · Dialogue,4,9,section,6,5
-C07_EFT-1-851c62f3,C07_EFT,"Attention, Please",Finding the station,A · Directions,5,10,section,5,4
-C07_EFT-1-a72309f0,C07_EFT,"Attention, Please",Asking about stock,A–C · Listening 1,7,12,section,5,4
-C07_EFT-1-a3752ce4,C07_EFT,"Attention, Please",Taking an order,B · Listening 2,8,13,section,5,4
-C07_EFT-1-88d815bb,C07_EFT,"Attention, Please",Listening for travel information,A · Listening 3,9,14,section,5,4
-C08_EFT-1-9b82980f,C08_EFT,A Glimpse of Our Culture,Music and everyday life,B · Prose,2,7,section,6,5
-C08_EFT-1-5ef7df25,C08_EFT,A Glimpse of Our Culture,Hason Raja’s reflection,B · Song,3,8,section,4,3
-C08_EFT-1-a9c3a905,C08_EFT,A Glimpse of Our Culture,A quilt as memory,B · Poem,5,10,section,6,5
-C08_EFT-1-e72929a7,C08_EFT,A Glimpse of Our Culture,A traditional craft,C · Prose,5,10,section,7,6
-C0910_EFT-1-6b5a10df,C0910_EFT,Sense of Self,Ameen’s announcement,Story · opening,2,7,section,5,4
-C0910_EFT-1-11998a19,C0910_EFT,Sense of Self,Sonabhan’s attachment,Story · ending,3,8,section,5,4
-C0910_EFT-1-b65f6159,C0910_EFT,Sense of Self,Who gets to speak?,Literature · Voice,5,10,section,4,3
-C0910_EFT-1-73a0d0dc,C0910_EFT,Sense of Self,Questions and an answer,A · Poem,7,12,section,6,5
-C0910_EFT-2-26695f29,C0910_EFT,Climate Change,A home lost to erosion,A · Prose,9,14,section,6,5
+C06_EFT-1-220b16a7,C06_EFT,Going to a New Madrasah,Tamim’s introduction,A · Form,1,6,section,12,5
+C06_EFT-1-7ac14323,C06_EFT,Going to a New Madrasah,A new classroom,B · Prose,2,7,section,12,5
+C06_EFT-1-a16ddf10,C06_EFT,Going to a New Madrasah,Let’s Play,C · Poem,3,8,section,8,3
+C06_EFT-2-9c2f2a53,C06_EFT,Congratulations! Well Done!,Lily shares her result,A i · Phone call,4,9,section,8,3
+C06_EFT-2-424c1253,C06_EFT,Congratulations! Well Done!,Rahul’s musical success,A ii · Continues on page 5,4,9,section,8,3
+C06_EFT-2-8f858325,C06_EFT,Congratulations! Well Done!,Manzoor’s prize,A iii · Competition,5,10,section,10,4
+C06_EFT-2-2b483fd0,C06_EFT,Congratulations! Well Done!,Sujan misses class,B i · Absence,6,11,section,8,3
+C06_EFT-2-adc1a88e,C06_EFT,Congratulations! Well Done!,Manik’s missing gift,B ii · Loss,6,11,section,8,3
+C06_EFT-2-5690c327,C06_EFT,Congratulations! Well Done!,Encouraging Munira,B iii · Reassurance,6,11,section,8,3
+C06_EFT-3-3d95bf97,C06_EFT,At a Railway Station,Waiting for the train,A · Prose,7,12,section,18,8
+C06_EFT-3-0052d82c,C06_EFT,At a Railway Station,The farewell,A ¶2 · Departure,7,12,section,12,5
+C07_EFT-1-fdece513,C07_EFT,"Attention, Please",Greeting a class,A · Dialogue,2,7,section,10,4
+C07_EFT-1-d3338e39,C07_EFT,"Attention, Please",Borrowing a pen,A1 · Dialogue,3,8,section,8,3
+C07_EFT-1-497a37e8,C07_EFT,"Attention, Please",Declining politely,A2 · Dialogue,3,8,section,8,3
+C07_EFT-1-bd143c23,C07_EFT,"Attention, Please",A quiet place to study,A3 · Dialogue,3,8,section,8,3
+C07_EFT-1-2e1405d7,C07_EFT,"Attention, Please",Sharing chores,A · Dialogue,4,9,section,12,5
+C07_EFT-1-851c62f3,C07_EFT,"Attention, Please",Finding the station,A · Directions,5,10,section,10,4
+C07_EFT-1-a72309f0,C07_EFT,"Attention, Please",Asking about stock,A–C · Listening 1,7,12,section,10,4
+C07_EFT-1-a3752ce4,C07_EFT,"Attention, Please",Taking an order,B · Listening 2,8,13,section,10,4
+C07_EFT-1-88d815bb,C07_EFT,"Attention, Please",Listening for travel information,A · Listening 3,9,14,section,10,4
+C08_EFT-1-9b82980f,C08_EFT,A Glimpse of Our Culture,Music and everyday life,B · Prose,2,7,section,12,5
+C08_EFT-1-5ef7df25,C08_EFT,A Glimpse of Our Culture,Hason Raja’s reflection,B · Song,3,8,section,8,3
+C08_EFT-1-a9c3a905,C08_EFT,A Glimpse of Our Culture,A quilt as memory,B · Poem,5,10,section,12,5
+C08_EFT-1-e72929a7,C08_EFT,A Glimpse of Our Culture,A traditional craft,C · Prose,5,10,section,14,6
+C0910_EFT-1-6b5a10df,C0910_EFT,Sense of Self,Ameen’s announcement,Story · opening,2,7,section,10,4
+C0910_EFT-1-11998a19,C0910_EFT,Sense of Self,Sonabhan’s attachment,Story · ending,3,8,section,10,4
+C0910_EFT-1-b65f6159,C0910_EFT,Sense of Self,Who gets to speak?,Literature · Voice,5,10,section,8,3
+C0910_EFT-1-73a0d0dc,C0910_EFT,Sense of Self,Questions and an answer,A · Poem,7,12,section,12,5
+C0910_EFT-2-26695f29,C0910_EFT,Climate Change,A home lost to erosion,A · Prose,9,14,section,12,5
 C06_GC-1-4ac73437,C06_GC,Parts of Speech,Noun,Grammar,1,,TOC topic only,2,0
 C06_GC-1-1b17876a,C06_GC,Parts of Speech,Countable and uncountable nouns,Grammar,1,,TOC topic only,2,0
 C06_GC-1-8a2abafd,C06_GC,Parts of Speech,Pronouns,Grammar,1,,TOC topic only,2,0

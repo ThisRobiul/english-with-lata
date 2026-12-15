@@ -4,7 +4,7 @@ const words=L.flatMap(l=>l.words||[]), games=['Word Match','Word Scramble','Sent
 let state={saved:{},history:[],marks:[],g:6},run
 try{Object.assign(state,JSON.parse(localStorage.ewl||'{}'))}catch{}
 function save(){try{localStorage.ewl=JSON.stringify(state)}catch{}}
-function show(s,title='English with Lata'){document.title=title+' · বাংলা সহায়িকায় ইংরেজি';main.innerHTML=s;main.focus();scrollTo(0,0)}
+function show(s,title='English with Lota'){document.title=title+' · বাংলা সহায়িকায় ইংরেজি';main.innerHTML=s;main.focus();scrollTo(0,0)}
 const button=(label,action,v='',cl='')=>'<button class="'+cl+'" data-act="'+action+'" data-v="'+v+'">'+label+'</button>'
 const card=(link,title,sub)=>'<a class="card" href="#'+link+'"><small>'+sub+'</small><b>'+title+' ↗</b></a>'
 const grid=arr=>'<div class="grid">'+arr.join('')+'</div>'

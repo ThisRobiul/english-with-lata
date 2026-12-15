@@ -7,9 +7,9 @@ C06_EFT,5,,False,contents,55,11,review,spot-check only
 C06_EFT,6,1,True,body candidate,76,33,extracted,section source reviewed
 C06_EFT,7,2,True,body candidate,87,26,extracted,section source reviewed
 C06_EFT,8,3,True,body candidate,77,31,extracted,section source reviewed
-C06_EFT,9,4,False,body candidate,90,28,extracted,pending
-C06_EFT,10,5,True,body candidate,88,30,extracted,pending
-C06_EFT,11,6,True,body candidate,86,36,extracted,pending
+C06_EFT,9,4,False,body candidate,90,28,extracted,section source reviewed
+C06_EFT,10,5,True,body candidate,88,30,extracted,section source reviewed
+C06_EFT,11,6,True,body candidate,86,36,extracted,section source reviewed
 C06_EFT,12,7,False,body candidate,91,31,extracted,section source reviewed
 C06_EFT,13,8,True,body candidate,64,20,review,section source reviewed
 C06_EFT,14,9,False,body candidate,84,33,extracted,pending

@@ -1,7 +1,7 @@
 book,heading_type,number,title,printed_start,original_blocks,words,closed_questions,open_QA,writing_prompts,rights,teacher_review,completeness
-C06_EFT,Lesson,1,Going to a New Madrasah,1,3,13,16,3,0,reference only,pending,partial
-C06_EFT,Lesson,2,Congratulations! Well Done!,4,0,0,0,0,0,reference only,pending,not mapped
-C06_EFT,Lesson,3,At a Railway Station,7,2,13,15,2,0,reference only,pending,partial
+C06_EFT,Lesson,1,Going to a New Madrasah,1,3,13,32,3,0,reference only,pending,partial
+C06_EFT,Lesson,2,Congratulations! Well Done!,4,6,19,50,6,0,reference only,pending,partial
+C06_EFT,Lesson,3,At a Railway Station,7,2,13,30,2,0,reference only,pending,partial
 C06_EFT,Lesson,4,Where are You From?,9,0,0,0,0,0,reference only,pending,not mapped
 C06_EFT,Lesson,5,Thanks for Your Work,13,0,0,0,0,0,reference only,pending,not mapped
 C06_EFT,Lesson,6,It Smells Good!,17,0,0,0,0,0,reference only,pending,not mapped
@@ -46,7 +46,7 @@ C06_GC,Composition unit,10,Writing Paragraphs,96,1,0,0,0,1,reference only,pendin
 C06_GC,Back matter,,Answer Key,102,0,0,0,0,0,reference only,pending,not mapped
 C06_GC,Back matter,,Sample Question,103,0,0,0,0,0,reference only,pending,not mapped
 C06_GC,Back matter,,Guidelines for Question Setters,107,0,0,0,0,0,reference only,pending,not mapped
-C07_EFT,Unit,1,"Attention, Please",1,9,34,43,9,0,reference only,pending,partial
+C07_EFT,Unit,1,"Attention, Please",1,9,34,86,9,0,reference only,pending,partial
 C07_EFT,Unit,2,My Study Guide,10,0,0,0,0,0,reference only,pending,not mapped
 C07_EFT,Unit,3,What are Friends for?,16,0,0,0,0,0,reference only,pending,not mapped
 C07_EFT,Unit,4,People Who Make a Difference,26,0,0,0,0,0,reference only,pending,not mapped
@@ -76,7 +76,7 @@ C07_GC,Grammar unit,17,Voice,148,1,0,2,0,0,reference only,pending,partial
 C07_GC,Composition unit,18,Writing Paragraphs,166,1,0,0,0,1,reference only,pending,partial
 C07_GC,Composition unit,19,Letter Writing,178,1,0,0,0,1,reference only,pending,partial
 C07_GC,Back matter,,Sample Question & Guidelines,191,0,0,0,0,0,reference only,pending,not mapped
-C08_EFT,Unit,1,A Glimpse of Our Culture,1,4,19,23,4,0,reference only,pending,partial
+C08_EFT,Unit,1,A Glimpse of Our Culture,1,4,19,46,4,0,reference only,pending,partial
 C08_EFT,Unit,2,Food and Nutrition,13,0,0,0,0,0,reference only,pending,not mapped
 C08_EFT,Unit,3,Health and Hygiene,20,0,0,0,0,0,reference only,pending,not mapped
 C08_EFT,Unit,4,Check Your References,34,0,0,0,0,0,reference only,pending,not mapped
@@ -103,8 +103,8 @@ C08_GC,Composition heading,,Writing process,188,1,0,0,0,1,reference only,pending
 C08_GC,Composition heading,,Letter writing,195,1,0,0,0,1,reference only,pending,partial
 C08_GC,Composition heading,,Writing email,204,1,0,0,0,1,reference only,pending,partial
 C08_GC,Composition heading,,Developing Composition,209,1,0,0,0,1,reference only,pending,partial
-C0910_EFT,Unit,1,Sense of Self,1,4,16,20,4,0,reference only,pending,partial
-C0910_EFT,Unit,2,Climate Change,8,1,5,6,1,0,reference only,pending,partial
+C0910_EFT,Unit,1,Sense of Self,1,4,16,40,4,0,reference only,pending,partial
+C0910_EFT,Unit,2,Climate Change,8,1,5,12,1,0,reference only,pending,partial
 C0910_EFT,Unit,3,Pastimes,23,0,0,0,0,0,reference only,pending,not mapped
 C0910_EFT,Unit,4,Events and Festivals,38,0,0,0,0,0,reference only,pending,not mapped
 C0910_EFT,Unit,5,Problems Around Us,50,0,0,0,0,0,reference only,pending,not mapped

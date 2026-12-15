@@ -229,3 +229,84 @@ def test_https_origin_on_proxy():
     assert post(origin, data).status_code == 403
     with app.app_context():
         assert User.query.count() == 0
+
+
+def test_import_export_and_builder():
+    with app.app_context():
+        assert dev and db.engine.dialect.name == "sqlite"
+        db.drop_all()
+        migrate()
+        db.session.add(Batch(title="Six", grade=6))
+        db.session.flush()
+        for role in ["owner", "student"]:
+            db.session.add(
+                User(
+                    name="test_" + role,
+                    role=role,
+                    batch=1 if role == "student" else None,
+                    pwd=generate_password_hash(pw),
+                )
+            )
+        db.session.commit()
+    owner, student = app.test_client(), app.test_client()
+    for client, role in [(owner, "owner"), (student, "student")]:
+        send(client, "/login", name="test_" + role, password=pw)
+    assert student.get("/bank-export").status_code == 403
+    send(student, "/bank-import", 403, csv="not allowed")
+    text = "6,1,Reading,Pick A,A|B|C|D,A,First letter,1\n6,1,Reading,Describe a river,,Model,Brevity,4\n6,1,Reading,Pick B,A|B|C|D,B,Second letter,2"
+    send(owner, "/bank-import", 400, csv=text.replace("A|B|C|D", "A|A|C|D"))
+    send(owner, "/bank-import", csv=text + "\n" + text)
+    assert owner.get("/bank-export").json["questions"] == []
+    p = send(owner, "/bank-import", 200, csv=text)
+    sig = BeautifulSoup(p.data, "html.parser").select_one("[name=confirm]")["value"]
+    send(owner, "/bank-import", 200, csv=text.replace("Pick A", "Pick C"), confirm=sig)
+    send(owner, "/bank-import", csv=text.replace("\n", "\r\n"), confirm=sig)
+    send(owner, "/bank-import", csv=text, confirm=sig)
+    assert len(owner.get("/bank-export").json["questions"]) == 3
+    fmt = lambda n: datetime.fromtimestamp(now() + 21600 + n, timezone.utc).strftime(
+        "%Y-%m-%dT%H:%M"
+    )
+    data = dict(
+        batch=1,
+        title="Custom",
+        paper=1,
+        kind="Exam",
+        start=fmt(-120),
+        end=fmt(600),
+        minutes=5,
+        count=2,
+        seed="A",
+    )
+    send(owner, "/schedule", 400, items=["1", "1"], total=2, **data)
+    send(owner, "/schedule", 400, items=["1", "3"], total=4, **data)
+    send(owner, "/schedule", total=7, **data)
+    send(owner, "/schedule", total=4, topic="No pool", **data)
+    send(owner, "/schedule", items=["3", "1"], total=3, **data)
+    for _ in range(2):
+        send(owner, "/schedule", total=6, **data)
+    with app.app_context():
+        tasks = Task.query.order_by(Task.id).all()
+        assert len(tasks) == 3
+        assert [r["item_id"] for r in tasks[0].snapshot] == [3, 1]
+        assert tasks[1].snapshot == tasks[2].snapshot
+        assert {r["item_id"] for r in tasks[1].snapshot} == {2, 3}
+
+
+def test_exact_marks():
+    from itertools import combinations
+    from types import SimpleNamespace
+
+    rng = random.Random(24)
+    for i in range(1, 11):
+        rows = [SimpleNamespace(body={"marks": rng.randint(1, 9)}) for j in range(i)]
+        for count in range(1, i + 1):
+            possible = {
+                sum(x.body["marks"] for x in group)
+                for group in combinations(rows, count)
+            }
+            for total in range(1, 10 * count + 1):
+                chosen = exact_paper(rows, count, total)
+                assert bool(chosen) == (total in possible)
+                if chosen:
+                    assert len({id(x) for x in chosen}) == len(chosen) == count
+                    assert sum(x.body["marks"] for x in chosen) == total

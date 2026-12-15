@@ -8,3 +8,6 @@ main,footer{width:min(92%,1180px);margin:0 auto}main{min-height:74vh;padding:30p
 @media print{body{background:white;padding:0}header,.side,.bar,footer,button,.tabs,aside,.noprint,details:not([open]){display:none!important}main,.reader{display:block;width:100%}article,.panel{border:none;padding:0}label,li,.word{break-inside:avoid}@page{size:A4;margin:15mm}}
 .private .reveal{font-size:14px;width:auto!important;margin-bottom:12px}.private .card{display:block;text-align:left}.choice{padding:13px;border-top:1px solid var(--line)}#tally{display:block;background:var(--mist);padding:14px;position:sticky;top:0}
 main[tabindex="-1"]:focus{outline:none}
+.word .usage{grid-column:1/-1;color:var(--muted);font:17px/1.5 Georgia,serif}.word small{display:block}
+
+#workspace:has(>noscript){min-height:100vh}

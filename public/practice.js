@@ -4,7 +4,7 @@ const words=L.flatMap(l=>l.words||[]), games=['Word Match','Word Scramble','Sent
 let state={saved:{},history:[],marks:[],g:6},run
 try{Object.assign(state,JSON.parse(localStorage.ewl||'{}'))}catch{}
 function save(){try{localStorage.ewl=JSON.stringify(state)}catch{}}
-function show(s,title='English with Lota'){document.title=title+' · বাংলা সহায়িকায় ইংরেজি';main.innerHTML=s;main.focus();scrollTo(0,0)}
+function show(s,title='English with Lota'){document.title=title+' · বাংলা সহায়িকায় ইংরেজি';let changed=!!main.querySelector?.(":scope > :not(noscript)");main.innerHTML=s;if(changed)main.focus();scrollTo(0,0)}
 const button=(label,action,v='',cl='')=>'<button class="'+cl+'" data-act="'+action+'" data-v="'+v+'">'+label+'</button>'
 const card=(link,title,sub)=>'<a class="card" href="#'+link+'"><small>'+sub+'</small><b>'+title+' →</b></a>'
 const grid=arr=>'<div class="grid">'+arr.join('')+'</div>'
@@ -52,8 +52,11 @@ function game(n){
 if(typeof course!=='undefined'){
 let source=course.filter(t=>t.g===Math.min(9,state.g)),bank=source.flatMap(t=>t.words||[])
 if(n===3)return start(games[n],shuffle(source.filter(t=>t.k==='Grammar').flatMap(t=>t.q)).slice(0,8),3)
-if(n===0||n===1||n===4){
+if([0,1,2,4,5,7].includes(n)){
+
 let pairs=shuffle(bank).filter((w,i,a)=>a.findIndex(x=>x[0]===w[0]||x[2]===w[2])===i).slice(0,6)
+if(n===2)return start(games[n],pairs.map(([e,p,m,pos,ex])=>{let seq=shuffle(ex.split(' '));if(seq.join(' ')===ex)seq.reverse();return ['Use “'+e+'” · '+m,seq,ex,ex]}),2)
+if(n===5||n===7)return start(games[n],pairs.map(([e,p,m,pos,ex])=>[n===5?ex.replace(e,'____')+' ('+m+')':ex,pairs.map(x=>x[0]),e,ex+' · '+m]),n)
 if(n===4){run={deck:shuffle(pairs.slice(0,4).flatMap(([e,p,m],i)=>[[e,i],[m,i]])),open:null,done:[],tries:0};return memory()}
 if(n===0)return start(games[n],pairs.map(([e,p,m])=>[e,pairs.map(x=>x[2]),m,e+' · '+p]),0)
 return start(games[n],pairs.map(([e,p,m])=>{let seq=shuffle(e).join('');return [m+' · '+(seq===e?e.split('').reverse().join(''):seq),[e],e,p]}),1)
@@ -102,7 +105,7 @@ case 'spell':return answer($('#spell').value)
 case 'part':r.parts.push(b.textContent);b.disabled=true;$('#feedback').textContent=r.parts.join(' ');$('#feedback').insertAdjacentHTML('beforeend',button('নতুন করে সাজাই','reset'));if(r.parts.length===r.q[r.i][1].length)answer(r.parts.join(' '));return
 case 'reset':return ask()
 case 'next':r.i++;return ask()
-case 'errors':return start(r.name,r.miss);case 'retry':if(r.mode>=0)return game(r.mode);if(r.name==='Revision')return render();return start(r.name,shuffle(r.q))
+case 'errors':return start(r.name,r.miss);case 'retry':if(r.mode>=0)return game(r.mode);if(r.name==='Revision')return render();start(r.name,shuffle(r.q));run.sourceId=r.sourceId;return
 case 'flip':if(r.other!=null||r.open===i)return;if(r.open==null)r.open=i;else{r.tries++;if(r.deck[r.open][1]===r.deck[i][1]){r.done.push(r.deck[i][1]);r.open=null}else r.other=i}return memory()
 case 'hide':r.open=r.other=null;return memory()
 }})

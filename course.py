@@ -38,7 +38,21 @@ def add(g, u, kind, t, **kw):
     )
 
 
-for g, u, (p, a, lesson, t, bn, task, words, mc, qa) in values("reader"):
+def table(name):
+    rows = [
+        line.split("|")
+        for line in Path("content/" + name + ".psv").read_text().splitlines()
+    ]
+    assert len(set(row[0] for row in rows)) == len(rows)
+    assert not any("<" in v or ">" in v for row in rows for v in row)
+    return {k: v for k, *v in rows}
+
+
+examples = table("examples")
+checks = table("checks")
+for g, u, (p, a, lesson, t, bn, task, words, mc, qa) in sorted(
+    [*values("reader"), *values("extra")], key=lambda row: (row[0], row[1])
+):
     w = [v.split(":") for v in words.split(";")]
     assert all(len(x) == 3 for x in w)
     s, correct, *others, why = mc.split("~")
@@ -70,7 +84,14 @@ for g, u, (t, bn, en, tr, task) in values("writing-v3"):
 assert len(set(r["id"] for r in records)) == len(records)
 for r in records:
     if "words" in r:
-        for term, pron, m in r["words"]:
+        statement, truth, explanation = checks[r["title"]]
+        assert truth in ("True", "False")
+        r["q"].append([statement, ["True", "False"], truth, explanation])
+        for word in r["words"]:
+            term, pron, m = word
+            pos, example = examples[term]
+            assert term in example
+            word.extend([pos, example])
             opts = [x[2] for x in r["words"]]
             r["q"].append(
                 [
@@ -80,6 +101,17 @@ for r in records:
                     term + " · " + pron + " · " + m,
                 ]
             )
+            r["q"].append(
+                [
+                    example.replace(term, "____", 1) + " (" + m + ")",
+                    [x[0] for x in r["words"]],
+                    term,
+                    example + " · " + pos + " · " + m,
+                ]
+            )
+for r in records:
+    for stem, opts, key, why in r["q"]:
+        assert len(set(opts)) == len(opts) and opts.count(key) == 1 and why, stem
 (base / "course.js").write_text(
     "const course="
     + json.dumps(records, ensure_ascii=False, separators=(",", ":"))
