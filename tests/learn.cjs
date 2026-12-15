@@ -1,9 +1,9 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const main={focus(){},addEventListener(_,fn){this.click=fn}}
 const ctx=vm.createContext({document:{querySelector:()=>main},location:{hash:''},localStorage:{},scrollTo(){},window:{},console,assert})
-vm.runInContext(['data.js','learn.js'].map(f=>fs.readFileSync('public/'+f,'utf8')).join('\n')+`
+vm.runInContext(['data.js','books.js','learn-v2.js'].map(f=>fs.readFileSync('public/'+f,'utf8')).join('\n')+`
 function act(act,v,textContent){main.click({target:{closest:()=>({dataset:{act,v},textContent})}})}
-for(let g of grades){
+location.hash='#books';render();assert(main.innerHTML.includes('Graffiti'));for(let g of grades){
 for(let route of ['class','games','Grammar','Writing','words','test']){location.hash='#'+route+'/'+g;render();assert(!main.innerHTML.includes('পাতা পাওয়া যায়নি'))}
 for(let l of here()){location.hash='#lesson/'+L.indexOf(l);render();assert(main.innerHTML.includes(l.title))}
 for(let n=0;n<8;n++){

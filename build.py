@@ -76,3 +76,14 @@ with open("docs/CONTENT_COVERAGE.csv", "w") as f:
                 ]
             )
 print(len(lessons), sum(len(l["q"]) for l in lessons))
+books=json.loads(Path('content/books.json').read_text())
+Path('public/books.js').write_text('const books='+json.dumps(books,ensure_ascii=False)+';')
+with open('docs/SOURCE_REGISTER.csv','w') as f, open('docs/INDEX.csv','w') as x:
+ w=csv.writer(f);idx=csv.writer(x)
+ idx.writerow(['grade','type','number','title','start_page','practice_status'])
+ w.writerow('board academic_year exam_year class paper book_title edition source_url publisher published_at checked_at page_reference license_status verification_status notes'.split())
+ for i,(grade,path,r,grammar,titles,pages) in enumerate(books):
+  assert len(pages)==len(titles.split('|'))
+  for j,title in enumerate(titles.split('|')):idx.writerow([grade,'Unit' if i else 'Lesson',j+1,title,pages[j],'not mapped'])
+  for k,id in enumerate([r,grammar]):
+   w.writerow(['Dakhil',2026,'',grade,k+1,['English For Today','English Grammar and Composition'][k],'2026 listing','https://nctb.gov.bd/pages/static-pages/'+path,'NCTB','','2026-12-15','PDF p.5' if not k else 'listing only','link only','index checked' if not k else 'file opened','https://drive.google.com/file/d/'+id+'/view?usp=drive_link'])
