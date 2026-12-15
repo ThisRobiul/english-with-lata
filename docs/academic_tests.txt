@@ -41,3 +41,8 @@ PASS C06_GC 10 14 new models 42 route-width checks, local draft restore
 PASS Class 6 second paper. Three viewport widths, 8 prompts, 2 printable A4 student pages and 1 separate teacher key.
 C07_EFT L1 PASS 2 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
 C07_EFT L2 PASS 2 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+C07_EFT L1 PASS 3 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+C07_EFT L2 PASS 3 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+C07_EFT L3 PASS 3 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+C07_EFT L4 PASS 3 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+C07_EFT L5 PASS 3 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
