@@ -39,7 +39,7 @@ if(p==='games')return show(switches(p)+'<h1>Game Zone</h1>'+playLinks())
 if(p==='game'&&games[n])return show('<article><a href="#games">← সব খেলা</a><h1>'+games[n]+'</h1><p>Class '+g+' · '+['শব্দের সঠিক বাংলা অর্থে চাপ দাও।','এলোমেলো অক্ষর সাজিয়ে শব্দটি লেখো।','শব্দে চাপ দিয়ে বাক্যটি সাজাও।','নিয়ম মেনে সঠিক রূপ বেছে নাও।','শব্দ ও অর্থের জোড়া খুঁজে বের করো।','বাক্যের হারানো শব্দটি খুঁজে নাও।','সমার্থক বা বিপরীত শব্দ বেছে নাও। সব শ্রেণির জন্য।','শুনে অথবা বাক্য দেখে শব্দটি শনাক্ত করো।'][n]+'</p>'+button('শুরু','game',n,'btn')+'</article>',games[n])
 if(p==='search')return show('<h1>খুঁজুন</h1><label>শব্দ, পাঠ বা বিষয় <input type="search" id="find"></label><div id="results">'+list(L)+'</div>')
 if(p==='me'){let h=state.history,due=Object.keys(state.saved).filter(i=>state.saved[i].due<=Date.now())
-return show('<h1>আমার পড়া</h1>এই ব্রাউজারে অনুশীলন · '+h.reduce((s,r)=>s+r[1],0)+' XP<h2>বুকমার্ক</h2>'+list(state.marks.map(i=>L[i]))+'<h2>আজকের রিভিশন</h2>'+(due.length?button('শুরু','review'): 'আজ আর কোনো শব্দ বাকি নেই।')+Object.keys(state.saved).map(i=>word(words[i])).join('')+'<h2>সাম্প্রতিক ফল</h2>'+h.slice(0,15).map(r=>'<p>'+r[0]+' · '+r[1]+'/'+r[2]+'</p>').join('')+button('এই ডিভাইসের অগ্রগতি মুছুন','clear'))}
+return show('<h1>আমার পড়া</h1>এই ব্রাউজারে অনুশীলন · '+(state.xp??h.reduce((s,r)=>s+r[1],0))+' XP<h2>বুকমার্ক</h2>'+list(state.marks.map(i=>L[i]))+'<h2>আজকের রিভিশন</h2>'+(due.length?button('শুরু','review'): 'আজ আর কোনো শব্দ বাকি নেই।')+Object.keys(state.saved).map(i=>word(words[i])).join('')+'<h2>সাম্প্রতিক ফল</h2>'+h.slice(0,15).map(r=>'<p>'+r[0]+' · '+r[1]+'/'+r[2]+'</p>').join('')+button('এই ডিভাইসের অগ্রগতি মুছুন','clear'))}
 if(p==='books')return show('<h1>দাখিল · ২০২৬ শিক্ষাবর্ষ</h1><p>সূচির সংখ্যা বইয়ে ছাপা পৃষ্ঠা বোঝায়। PDF-এর প্রথম কয়েকটি পাতার জন্য স্ক্রিনের পৃষ্ঠা আলাদা হতে পারে। প্রতিটি অধ্যায়ের অনুশীলন তৈরি বাকি।</p>'+books.map(([grade,path,r,gram,titles,pages],i)=>'<article><h2>'+grade+' শ্রেণি</h2><div class="row"><a class="btn" href="https://drive.google.com/file/d/'+r+'/view?usp=drive_link">English For Today ↗</a><a href="https://drive.google.com/file/d/'+gram+'/view?usp=drive_link">English Grammar and Composition ↗</a></div><details><summary>প্রথম পত্র · '+bn(pages.length)+(i?'টি ইউনিট':'টি পাঠ')+'</summary><ol>'+titles.split('|').map((title,j)=>'<li>'+title+' · পৃ. '+bn(pages[j])+'</li>').join('')+'</ol></details><a href="https://nctb.gov.bd/pages/static-pages/'+path+'">NCTB বইয়ের তালিকা ↗</a></article>').join('')+'<a href="https://nctb.gov.bd/pages/static-pages/6922de8f933eb65569e1b977">Listening Text · NCTB</a><p>১৫ ডিসেম্বর ২০২৬ · নিজস্ব অনুশীলন বোর্ডের প্রশ্ন নয়। ২০২৭ সালের পরীক্ষা কাঠামো যাচাই বাকি।</p>','দাখিল ইংরেজি বই ২০২৬')
 if(p==='help')return show(intro+'<details><summary>কীভাবে শুরু করব?</summary>শ্রেণি বেছে একটি পাঠ পড়ো। কুইজ শেষে ভুলগুলো আবার দেখো।</details><details><summary>শব্দ শুনতে পারছি না কেন?</summary>ডিভাইসের ইংরেজি কণ্ঠ প্রয়োজন। বিকল্প হিসেবে লেখা পড়ো।</details><a href="#books">বই ও উৎস</a>')
 if(p==='privacy')return show('<article><h1>গোপনীয়তা ও শর্ত</h1>অতিথির বুকমার্ক, শব্দ ও ফল এই ব্রাউজারে থাকে। শেয়ার করা ফোনে আমার পড়া থেকে মুছে দাও। নাম বা ব্যক্তিগত তথ্য লিখো না। ডিভাইসের কণ্ঠসেবা ইন্টারনেট ব্যবহার করতে পারে। ব্যক্তিগত অনুশীলনের জন্য ব্যবহার করো।<p>Guest progress stays in this browser. Clear it on shared devices. Speech may use your device’s online service. Independent practice only.</p></article>')
@@ -52,7 +52,7 @@ function game(n){
 let w=here()[0].words, q=w.map(([e,m,p,ex,tr],i)=>[m,shuffle(w.map(a=>a[0])),e,ex+' · '+tr])
 if(n===0)q=here()[0].q.slice(3)
 if(n===1)q.forEach(r=>{let s=shuffle(r[2]).join('');r[0]+=' · '+(s===r[2]?s.split('').reverse().join(''):s)})
-if(n===2)q=w.map(([e,m,p,ex,tr])=>[tr,shuffle(ex.split(' ')),ex,ex])
+if(n===2)q=w.map(([e,m,p,ex,tr])=>{let a=shuffle(ex.split(' '));if(a.join(' ')===ex)a.reverse();return [tr,a,ex,ex]})
 if(n===3)q=shuffle(here().slice(1).flatMap(l=>l.q)).slice(0,6)
 if(n===4){let deck=shuffle(w.slice(0,4).flatMap(([e,m],i)=>[[e,i],[m,i]]));run={deck,open:null,done:[],tries:0};return memory()}
 if(n===5)q.forEach((r,i)=>{r[0]=w[i][3].replace(new RegExp('\\b'+r[2]+'\\b','i'),'___')})
@@ -62,14 +62,15 @@ start(games[n],shuffle(q),n)}
 function memory(){
 let r=run;show('<article><a href="#games">← বের হও</a><h2>Vocabulary Memory · '+r.done.length+'/4</h2>চেষ্টা '+r.tries+'<div class="grid">'+r.deck.map(([t,id],i)=>r.done.includes(id)?'<p class="good">'+t+' ✓</p>':button(r.open===i||r.other===i?t:'কার্ড '+(i+1),'flip',i)).join('')+'</div>'+(r.other!=null?button('মেলেনি · আবার চেষ্টা','hide'):'')+'</article>')
 if(r.done.length===4){r.name=games[4];r.score=4;r.q=Array(4);r.miss=[];r.mode=4;finish()}}
-function finish(){let r=run;state.history.unshift([r.name,r.score,r.q.length]);state.history.length=Math.min(state.history.length,100);save()
+function finish(){let r=run;state.xp=(state.xp??state.history.reduce((sum,row)=>sum+row[1],0))+r.score;state.history.unshift([r.name,r.score,r.q.length]);state.history.length=Math.min(state.history.length,100);save()
 show('<article><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>')}
 function ask(){
 let r=run;if(r.i===r.q.length)return finish()
 r.lock=false;r.parts=[];let [s,o]=r.q[r.i],m=r.mode
-show('<article><a href="#class/'+state.g+'">← বের হও</a><h2>'+r.name+'</h2><small>'+(r.i+1)+' / '+r.q.length+' · স্কোর '+r.score+'</small>'+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):o.map((_,i)=>i).sort(()=>Math.random()-.5).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')}
+show('<article><a href="#class/'+state.g+'">← বের হও</a><h2>'+r.name+'</h2><small>'+(r.i+1)+' / '+r.q.length+' · স্কোর <span id="score">'+r.score+'</span></small>'+((r.name===here()[0].title||r.name==='Class '+state.g)?'<details><summary>গল্পটি আবার পড়ো</summary><p lang="en">'+here()[0].en+'</p></details>':'')+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):shuffle(o.map((_,i)=>i)).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')}
 function answer(v){let r=run;if(r.lock)return;r.lock=true;let item=r.q[r.i],[s,o,a,why,id]=item,ok=v.trim().toLowerCase()===a.toLowerCase()
 if(ok)r.score++;else r.miss.push(item)
+$('#score').textContent=r.score
 if(id!=null){let k=state.saved[id];k.stage=ok?Math.min(4,k.stage+1):0;k.due=Date.now()+[0,1,3,7,14][k.stage]*86400000;save()}
 $('#choices').hidden=true;$('#feedback').innerHTML='<p class="'+(ok?'good':'bad')+'">'+(ok?'ঠিক হয়েছে':'সঠিক উত্তর')+' · '+a+'<br>'+why+'</p>'+button('পরবর্তী →','next','','btn');$('#feedback button').focus()}
 main.addEventListener('click',ev=>{
@@ -88,12 +89,13 @@ case 'quiz':return start(L[i].title,shuffle(L[i].q))
 case 'game':return game(i)
 case 'answer':return answer(r.q[r.i][1][i])
 case 'spell':return answer($('#spell').value)
-case 'part':r.parts.push(b.textContent);b.disabled=true;$('#feedback').textContent=r.parts.join(' ');if(r.parts.length===r.q[r.i][1].length)answer(r.parts.join(' '));return
+case 'part':r.parts.push(b.textContent);b.disabled=true;$('#feedback').textContent=r.parts.join(' ');$('#feedback').insertAdjacentHTML('beforeend',button('নতুন করে সাজাই','reset'));if(r.parts.length===r.q[r.i][1].length)answer(r.parts.join(' '));return
+case 'reset':return ask()
 case 'next':r.i++;return ask()
 case 'retry':if(r.mode>=0)return game(r.mode);if(r.name==='Revision')return render();return start(r.name,shuffle(r.q))
 case 'flip':if(r.other!=null||r.open===i)return;if(r.open==null)r.open=i;else{r.tries++;if(r.deck[r.open][1]===r.deck[i][1]){r.done.push(r.deck[i][1]);r.open=null}else r.other=i}return memory()
 case 'hide':r.open=r.other=null;return memory()
 }})
-main.oninput=e=>{let s=e.target.value.trim();if(e.target.id==='draft')$('output').textContent=(s?s.split(/\s+/).length:0)+' words';if(e.target.id==='find')$('#results').innerHTML=list(L.filter(l=>JSON.stringify(l).normalize().toLowerCase().includes(s.normalize().toLowerCase())))||'কিছু পাওয়া যায়নি।'}
+main.oninput=e=>{let s=e.target.value.trim();if(e.target.id==='draft')$('output').textContent=(s?s.split(/\s+/).length:0)+' words';if(e.target.id==='find')$('#results').innerHTML=(arr=>arr.length?list(arr):'<p>কিছু পাওয়া যায়নি।</p>')(L.filter(l=>JSON.stringify(l).normalize().toLowerCase().includes(s.normalize().toLowerCase())))}
 window.onhashchange=()=>{window.speechSynthesis?.cancel();render()};render()
 
