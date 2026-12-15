@@ -81,11 +81,11 @@ C06_EFT,79,74,False,body candidate,85,33,extracted,section source reviewed
 C06_EFT,80,75,False,body candidate,82,33,extracted,section source reviewed
 C06_EFT,81,76,True,body candidate,93,34,extracted,section source reviewed
 C06_EFT,82,77,True,body candidate,95,31,extracted,section source reviewed
-C06_EFT,83,78,False,body candidate,80,20,extracted,pending
-C06_EFT,84,79,True,body candidate,89,35,extracted,pending
-C06_EFT,85,80,True,body candidate,86,29,extracted,pending
-C06_EFT,86,81,True,body candidate,83,23,extracted,pending
-C06_EFT,87,82,True,body candidate,80,29,extracted,pending
+C06_EFT,83,78,False,body candidate,80,20,extracted,section source reviewed
+C06_EFT,84,79,True,body candidate,89,35,extracted,section source reviewed
+C06_EFT,85,80,True,body candidate,86,29,extracted,section source reviewed
+C06_EFT,86,81,True,body candidate,83,23,extracted,section source reviewed
+C06_EFT,87,82,True,body candidate,80,29,extracted,section source reviewed
 C06_EFT,88,83,False,body candidate,76,29,extracted,pending
 C06_EFT,89,84,False,body candidate,77,27,extracted,pending
 C06_EFT,90,85,True,body candidate,78,21,extracted,pending
