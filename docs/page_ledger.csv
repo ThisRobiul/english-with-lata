@@ -1,8 +1,8 @@
 book,pdf,printed_candidate,number_detected,kind,mean_line_confidence,lines,ocr,visual
-C06_EFT,1,,False,front,73,6,review,pending
-C06_EFT,2,,False,front,96,6,extracted,pending
+C06_EFT,1,,False,front,73,6,review,spot-check only
+C06_EFT,2,,False,front,96,6,extracted,spot-check only
 C06_EFT,3,,False,front,94,16,extracted,spot-check only
-C06_EFT,4,,False,front,96,43,extracted,pending
+C06_EFT,4,,False,front,96,43,extracted,spot-check only
 C06_EFT,5,,False,contents,55,11,review,spot-check only
 C06_EFT,6,1,True,body candidate,76,33,extracted,section source reviewed
 C06_EFT,7,2,True,body candidate,87,26,extracted,section source reviewed
@@ -113,10 +113,10 @@ C06_EFT,111,106,True,back matter or end,93,38,extracted,section source reviewed
 C06_EFT,112,107,True,back matter or end,90,38,extracted,section source reviewed
 C06_EFT,113,108,True,back matter or end,95,38,extracted,section source reviewed
 C06_EFT,114,109,False,back matter or end,89,9,extracted,spot-check only
-C06_GC,1,,False,front,58,6,review,pending
-C06_GC,2,,False,front,78,9,extracted,pending
+C06_GC,1,,False,front,58,6,review,spot-check only
+C06_GC,2,,False,front,78,9,extracted,spot-check only
 C06_GC,3,,False,front,94,14,extracted,spot-check only
-C06_GC,4,,False,front,97,44,extracted,pending
+C06_GC,4,,False,front,97,44,extracted,spot-check only
 C06_GC,5,,False,contents,43,13,review,spot-check only
 C06_GC,6,1,True,body candidate,95,29,extracted,section source reviewed
 C06_GC,7,2,True,body candidate,94,28,extracted,section source reviewed
@@ -219,28 +219,28 @@ C06_GC,103,98,True,body candidate,86,35,extracted,section source reviewed
 C06_GC,104,99,True,body candidate,86,35,extracted,section source reviewed
 C06_GC,105,100,True,body candidate,90,27,extracted,section source reviewed
 C06_GC,106,101,True,body candidate,89,31,extracted,section source reviewed
-C06_GC,107,102,True,back matter or end,88,26,extracted,pending
-C06_GC,108,103,True,back matter or end,86,29,extracted,pending
-C06_GC,109,104,True,back matter or end,88,34,extracted,pending
-C06_GC,110,105,True,back matter or end,93,38,extracted,pending
-C06_GC,111,106,True,back matter or end,94,39,extracted,pending
-C06_GC,112,107,True,back matter or end,95,33,extracted,pending
-C06_GC,113,108,True,back matter or end,89,31,extracted,pending
-C06_GC,114,109,True,back matter or end,92,36,extracted,pending
-C06_GC,115,110,True,back matter or end,95,36,extracted,pending
-C06_GC,116,111,True,back matter or end,93,30,extracted,pending
-C06_GC,117,112,True,back matter or end,95,36,extracted,pending
-C06_GC,118,113,True,back matter or end,96,38,extracted,pending
-C06_GC,119,114,True,back matter or end,95,35,extracted,pending
-C06_GC,120,115,True,back matter or end,94,28,extracted,pending
-C06_GC,121,116,True,back matter or end,89,24,extracted,pending
+C06_GC,107,102,True,back matter or end,88,26,extracted,section source reviewed
+C06_GC,108,103,True,back matter or end,86,29,extracted,section source reviewed
+C06_GC,109,104,True,back matter or end,88,34,extracted,section source reviewed
+C06_GC,110,105,True,back matter or end,93,38,extracted,section source reviewed
+C06_GC,111,106,True,back matter or end,94,39,extracted,section source reviewed
+C06_GC,112,107,True,back matter or end,95,33,extracted,section source reviewed
+C06_GC,113,108,True,back matter or end,89,31,extracted,section source reviewed
+C06_GC,114,109,True,back matter or end,92,36,extracted,section source reviewed
+C06_GC,115,110,True,back matter or end,95,36,extracted,section source reviewed
+C06_GC,116,111,True,back matter or end,93,30,extracted,section source reviewed
+C06_GC,117,112,True,back matter or end,95,36,extracted,section source reviewed
+C06_GC,118,113,True,back matter or end,96,38,extracted,section source reviewed
+C06_GC,119,114,True,back matter or end,95,35,extracted,section source reviewed
+C06_GC,120,115,True,back matter or end,94,28,extracted,section source reviewed
+C06_GC,121,116,True,back matter or end,89,24,extracted,section source reviewed
 C06_GC,122,117,False,back matter or end,96,4,extracted,spot-check only
 C07_EFT,1,,False,front,52,5,review,pending
 C07_EFT,2,,False,front,96,6,extracted,pending
 C07_EFT,3,,False,front,92,18,extracted,spot-check only
 C07_EFT,4,,False,front,92,43,extracted,pending
 C07_EFT,5,,False,contents,55,2,review,spot-check only
-C07_EFT,6,1,False,body candidate,59,18,review,pending
+C07_EFT,6,1,False,body candidate,59,18,review,section source reviewed
 C07_EFT,7,2,True,body candidate,67,34,review,section source reviewed
 C07_EFT,8,3,True,body candidate,88,30,extracted,section source reviewed
 C07_EFT,9,4,True,body candidate,82,26,extracted,section source reviewed

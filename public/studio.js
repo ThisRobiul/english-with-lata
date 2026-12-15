@@ -27,6 +27,7 @@ return show('<div class="hero"><div><div class="cap">Dakhil English　 /　 2026
 function explorer(k){
 let g=state.g,b=bookID(g,k),rows=catalog[b],a=applicable(k)
 let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a target="_blank" rel="noopener noreferrer" href="'+bookLink(a[0])+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
+if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন · শিক্ষক যাচাই বাকি</small></a>'
 rows.forEach(([title,p,type,n],idx)=>{
  if(type==='Back matter'||(k==='Writing')!==type.startsWith('Composition'))return
  let rr=a.filter(l=>l.u===idx+1)
