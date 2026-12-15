@@ -1,0 +1,36 @@
+কথোপকথন থেকে অনুষ্ঠানটির উদ্দেশ্য ও ফলাফল আলাদা করা, ভুল বক্তব্য ঠিক করা এবং গানের আবেদনের সারমর্ম লেখা।|শিল্পীরা কীভাবে দূরের মানুষের পাশে দাঁড়াতে পারেন? অর্থ সংগ্রহ আর মানুষকে কোনো বিষয় জানানো কীভাবে আলাদা?|সংলাপ থেকে আয়োজনের তারিখ, স্থান, উদ্দেশ্য ও ফল সাজাও।|১ আগস্ট ১৯৭১, নিউইয়র্কের ম্যাডিসন স্কয়ার গার্ডেন। বাংলাদেশে মানুষের দুর্ভোগের কথা বিশ্বকে জানানো এবং ত্রাণের জন্য অর্থ ও সমর্থন সংগ্রহ।
+75|A · Opening dialogue|Fahmida’s question|শুক্রবার সন্ধ্যায় টিভিতে বিদেশি একজন গায়ককে বাংলাদেশ নিয়ে গাইতে দেখে ফাহমিদা অবাক হয়। বাবা শিল্পীর নাম ও দেশের কথা জানান। ফাহমিদার পরের প্রশ্ন থেকেই সরাসরি অংশ নেওয়া আর দূরে থেকে সাহায্য করার পার্থক্যটি আসে।|তিনটি ঘরে প্রশ্নের বিষয় রাখো। গায়ক কে, তিনি কেন গেয়েছেন এবং কীভাবে সাহায্য করেছিলেন? বাবা ও মেয়ের ভূমিকায় নিজের ভাষায় কথোপকথন করো।
+singer|সিঙ্গার|গায়ক|noun|ˈsɪŋə|vocalist|—|The singer thanked the audience.|গায়ক দর্শকদের ধন্যবাদ জানালেন।
+thrilled|থ্রিল্ড|রোমাঞ্চিত|adjective|θrɪld|excited|uninterested|We were thrilled to hear the news.|খবরটি শুনে আমরা রোমাঞ্চিত হয়েছিলাম।
+cause|কজ|উদ্দেশ্য বা আদর্শ|noun|kɔːz|shared aim|—|The students worked for a good cause.|শিক্ষার্থীরা একটি ভালো উদ্দেশ্যে কাজ করল।
+What attracts Fahmida’s attention on television?|A foreign singer singing about Bangladesh|A football match|A cooking programme|A weather report|বাংলাদেশ নিয়ে বিদেশি শিল্পীর গান তার আগ্রহ জাগায়।
+Mr Farhad says that the singer was from England.|True|বাবা শিল্পীর পরিচয় দেওয়ার সময় ইংল্যান্ডের কথা বলেন।
+How did Harrison help according to the father?|বাবার মতে হ্যারিসন কীভাবে সাহায্য করেছিলেন?|He helped organise a concert for Bangladesh.|তিনি বাংলাদেশের জন্য কনসার্ট আয়োজন করতে সাহায্য করেন।
+He is a singer, ___ he?|isn’t|doesn’t|wasn’t|ইতিবাচক is-এর প্রশ্নের শেষে নেতিবাচক tag isn’t he হয়।
+
+76|A · Event and impact · A1|An audience and a purpose|এ অংশে অনুষ্ঠানটির স্থান, তারিখ ও দর্শকের আনুমানিক সংখ্যা আছে। বহু শিল্পী একসঙ্গে অংশ নেন। জনসমর্থন এবং ইউনিসেফের ত্রাণ তহবিলে অর্থ সংগ্রহ দুটি আলাদা ফল। ২০১২ সালটি পরবর্তী সম্মানের প্রসঙ্গ, অনুষ্ঠানের বছর নয়।|A1-এ a ভুল, দেশ ইংল্যান্ড। b ভুল, সংলাপ অনুযায়ী তিনি কনসার্টের মাধ্যমে সহায়তা করেন। c ঠিক, প্রায় চল্লিশ হাজার দর্শকের কথা আছে। d ভুল, অন্য খ্যাতিমান শিল্পীরাও ছিলেন। e ঠিক, বিশ্বের দৃষ্টি আকর্ষণ করা হয়।
+concert|কনসার্ট|সংগীতানুষ্ঠান|noun|ˈkɒnsət|musical performance|—|Our school arranged a concert.|আমাদের স্কুল একটি সংগীতানুষ্ঠানের আয়োজন করল।
+musicians|মিউজিশান্‌জ|সংগীতশিল্পীরা|noun|mjuːˈzɪʃənz|music performers|—|Three musicians joined the event.|তিনজন সংগীতশিল্পী অনুষ্ঠানে যোগ দিলেন।
+posthumously|পসচুমাসলি|মরণোত্তরভাবে|adverb|ˈpɒstjʊməsli|after death|during one’s lifetime|The poet was honoured posthumously.|কবিকে মরণোত্তর সম্মান জানানো হয়।
+Which organisation’s relief fund is mentioned in A?|UNICEF|A school club|A museum|A local bank|ত্রাণ তহবিলের সঙ্গে UNICEF-এর নাম আছে।
+The concert and the later honour occurred in the same year.|False|অনুষ্ঠান ১৯৭১ সালে আর পরবর্তী সম্মান ২০১২ সালে।
+What was one effect beyond raising money?|অর্থ সংগ্রহ ছাড়া আর কী ফল হয়েছিল?|More people learned about the crisis.|আরও মানুষ সংকটের কথা জেনেছিলেন।
+The concert was ___ in New York.|held|hold|holding|অনুষ্ঠান আয়োজিত হয়েছিল বোঝাতে was held।
+
+76|B · Song reading through p77 · B1|From a friend’s request to a public appeal|গানের বক্তার কাছে এক বন্ধুর অনুরোধ আসে। অন্যের কষ্ট পুরো অনুভব করতে না পারলেও সাহায্যের চেষ্টা করা যায়। এরপর বক্তা শ্রোতাদের কাছে সম্মিলিতভাবে এগিয়ে আসার আবেদন জানান। পরের অংশে পুনরাবৃত্তি আবেদনটিকে জোরালো করেছে।|বই থেকে নিজে পাঠ করো। B1-এ প্রথম ঘরে সহায়তার ক্রিয়া support, দ্বিতীয়তে বহুবচন problems, পরের দুটিতে stand beside এবং come forward-এর সূত্র ধরো। নিজের দুই বাক্যে সারমর্ম বলো। গানের পঙ্‌ক্তি কপি করার প্রয়োজন নেই।
+distress|ডিস্ট্রেস|গভীর দুর্দশা|noun|dɪˈstres|suffering|comfort|The letter described their distress.|চিঠিতে তাদের দুর্দশা বর্ণনা করা হয়েছিল।
+relieve|রিলিভ|লাঘব করা|verb|rɪˈliːv|ease|worsen|Their kindness helped relieve our worries.|তাঁদের সহৃদয়তা আমাদের দুশ্চিন্তা কমাতে সাহায্য করল।
+support|সাপোর্ট|সহযোগিতা করা|verb|səˈpɔːt|assist|oppose|We support the school project.|আমরা স্কুলের প্রকল্পে সহযোগিতা করি।
+Who first brings the need for help to the speaker’s attention?|A friend|A teacher|A shopkeeper|A pilot|মূল আবেদনের সূচনা বন্ধুর কাছ থেকে।
+The appeal stays limited to a private conversation.|False|পরে বক্তা শ্রোতাদেরও আহ্বান জানান।
+What does the speaker ask others to do?|বক্তা অন্যদের কী করতে বলেন?|He asks people to help those in distress.|তিনি দুর্দশাগ্রস্ত মানুষের পাশে দাঁড়াতে বলেন।
+We can stand ___ people in need.|beside|amongst of|into|stand beside এখানে পাশে থাকার অর্থ দেয়।
+
+77|B2 · Group discussion|A song and a memory|B2-তে নিজের জানা বাংলা গানের বিষয়ে আলোচনা। গানের নাম, বিষয়, শিল্পী, প্রথম শোনার জায়গা ও অনুভূতি আলাদা তথ্য। শিল্পী নিয়ে সন্দেহ থাকলে নির্ভরযোগ্য রেকর্ড দেখে শিক্ষককে জানাও।|দলে গানের নাম ও বিষয় বলো। বইয়ের প্রথম পঙ্‌ক্তি নিয়ে আলোচনাটি শ্রেণিতে করো। অনলাইনে গানের কথা প্রকাশ কোরো না। নিজের উত্তর শুরু করতে পারো এভাবে — I first heard it at school. It made me think about courage.
+inspired|ইনস্পায়ার্ড|অনুপ্রাণিত করেছিল|verb|ɪnˈspaɪəd|encouraged|discouraged|The story inspired our class.|গল্পটি আমাদের শ্রেণিকে অনুপ্রাণিত করেছিল।
+group|গ্রুপ|দল|noun|ɡruːp|team|—|Our group chose a topic.|আমাদের দল একটি বিষয় বেছে নিল।
+song|সং|গান|noun|sɒŋ|piece of vocal music|—|We discussed a song in class.|আমরা শ্রেণিতে একটি গান নিয়ে আলোচনা করলাম।
+Which B2 prompt calls for a personal reaction?|How does the song make you feel?|Who sings it?|What is its name?|Who wrote it?|নিজের অনুভূতির প্রশ্নে ব্যক্তিগত প্রতিক্রিয়া প্রয়োজন।
+B2 invites discussion of a Bangla song.|True|বাংলা গানের প্রসঙ্গেই দলীয় কাজটি দেওয়া হয়েছে।
+How can you mention your first listening experience?|প্রথম শোনার অভিজ্ঞতা কীভাবে বলবে?|I first heard it at a school event.|আমি প্রথম একটি স্কুলের অনুষ্ঠানে গানটি শুনেছিলাম।
+Where did you first ___ it?|hear|heard|hears|did-এর পরে hear হয়।
