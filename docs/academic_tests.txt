@@ -36,3 +36,4 @@ PASS C06_GC 5 4 cards 12 route-width checks 14 questions
 PASS C06_GC 6 6 cards 18 route-width checks 20 questions
 PASS C06_GC 7 2 cards 6 route-width checks 8 questions
 PASS C06_GC 8 5 cards 15 route-width checks 17 questions
+PASS C06_GC 9 11 new models 33 route-width checks, local draft restore

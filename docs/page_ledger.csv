@@ -200,19 +200,19 @@ C06_GC,84,79,True,body candidate,95,34,extracted,section source reviewed
 C06_GC,85,80,True,body candidate,87,22,extracted,section source reviewed
 C06_GC,86,81,False,body candidate,97,1,extracted,section source reviewed
 C06_GC,87,82,False,body candidate,66,4,review,section source reviewed
-C06_GC,88,83,True,body candidate,87,21,extracted,pending
-C06_GC,89,84,True,body candidate,88,31,extracted,pending
-C06_GC,90,85,True,body candidate,89,26,extracted,pending
-C06_GC,91,86,True,body candidate,90,26,extracted,pending
-C06_GC,92,87,True,body candidate,94,24,extracted,pending
-C06_GC,93,88,True,body candidate,92,29,extracted,pending
-C06_GC,94,89,True,body candidate,95,28,extracted,pending
-C06_GC,95,90,True,body candidate,89,27,extracted,pending
-C06_GC,96,91,True,body candidate,88,24,extracted,pending
-C06_GC,97,92,True,body candidate,92,24,extracted,pending
-C06_GC,98,93,True,body candidate,94,26,extracted,pending
-C06_GC,99,94,True,body candidate,94,33,extracted,pending
-C06_GC,100,95,True,body candidate,93,25,extracted,pending
+C06_GC,88,83,True,body candidate,87,21,extracted,section source reviewed
+C06_GC,89,84,True,body candidate,88,31,extracted,section source reviewed
+C06_GC,90,85,True,body candidate,89,26,extracted,section source reviewed
+C06_GC,91,86,True,body candidate,90,26,extracted,section source reviewed
+C06_GC,92,87,True,body candidate,94,24,extracted,section source reviewed
+C06_GC,93,88,True,body candidate,92,29,extracted,section source reviewed
+C06_GC,94,89,True,body candidate,95,28,extracted,section source reviewed
+C06_GC,95,90,True,body candidate,89,27,extracted,section source reviewed
+C06_GC,96,91,True,body candidate,88,24,extracted,section source reviewed
+C06_GC,97,92,True,body candidate,92,24,extracted,section source reviewed
+C06_GC,98,93,True,body candidate,94,26,extracted,section source reviewed
+C06_GC,99,94,True,body candidate,94,33,extracted,section source reviewed
+C06_GC,100,95,True,body candidate,93,25,extracted,section source reviewed
 C06_GC,101,96,True,body candidate,95,31,extracted,pending
 C06_GC,102,97,True,body candidate,96,28,extracted,pending
 C06_GC,103,98,True,body candidate,86,35,extracted,pending

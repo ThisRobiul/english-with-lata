@@ -111,6 +111,8 @@ for r in records:
             )
 from eft import extend
 
+import writing6
+writing6.expand(records, add)
 from gc_lessons import expand
 expand(records, add)
 extend(add, catalog, records)
@@ -145,7 +147,7 @@ with open("docs/coverage.csv", "w") as f:
                     "reference only",
                     (
                         "Ready for Teacher Review"
-                        if any(x.get("guide") for x in a)
+                        if any(x.get("review") for x in a)
                         else "pending"
                     ),
                     "partial" if a else "not mapped",
