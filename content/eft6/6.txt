@@ -1,0 +1,37 @@
+খাবার সম্পর্কে প্রশ্ন করা, স্বাদ ও গন্ধ বর্ণনা এবং অভ্যাস, চলমান কাজ ও অনুভূতির জন্য উপযুক্ত ক্রিয়া বাছাই করা।|বাড়ি ফিরে রান্নার গন্ধ পেলে কীভাবে খাবারের নাম জানতে চাইবে? স্বাদ না নেওয়া পর্যন্ত কোন তথ্যটি জানা যায় না?|ব্যক্তি, নিয়মিত কাজ ও আজকের কাজের ছক বানাও। মিলা, তার বাবা ও শিখা বানুকে রাখো।|মিলা মাদ্রাসায় পড়ে, আজ দুইটার সময় ফিরেছে। বাবা মাঝেমধ্যে শনিবার রান্না করেন, আজ মোরগপোলাও করছেন। শিখা বানু খাবার পরিবেশন করেন, আজ পুডিং বানাচ্ছেন।
+17|A · Opening paragraph|Saturday at home|মিলার মাদ্রাসা শনিবার খোলা থাকলেও বাবার সাপ্তাহিক ছুটি। দুইটার দৃশ্যটিতে মা টেবিল গুছাচ্ছেন, দুই ছোট বোন খেলছে। ঘণ্টার শব্দে মিলা ফেরার মুহূর্তটি বোঝা যায়।|দিন, সময়, ফিরে আসা ব্যক্তি ও ঘরের কাজ চারটি ঘরে লেখো। sometimes থাকায় বাবা প্রতি শনিবারই রান্না করেন বলা যাবে কি?
+weekly|উইকলি|সাপ্তাহিক|adjective|ˈwiːkli|once a week|—|We have a weekly meeting.|আমাদের সাপ্তাহিক সভা হয়।
+sometimes|সামটাইম্‌জ|মাঝেমধ্যে|adverb|ˈsʌmtaɪmz|occasionally|never|I sometimes help in the kitchen.|আমি মাঝেমধ্যে রান্নাঘরে সাহায্য করি।
+doorbell|ডোরবেল|দরজার ঘণ্টা|noun|ˈdɔːbel|bell at the door|—|I heard the doorbell ring.|আমি দরজার ঘণ্টা বাজতে শুনলাম।
+Who is getting the table ready?|Mila’s mother|Mila’s father|Mila|A neighbour|মা টেবিল গুছাচ্ছেন আর বাবা রান্নাঘরে আছেন।
+Saturday is a holiday for both Mila and her father.|False|মাদ্রাসা খোলা। ছুটি বাবার।
+When is Mila expected home?|মিলার ফেরার সময় কখন?|She is expected at two in the afternoon.|দুপুর দুইটায় তার ফেরার কথা।
+Her two sisters ___ in the living room now.|are playing|is playing|plays|দুই বোন বহুবচন। এখনকার কাজ বলে are playing।
+
+17|A · Dialogue · A1–A2 p18|Smell first, taste later|মিলার প্রশ্নের জবাবে মা শনিবারের কথা মনে করিয়ে দেন। রান্নাঘরে যাওয়ার পর গন্ধ থেকে আগ্রহ জাগে। বাবা আগে হাত ধোয়ার নিয়ম মনে করান। খাবার মুখে নেওয়ার পর মিলা স্বাদ বর্ণনা করতে পারে।|A1-এর জন্য পছন্দের খাবার, খাওয়ার জায়গা, রান্নাকারী ও স্বাদ নিয়ে বলো। A2-তে তিন ভূমিকায় বলো। Can I taste it? বলার সময় স্বর একটু ওঠাও। What is it? বলার শেষে স্বর নামাও।
+dish|ডিশ|রান্না করা পদ|noun|dɪʃ|prepared food|—|This fish dish is popular.|মাছের এই পদটি জনপ্রিয়।
+delicious|ডিলিশাস|সুস্বাদু|adjective|dɪˈlɪʃəs|tasty|unpleasant-tasting|The soup is delicious.|সুপটি সুস্বাদু।
+smells|স্মেল্‌জ|গন্ধ লাগে|verb|smelz|has a scent|—|The rice smells wonderful.|ভাতের চমৎকার গন্ধ আসছে।
+rule|রুল|নিয়ম|noun|ruːl|instruction|—|We follow the same rule at home.|বাড়িতেও আমরা একই নিয়ম মানি।
+Why does Mila have to wait before tasting the food?|She must wash her hands|She must finish reading|The shop is closed|Her father is out|খাবার দেওয়ার আগে বাবা হাত ধুতে বলেন।
+Mila recognises a pleasant smell before tasting the dish.|True|রান্নাঘরে গিয়েই প্রথমে গন্ধের কথা বলে।
+What has her father prepared?|বাবা কী রান্না করেছেন?|He has cooked moragpolau, a favourite of Mila’s.|তিনি মিলার পছন্দের মোরগপোলাও রান্না করেছেন।
+The food tastes ___ .|good|well|deliciously|স্বাদ কেমন বোঝাতে linking verb tastes-এর পরে বিশেষণ good লাগে।
+
+18|A3 · Six verb choices|Choosing a sense verb|কাউকে চেনা, কোনো কিছুর চেহারা, পছন্দ, দেখা, গন্ধ ও ইচ্ছা বোঝাতে ছয়টি ক্রিয়ার অর্থ আলাদা করো। কর্তা একবচন কি না এবং আগে can আছে কি না দেখো।|বইয়ের ছয় ঘর মিলিয়ে নাও। a know, b looks, c likes, d see, e smells, f wants। বক্তার উদ্দেশ্য বদলালে c ও f-এ বিকল্প ভাবা যায়। কোনটিতে পছন্দ, কোনটিতে ইচ্ছা তা বলো।
+know|নো|চেনা|verb|nəʊ|be familiar with|—|I know our new neighbour.|আমি আমাদের নতুন প্রতিবেশীকে চিনি।
+look|লুক|দেখতে লাগা|verb|lʊk|appear|—|These mangoes look fresh.|আমগুলো দেখতে টাটকা লাগছে।
+want|ওয়ন্ট|চাওয়া|verb|wɒnt|wish for|—|I want a glass of water.|আমি এক গ্লাস পানি চাই।
+Which verb describes the appearance of a dress?|Look|Hear|Taste|Know|পোশাক কেমন দেখায় তা look দিয়ে বোঝানো যায়।
+After can we use sees with a singular subject.|False|can-এর পর মূল ক্রিয়া see বসে।
+Why does smells end in s in the flower example?|ফুলের বাক্যে smells-এ s কেন?|The subject is one flower and there is no modal verb.|একটি ফুল একবচন এবং আগে কোনো modal নেই।
+My brother can ___ the butterfly.|see|sees|seeing|কর্তা একবচন হলেও can-এর পরে see হয়।
+
+18|A4 · Restaurant paragraph|A different day at the restaurant|চট্টগ্রামের রেস্তোরাঁয় শিখা বানুর স্বাভাবিক কাজ আর আজকের দায়িত্ব আলাদা। প্রধান বাবুর্চি অসুস্থ বলে আজ তিনি রান্নাঘরে সাহায্য করছেন। পুডিং বানাতে বানাতে ছেলের কথা ভাবছেন। ছেলের পছন্দ আর নিজের ইচ্ছা চলমান কাজ নয়। শেষে কারও ডাক তাঁর মনোযোগ ফেরায়।|পছন্দগুলো মিলিয়ে যুক্তি বলো। works নিয়মিত কাজ। is helping, is making ও is thinking বর্তমান কাজ বা ভাবনা। loves ও wants অবস্থা। hears হঠাৎ শোনা। গল্পের ঘটনার ধারায় says। অন্য কোনো রেস্তোরাঁর কর্মীর স্বাভাবিক ও আজকের কাজ নিয়ে দুটি বাক্য লেখো।
+waitress|ওয়েইট্রেস|খাবার পরিবেশনকারী নারী|noun|ˈweɪtrəs|server|—|The waitress brought a menu.|পরিবেশিকা খাবারের তালিকা আনলেন।
+suddenly|সাডেনলি|হঠাৎ|adverb|ˈsʌdənli|unexpectedly|gradually|The music suddenly stopped.|গান হঠাৎ থেমে গেল।
+oven|আভেন|বেক করার চুলা|noun|ˈʌvən|baking chamber|—|The cake is in the oven.|কেকটি ওভেনে আছে।
+What brings Shikha Banu into the kitchen today?|The chief cook is ill|Her son is visiting|The restaurant has closed|She has lost an order|প্রধান বাবুর্চি অসুস্থ হওয়ায় তিনি সহায়তা করছেন।
+Shikha Banu is thinking about her son while preparing pudding.|True|পুডিং বানানোর সময় প্রিয়ামের পছন্দের কথা মনে পড়ে।
+Why would she like to make pudding at home?|বাড়িতে পুডিং বানাতে চান কেন?|Her son Priyam loves it.|তাঁর ছেলে প্রিয়াম পুডিং ভালোবাসে।
+Today she ___ the cooks with their work.|is helping|help|are helping|আজকের সাময়িক দায়িত্ব বোঝাতে she-এর সঙ্গে is helping।

@@ -20,8 +20,8 @@ C06_EFT,18,13,False,body candidate,65,26,review,section source reviewed
 C06_EFT,19,14,True,body candidate,81,29,extracted,section source reviewed
 C06_EFT,20,15,True,body candidate,93,26,extracted,section source reviewed
 C06_EFT,21,16,True,body candidate,90,21,extracted,section source reviewed
-C06_EFT,22,17,False,body candidate,91,27,extracted,pending
-C06_EFT,23,18,True,body candidate,89,30,extracted,pending
+C06_EFT,22,17,False,body candidate,91,27,extracted,section source reviewed
+C06_EFT,23,18,True,body candidate,89,30,extracted,section source reviewed
 C06_EFT,24,19,True,body candidate,83,27,extracted,pending
 C06_EFT,25,20,True,body candidate,81,17,extracted,pending
 C06_EFT,26,21,False,body candidate,81,30,extracted,pending
