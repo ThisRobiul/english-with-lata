@@ -128,9 +128,22 @@ C06_EFT-33-3938e6c1,C06_EFT,The Garden,A guess in the dark,A · Advice,96,101,se
 C06_EFT-33-71b3f89c,C06_EFT,The Garden,Four ways to offer comfort,A · Sequence,97,102,section,9,3
 C06_EFT-33-3ef90c36,C06_EFT,The Garden,Evidence of growth,A · Ending on p99 · A1,98,103,section,9,3
 C06_EFT-33-3b718f49,C06_EFT,The Garden,Pair words and mark speech,A2 · A3 · A4 · A5,100,105,section,9,3
-C06_GC-1-4ac73437,C06_GC,Parts of Speech,Noun,Grammar,1,,TOC topic only,2,0
-C06_GC-1-1b17876a,C06_GC,Parts of Speech,Countable and uncountable nouns,Grammar,1,,TOC topic only,2,0
-C06_GC-1-8a2abafd,C06_GC,Parts of Speech,Pronouns,Grammar,1,,TOC topic only,2,0
+C06_GC-1-4ac73437,C06_GC,Parts of Speech,Noun,A–B,1,6,section,5,0
+C06_GC-1-1b17876a,C06_GC,Parts of Speech,Countable and uncountable nouns,A–C · pp 4–6,4,9,section,5,0
+C06_GC-1-8a2abafd,C06_GC,Parts of Speech,Pronouns,A–B · pp 7–9,7,12,section,5,0
+C06_GC-1-8dd48859,C06_GC,Parts of Speech,Singular and plural,C–F · pp 2–4,2,7,section,3,0
+C06_GC-1-0505cdd5,C06_GC,Parts of Speech,When counting changes meaning,D · i–ii · pp 6–7,6,11,section,3,0
+C06_GC-1-6e320892,C06_GC,Parts of Speech,Adjective positions,A–B · pp 9–10,9,14,section,3,0
+C06_GC-1-be028a7a,C06_GC,Parts of Speech,Degrees of comparison,C · pp 10–11,10,15,section,3,0
+C06_GC-1-a7b83abd,C06_GC,Parts of Speech,Action and regular verbs,A–B · pp 11–13,11,16,section,3,0
+C06_GC-1-eb321fd5,C06_GC,Parts of Speech,Irregular forms,B · pp 14–15,14,19,section,3,0
+C06_GC-1-028b6aa2,C06_GC,Parts of Speech,Auxiliary verbs,A–B · pp 15–16,15,20,section,3,0
+C06_GC-1-008adaab,C06_GC,Parts of Speech,Modals in context,C–D · pp 17–19,17,22,section,3,0
+C06_GC-1-127c701b,C06_GC,Parts of Speech,"Time, place and manner",A–C · pp 19–21,19,24,section,3,0
+C06_GC-1-12183af2,C06_GC,Parts of Speech,Degree and sequence,D–F · pp 21–22,21,26,section,3,0
+C06_GC-1-64eb87ec,C06_GC,Parts of Speech,Prepositions of time and place,A–D · pp 22–24,22,27,section,3,0
+C06_GC-1-2d143547,C06_GC,Parts of Speech,Connecting ideas,A–B · pp 24–25,24,29,section,3,0
+C06_GC-1-a7e5da54,C06_GC,Parts of Speech,Interjections,C–D,25,30,section,3,0
 C06_GC-2-08cbaf21,C06_GC,The Tenses,Time and tense,Grammar,26,,TOC topic only,2,0
 C06_GC-3-c000674d,C06_GC,"Articles: a, an, the",Articles and sound,Grammar,40,,TOC topic only,2,0
 C06_GC-4-215345b8,C06_GC,Possessives,Whose is it?,Grammar,46,,TOC topic only,2,0
