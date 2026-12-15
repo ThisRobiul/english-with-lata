@@ -189,17 +189,17 @@ C06_GC,73,68,True,body candidate,94,32,extracted,section source reviewed
 C06_GC,74,69,True,body candidate,87,24,extracted,section source reviewed
 C06_GC,75,70,True,body candidate,95,33,extracted,section source reviewed
 C06_GC,76,71,True,body candidate,89,32,extracted,section source reviewed
-C06_GC,77,72,True,body candidate,87,25,extracted,pending
-C06_GC,78,73,True,body candidate,95,26,extracted,pending
-C06_GC,79,74,True,body candidate,94,27,extracted,pending
-C06_GC,80,75,True,body candidate,91,26,extracted,pending
-C06_GC,81,76,True,body candidate,91,22,extracted,pending
-C06_GC,82,77,True,body candidate,86,26,extracted,pending
-C06_GC,83,78,True,body candidate,89,25,extracted,pending
-C06_GC,84,79,True,body candidate,95,34,extracted,pending
-C06_GC,85,80,True,body candidate,87,22,extracted,pending
-C06_GC,86,81,False,body candidate,97,1,extracted,pending
-C06_GC,87,82,False,body candidate,66,4,review,pending
+C06_GC,77,72,True,body candidate,87,25,extracted,section source reviewed
+C06_GC,78,73,True,body candidate,95,26,extracted,section source reviewed
+C06_GC,79,74,True,body candidate,94,27,extracted,section source reviewed
+C06_GC,80,75,True,body candidate,91,26,extracted,section source reviewed
+C06_GC,81,76,True,body candidate,91,22,extracted,section source reviewed
+C06_GC,82,77,True,body candidate,86,26,extracted,section source reviewed
+C06_GC,83,78,True,body candidate,89,25,extracted,section source reviewed
+C06_GC,84,79,True,body candidate,95,34,extracted,section source reviewed
+C06_GC,85,80,True,body candidate,87,22,extracted,section source reviewed
+C06_GC,86,81,False,body candidate,97,1,extracted,section source reviewed
+C06_GC,87,82,False,body candidate,66,4,review,section source reviewed
 C06_GC,88,83,True,body candidate,87,21,extracted,pending
 C06_GC,89,84,True,body candidate,88,31,extracted,pending
 C06_GC,90,85,True,body candidate,89,26,extracted,pending
