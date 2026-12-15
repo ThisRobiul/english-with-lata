@@ -1,4 +1,5 @@
 # English with Lota
+> V3 review branch only. Production is still on the prior release. [Review evidence and remaining gates](docs/V3_REVIEW.md).
 
 [Learning site](https://english.shebayan.com/) · [Private classroom](https://english.shebayan.com/classroom/login) · [Case study](docs/CASE_STUDY.md) · [QA](docs/QA_REPORT.md)
 
@@ -15,10 +16,12 @@ Use Python 3.12, a fresh virtual environment and Node 24 for tests. Run from the
 ```sh
 python -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt pytest beautifulsoup4
+python -m pip install -r requirements.txt pytest beautifulsoup4 playwright
 python build.py
+python course.py
 node tests/learn.cjs
 python -m pytest -q
+CHROME=/path/to/chromium python tests/screens.py
 python -m http.server 8080 --bind 127.0.0.1 --directory public
 ```
 

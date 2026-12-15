@@ -49,6 +49,21 @@ def test_classroom():
         paper=1,
     )
     assert b"hidden-note" not in student.get("/").data
+    for flags in [{}, {"original": "yes"}, {"reviewed": "yes"}]:
+        send(
+            teacher,
+            "/post",
+            400,
+            previous=1,
+            title="blocked",
+            body="pending",
+            status="published",
+            grade=6,
+            paper=1,
+            **flags
+        )
+    with app.app_context():
+        assert db.session.get(Post, 1).status == "draft" and Post.query.count() == 1
     send(
         teacher,
         "/post",
@@ -56,6 +71,8 @@ def test_classroom():
         title="shown-note",
         body="<script>inert</script>",
         status="published",
+        original="yes",
+        reviewed="yes",
         grade=6,
         paper=1,
     )

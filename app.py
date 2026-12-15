@@ -494,6 +494,12 @@ def invite():
 @app.post("/post")
 def post():
     guard(True)
+    protected = request.form.get("status") in ("teacher_reviewed", "published")
+    if protected and (
+        request.form.get("original") != "yes" or request.form.get("reviewed") != "yes"
+    ):
+        flash("শিক্ষক যাচাই ও মৌলিক লেখার নিশ্চয়তা প্রয়োজন। অনিশ্চিত হলে খসড়া রাখুন।")
+        return view("error", code=400), 400
     prev = None
     if request.form.get("previous"):
         prev = get(Post, num("previous"))
@@ -517,7 +523,11 @@ def post():
             status=status,
         )
     )
-    audit("content " + status)
+    db.session.flush()
+    if protected:
+        audit("teacher attested original " + status)
+    else:
+        audit("content " + status)
     db.session.commit()
     return go()
 
