@@ -1,0 +1,36 @@
+চিঠির লেখক ও প্রাপক শনাক্ত করা, বিভিন্ন দেশের তথ্য ক্রমানুসারে সাজানো ও বিশ্বনাগরিকের ধারণা ব্যাখ্যা করা।|বিদেশে না গিয়েও অন্য সংস্কৃতির মানুষের সঙ্গে কীভাবে পরিচিত হওয়া যায়?|আশারের জীবনের পাঁচটি দেশের নাম ও ভূমিকা সময়ক্রমে লেখো।|ইন্দোনেশিয়ায় জন্ম, সিঙ্গাপুরে স্কুল, ডেনমার্কে স্কুলের পড়া শেষ, যুক্তরাষ্ট্রে বিশ্ববিদ্যালয়ের দুটি ডিগ্রি, কঙ্গোতে শিক্ষা নিয়ে স্বেচ্ছাসেবা।
+68|A · B letter opening|A letter from Congo|প্রথমে ছবিতে দল ও শিশুদের দৃশ্য দেখে কী ঘটছে আলোচনা করো। রেজা সোহানের চিঠির জবাব দিতে দেরির কারণ বলেন। এরপর মধ্য আফ্রিকার কঙ্গো, সেখানকার সমস্যা ও মানুষকে সহায়তার বিভিন্ন কাজ বর্ণনা করেন।|চিঠির শুরু ও পরের পৃষ্ঠার স্বাক্ষর দেখে প্রাপক আর লেখক শনাক্ত করো। খাদ্য, পানি, থাকার জায়গা ও শিক্ষা নিয়ে পাঠে কারা কী করছেন তা দুই বাক্যে লেখো।
+resources|রিসোর্সিজ|সম্পদ|noun|rɪˈzɔːsɪz|available assets|—|We discussed the country’s natural resources.|আমরা দেশের প্রাকৃতিক সম্পদ নিয়ে আলোচনা করলাম।
+maintain|মেইনটেইন|বজায় রাখা|verb|meɪnˈteɪn|keep up|neglect|We maintain a quiet reading space.|আমরা পড়ার জায়গায় শান্ত পরিবেশ বজায় রাখি।
+distribute|ডিস্ট্রিবিউট|বিতরণ করা|verb|dɪˈstrɪbjuːt|hand out|collect|We distribute books at school.|আমরা স্কুলে বই বিতরণ করি।
+Where does Uncle Reza place Congo?|Central Africa|South Asia|Northern Europe|South America|চিঠির প্রথম অনুচ্ছেদে মধ্য আফ্রিকার কথা আছে।
+Sohan is writing this particular letter to Reza.|False|সম্বোধন সোহানকে, শেষে রেজার স্বাক্ষর।
+Why was the reply delayed?|জবাব পেতে দেরি হলো কেন?|Reza was very busy with his work.|রেজা কাজে ব্যস্ত ছিলেন।
+I received your letter ___ week.|last|next|tomorrow|received অতীত। last week আগের সপ্তাহ বোঝায়।
+
+68|B · Ashar’s journey through p69|Learning across countries|আশার সান্তোসোর জন্মস্থান, ছোটবেলার স্কুল আর উচ্চশিক্ষার দেশ আলাদা। আট বছর বয়সে পরিবার নিয়ে প্রথম স্থানান্তর। বর্তমানে তিনি বিভিন্ন দেশের মানুষের সঙ্গে একটি স্বেচ্ছাসেবী দলে কাজ করছেন।|চিঠির তথ্য থেকে মানচিত্রে পাঁচটি দেশ খুঁজে নাও। দলের ten other members আর মোট সদস্য এক নয়। আশারসহ মোট এগারোজন।
+enrolled|এনরোল্ড|ভর্তি হয়েছিল|verb|ɪnˈrəʊld|registered|withdrew|She enrolled in an art course.|সে একটি শিল্পকলার কোর্সে ভর্তি হয়েছিল।
+voluntary|ভলান্টারি|স্বেচ্ছাসেবামূলক|adjective|ˈvɒləntəri|done by choice|compulsory|The club organises voluntary work.|ক্লাবটি স্বেচ্ছাসেবামূলক কাজ আয়োজন করে।
+community|কমিউনিটি|স্থানীয় জনগোষ্ঠী|noun|kəˈmjuːnəti|local group|—|Our community built a library.|এলাকার মানুষ একটি গ্রন্থাগার গড়ে তুলেছেন।
+Where did Ashar finish his school education?|Denmark|Indonesia|Congo|The United States|বিশ্ববিদ্যালয়ের পড়া যুক্তরাষ্ট্রে হলেও স্কুল শেষ করেন ডেনমার্কে।
+Ashar moved to Singapore when he was eight.|True|শৈশবের দেশ বদলের সঙ্গে আট বছর বয়সের উল্লেখ আছে।
+What is Ashar’s main responsibility in Congo?|কঙ্গোতে আশারের মূল দায়িত্ব কী?|He looks after children’s education at a community school.|স্থানীয় স্কুলে শিশুদের শিক্ষার দেখাশোনা করেন।
+He ___ to Singapore with his parents.|moved|move|moving|নির্দিষ্ট অতীতের স্থানান্তর বোঝাতে moved হয়।
+
+69|B · Closing conversation · B1 · B2–B3 p70|What makes a global citizen?|নানা মানুষের ভাষা, পরিবার ও আশা জানার আনন্দের কথা বলেন আশার। রেজা তাঁর ভ্রমণ দেখে মুগ্ধ হলেও আশারের কথায় আরেকটি দিক আছে। ভিন্ন দেশের মানুষও একই মানবপরিবারের অংশ।|B1-এ challenging/difficult, maintain/keep up, graduation/university degree, clash/fight, global/international বইয়ের জোড়া। graduation সাধারণত পড়া শেষ করা বা সমাবর্তনও বোঝায়। B2-তে নিজের মতের কারণ দাও। B3-এর পাঁচটি প্রশ্নের বিষয় রাখো শৈশব, ভাষা, স্কুল, সহকর্মী ও ভবিষ্যৎ।
+global|গ্লোবাল|বিশ্বব্যাপী|adjective|ˈɡləʊbəl|worldwide|local|Music can reach a global audience.|গান বিশ্বজুড়ে শ্রোতাদের কাছে পৌঁছাতে পারে।
+aspirations|অ্যাসপিরেইশন্‌জ|আকাঙ্ক্ষা|noun|ˌæspəˈreɪʃənz|hopes|—|The students shared their aspirations.|শিক্ষার্থীরা নিজেদের আকাঙ্ক্ষা জানাল।
+impressed|ইমপ্রেস্ট|মুগ্ধ|adjective|ɪmˈprest|admiring|unimpressed|I was impressed by her kindness.|তাঁর সদয় আচরণে আমি মুগ্ধ হলাম।
+Who uses a special global nickname for Ashar in the letter?|Reza and his companions|Only Sohan|A shopkeeper|His childhood teacher|রেজা দলটির কথা বলতে we ব্যবহার করেছেন।
+Ashar thinks only people with foreign degrees belong to humanity.|False|আশার সবাইকে একই মানবপরিবারের সদস্য মনে করেন।
+What would you ask about Ashar’s work?|আশারের কাজ নিয়ে কী প্রশ্ন করা যায়?|How do you help children who speak different languages?|ভিন্ন ভাষার শিশুদের তুমি কীভাবে সাহায্য করো?
+We ___ all part of the same human family.|are|is|am|we-এর সঙ্গে are ব্যবহৃত হয়।
+
+70|C · Listening cloze|Distance and the news|এখানে global village আক্ষরিক গ্রামের নাম নয়। দূরের ঘটনার খবর দ্রুত পেলে মানুষের অভিজ্ঞতা কাছাকাছি মনে হয়। প্রথম দিকে টেলিফোন ও টিভি এবং শেষ দিকে কম্পিউটার ও ইন্টারনেটের প্রসঙ্গ আলাদা করো।|মুদ্রিত কথাগুলো দেখে একটি ঘরে সাল, অন্য ঘরে যোগাযোগের মাধ্যম বসতে পারে কোথায় তা ভাবো। অডিও ছাড়া অনুপস্থিত সাল ও শব্দকে সঠিক উত্তর ধরবে না। স্বতন্ত্র প্রশ্নের জন্য বন্যার খবরের উদাহরণটি পড়ো।
+media|মিডিয়া|গণমাধ্যম|noun|ˈmiːdiə|communication channels|—|The media reported the event.|গণমাধ্যম ঘটনাটির খবর দিল।
+distant|ডিস্ট্যান্ট|দূরের|adjective|ˈdɪstənt|faraway|nearby|News arrived from a distant village.|দূরের গ্রাম থেকে খবর এল।
+suffering|সাফারিং|দুর্ভোগ|noun|ˈsʌfərɪŋ|distress|relief|The report described people’s suffering.|প্রতিবেদনটি মানুষের দুর্ভোগের কথা বলল।
+Which event is used as a television news example in C?|A flood|A school play|A football match|A book fair|দূরদেশের বন্যার খবরের উল্লেখ মুদ্রিত আছে।
+The passage discusses the Internet towards the end.|True|শেষের অংশে বিশ্বব্যাপী সংযোগের প্রসঙ্গ এসেছে।
+Why can distant news feel close?|দূরের খবর কাছের মনে হয় কেন?|We can see events while they are happening.|ঘটনার সময়েই আমরা দৃশ্য দেখতে পারি।
+The news ___ on television.|is|are|were|news শেষের s সত্ত্বেও একবচন হিসেবে ব্যবহৃত হয়।
