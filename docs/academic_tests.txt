@@ -31,3 +31,4 @@ PASS 33 6 blocks 18 words 54 questions 18 route-width checks, matching, notes, p
 PASS C06_GC 1 16 cards 48 route-width checks 54 questions
 PASS C06_GC 2 9 cards 27 route-width checks 29 questions
 PASS C06_GC 3 4 cards 12 route-width checks 14 questions
+PASS C06_GC 4 3 cards 9 route-width checks 11 questions
