@@ -1,0 +1,18 @@
+ছন্দে ক্রিয়াপদে জোর দেওয়া, প্রসঙ্গ থেকে সূত্র খুঁজে নেওয়া এবং শোনা তথ্য ও অনুমান আলাদা করা।|কোনো রহস্যের উত্তর না পেলে একটু থেমে কী দেখবে আর কী শুনবে?|B-তে দৃশ্যমান সূত্র থেকে সময়, জিনিস, শ্রোতা এবং অসুবিধা লেখো।|গত সপ্তাহ, ছোট সাদা বোর্ড ও চক, শিক্ষক, লেখার সময় চক বারবার ভাঙা ও কবজি অবশ লাগা। ফাঁকা ঘরের নির্দিষ্ট শব্দ অডিও ছাড়া যাচাই হয়নি।
+60|A · A1|A rule for finding clues|চার লাইনের ছড়ায় তিনটি ছোট নির্দেশ প্রথমে রাস্তা পার হওয়ার পরিচিত প্রসঙ্গ মনে করায়। শেষে একই তিনটি কাজ অন্যভাবে কাজে লাগানোর কথা আসে। সূত্র পেতে তাড়াহুড়া না করে চারপাশে মনোযোগ দিতে হয়।|শিরোনামের তিনটি ক্রিয়ায় আলাদা জোর দিয়ে পড়ো। use ও clues-এর শেষে কোন ধ্বনি মেলে শোনো। সঙ্গীকে একটি হারানো খাতা খোঁজার উদাহরণ দিয়ে নিজের ব্যাখ্যা বলো।
+clues|ক্লুজ|সূত্রগুলো|noun|kluːz|hints|—|We found clues in the drawing.|আমরা ছবিতে সূত্র পেলাম।
+cross|ক্রস|পার হওয়া|verb|krɒs|go across|—|The characters cross a bridge.|চরিত্রগুলো সেতু পার হয়।
+listen|লিসন|মন দিয়ে শোনা|verb|ˈlɪsən|pay attention to sound|ignore|I listen to the final sound.|আমি শেষ ধ্বনিটি মন দিয়ে শুনি।
+What is the second use of the rule in the verse?|Finding clues|Cooking lunch|Counting money|Writing a date|শেষ লাইনে সূত্র খোঁজার প্রসঙ্গ এসেছে।
+The three words in the title can each give an instruction.|True|তিনটিই মূল ক্রিয়া হিসেবে নির্দেশ দিতে পারে।
+Why might someone pause while looking for clues?|সূত্র খোঁজার সময় একটু থামা কেন দরকার হতে পারে?|A pause can help us notice a small detail.|থামলে ছোট কোনো তথ্য চোখে পড়তে পারে।
+Listen ___ the last sound.|to|at|on|কোনো কিছু মন দিয়ে শোনা বোঝাতে listen to হয়।
+
+60|B · Listening cloze|A difficult writing experiment|কথক একটি ছোট বোর্ড নিয়ে শিক্ষককে নিজের ভাবনার কথা জানায়। কাজের সময় চকের সমস্যা ও কবজির অস্বস্তির সূত্র পাওয়া যায়। শেষে সহজতর পদ্ধতি খোঁজার কথা আছে। ছাপা ফাঁকা জায়গাগুলোতে মূল শব্দ কী ছিল তা শুধু এই সূত্র থেকে নিশ্চিত হওয়া যায় না।|একবার নীরবে পড়ে ফাঁকগুলোর পাশে সম্ভাব্য শব্দের পদ লেখো। শিক্ষক পড়ে শোনালে শোনা শব্দ আলাদা রঙে লেখো। এখনও অডিও যাচাই হয়নি। নিজের ভাষায় ফল বলো — The experiment was difficult. এটি মূল শূন্যস্থানের উত্তর নয়।
+chalk|চক|লেখার চক|noun|tʃɔːk|board-writing material|—|A piece of chalk fell.|এক টুকরো চক পড়ে গেল।
+wrist|রিস্ট|কবজি|noun|rɪst|joint between hand and arm|—|He wore a watch on his wrist.|সে কবজিতে ঘড়ি পরেছিল।
+improve|ইমপ্রুভ|উন্নতি করা|verb|ɪmˈpruːv|make better|worsen|I want to improve my spelling.|আমি আমার বানানের উন্নতি করতে চাই।
+What keeps breaking during the experiment?|The chalk|The desk|The teacher’s watch|A window|দৃশ্যমান কথায় chalk-এর পর it ব্যবহৃত হয়েছে।
+The narrator plans to look for an easier way.|True|শেষ বাক্যে সহজ উপায়ে লেখার উন্নতি করার ইচ্ছা আছে।
+Which body part does the narrator mention?|কথক কোন অঙ্গের উল্লেখ করে?|The narrator mentions a wrist.|কথক কবজির কথা বলে।
+Last week I ___ a small board to school.|took|take|takes|নির্দিষ্ট অতীতের জন্য take-এর অতীত took।
