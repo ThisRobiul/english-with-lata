@@ -30,7 +30,7 @@ const pathsForGrade=[
  ['Writing','Writing Studio','নমুনা দেখে নিজে লেখো',applicable('Writing').length+'টি মডেল'],
  ['words','Vocabulary Lab','শোনো, বলো ও মনে রাখো',words+'টি এন্ট্রি'],
  ['games','Game Zone','শব্দ আর বাক্য নিয়ে খেলো',games.length+'টি খেলা'],
- ['test','Quick Quiz','নিজের প্রস্তুতি যাচাই করো','অনুশীলন']]
+ ['test','Quick Quiz','১০ প্রশ্নে নিজেকে যাচাই করো','প্রতি প্রশ্নে ৩০ সেকেন্ড']]
 return show(`<section class="sky"><div class="welcome"><span class="skyTag">✦　দাখিল ২০২৬　·　${names[g-6]} শ্রেণি</span><h1>চলো, ইংরেজি শিখি<br><em>গল্পে আর খেলায়!</em></h1>
 <p>${r.id===state.resume?'যেখানে থেমেছিলে':'প্রথম পাঠ'}　·　<strong>${r.title}</strong></p>
 <div class="actions"><a class="btn" href="${link(r)}">${r.id===state.resume?'আবার শুরু করি':'পাঠ শুরু করি'}　→</a><a class="btn alt" href="#games/${g}">খেলে শিখি</a></div></div><img src="/wings.svg" width="560" height="335" alt="" fetchpriority="high"></section>
@@ -42,7 +42,7 @@ ${gradeStrip('home')}<div class="between strand"><h2>আজ কী শিখব�
 function explorer(k){
 let g=state.g,b=bookID(g,k),rows=catalog[b],a=applicable(k)
 let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a target="_blank" rel="noopener noreferrer" href="'+bookLink(a[0])+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
-if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন · শিক্ষক যাচাই বাকি</small></a>'
+if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
 rows.forEach(([title,p,type,n],idx)=>{
  if(type==='Back matter'||(k==='Writing')!==type.startsWith('Composition'))return
  let rr=a.filter(l=>l.u===idx+1)
@@ -76,26 +76,26 @@ function chapterNav(r){
 function writingContext(r){
  if(!r.writing6)return ''
  const tip=r.u===9?'প্রথমে প্রাপক ও উদ্দেশ্য ঠিক করো। নিচের পরিচয় ও যোগাযোগের তথ্য শুধু অনুশীলনের জন্য। নিজের ব্যক্তিগত তথ্য লিখবে না।':'মূল বাক্য, সহায়ক তথ্য ও শেষ বাক্য আলাদা করে দেখো।'
- return '<aside class="note">'+source(r)+' · শিক্ষক যাচাই বাকি<br>'+tip+'</aside>'
+ return '<aside class="note">'+source(r)+'<br>'+tip+'</aside>'
 }
 function rulePanel(r){
  if(!r.rule)return ''
  const [form,error,hint,task,key]=r.rule
- return '<div class="rulePanel"><small>'+source(r)+' · শিক্ষক যাচাই বাকি</small><h3>গঠন</h3><p lang="en">'+form+'</p><h3>ভুল এড়াও</h3><p>'+error+'</p><h3>একসঙ্গে করি</h3><p>'+hint+'</p><h3>নিজে লিখি</h3><p>'+task+'</p><details class="noprint"><summary>নমুনা উত্তর মিলিয়ে নাও</summary><p>'+key+'</p></details></div>'
+ return '<div class="rulePanel"><small>'+source(r)+'</small><h3>গঠন</h3><p lang="en">'+form+'</p><h3>ভুল এড়াও</h3><p>'+error+'</p><h3>একসঙ্গে করি</h3><p>'+hint+'</p><h3>নিজে লিখি</h3><p>'+task+'</p><details class="noprint"><summary>নমুনা উত্তর মিলিয়ে নাও</summary><p>'+key+'</p></details></div>'
 }
 function study(r){
 let a=applicable(r.k),idx=a.indexOf(r),next=a[idx+1],isR=!!r.words,isW=r.k==='Writing'
 let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্রেণি　 /　 '+r.k+'</a><div class="tools">'+button('A− / A+','size')+button('ফোকাস','focus')+button('প্রিন্ট','print')+'</div></div>'+head((r.lesson||r.topic)+'　 /　 2026',r.title)+'<div class="tabs"><a class="now" href="#'+r.k+'">পাঠসূচি</a>'+button(isR?'শব্দার্থ':'নিয়ম','jump','first')+button(isW?'মডেল':'বুঝে পড়ি','jump','meaning')+button('অনুশীলন','jump','exercise')+'</div><div class="reader"><article><section id="first">'
  if(isR){
- s+=chapterNav(r)+(r.guide?'<p class="source"><b>এই পাঠে শিখব</b><br>'+r.guide[0]+'</p><h3>আগে ভাবো</h3>'+r.guide[1]+'<p>বইয়ের পৃষ্ঠা '+r.guide[4]+'–'+r.guide[5]+' · নিজস্ব সহায়িকা · শিক্ষক যাচাই বাকি</p>':'')
- s+='<div class="cap">01　 /　 Vocabulary</div><h2>পড়ার আগে শব্দগুলো শিখি</h2><small>বাংলা উচ্চারণ আনুমানিক। শুনতে ডিভাইসের কণ্ঠ ব্যবহার করা হয়।</small>'+r.words.map((_,i)=>wordRow(r,i)).join('')+'<details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">02　 /　 Read in your textbook</div><h2>'+r.lesson+'</h2><p class="source">'+source(r)+'<br>মূল লেখা পুনঃপ্রকাশের অনুমতি মেলেনি। বইয়ের চিহ্নিত অংশটি পড়ে নাও।</p><a class="btn noprint" target="_blank" rel="noopener noreferrer" href="'+bookLink(r)+'">বই খুলে পড়ি →</a>'+(r.a.includes('Listening')?'<p>মূল অডিও যাচাই বাকি। নিচের কাজটি স্বাধীন চর্চা।</p>':'')+'<details open><summary>বাংলা ব্যাখ্যা</summary><p>'+r.bn+'</p></details><p><b>বইয়ের কাজ</b><br>'+r.task+'</p></section><section id="exercise"><div class="cap">03　 /　 Check understanding</div><p class="serif">'+r.qa[0]+'</p>'+r.qa[1]+'<details><summary>নমুনা উত্তর</summary><p lang="en">'+r.qa[2]+'</p>'+r.qa[3]+'</details>'
+ s+=chapterNav(r)+(r.guide?'<p class="source"><b>এই পাঠে শিখব</b><br>'+r.guide[0]+'</p><h3>আগে ভাবো</h3>'+r.guide[1]+'<p>বইয়ের পৃষ্ঠা '+r.guide[4]+'–'+r.guide[5]+' · নিজস্ব সহায়িকা</p>':'')
+ s+='<div class="cap">01　 /　 Vocabulary</div><h2>পড়ার আগে শব্দগুলো শিখি</h2><small>বাংলা উচ্চারণ আনুমানিক। শুনতে ডিভাইসের কণ্ঠ ব্যবহার করা হয়।</small>'+r.words.map((_,i)=>wordRow(r,i)).join('')+'<details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">02　 /　 Read in your textbook</div><h2>'+r.lesson+'</h2><p class="source">'+source(r)+'<br>মূল লেখা পুনঃপ্রকাশের অনুমতি মেলেনি। বইয়ের চিহ্নিত অংশটি পড়ে নাও।</p><a class="btn noprint" target="_blank" rel="noopener noreferrer" href="'+bookLink(r)+'">বই খুলে পড়ি →</a>'+(r.a.includes('Listening')?'<p>নিচের কাজটি স্বাধীন চর্চা।</p>':'')+'<details open><summary>বাংলা ব্যাখ্যা</summary><p>'+r.bn+'</p></details><p><b>বইয়ের কাজ</b><br>'+r.task+'</p></section><section id="exercise"><div class="cap">03　 /　 Check understanding</div><p class="serif">'+r.qa[0]+'</p>'+r.qa[1]+'<details><summary>নমুনা উত্তর</summary><p lang="en">'+r.qa[2]+'</p>'+r.qa[3]+'</details>'
  }else{
  s+='<span class="tag">'+r.topic+'</span>'+writingContext(r)+'<h2>'+(isW?'লেখার পরিকল্পনা':'নিয়মটি বোঝো')+'</h2><p>'+r.bn+'</p><details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">Original '+(isW?'model':'example')+'</div><p class="serif" lang="en">'+esc(r.en).replaceAll('\n','<br>')+'</p><p class="note">'+r.tr+'</p>'+rulePanel(r)+button('উদাহরণ শুনি','voice',r.id)+button('থামাও','stop')+'</section><section id="exercise"><h2>এবার নিজে করো</h2>'
  }
  if(isW)s+='<p class="serif">'+r.task+'</p><label>খসড়া · এই ডিভাইসে রাখার জন্য সেভ করো।<textarea id="journal">'+esc(state.notes?.[r.id]||'')+'</textarea></label><output id="wc"></output>'+button('খসড়া রাখুন','note',r.id,'btn')+'<h3>নিজে যাচাই করো</h3>'+['মূল প্রশ্নের উত্তর দিয়েছি','ভাবগুলো সাজিয়েছি','কর্তা ও ক্রিয়া মিলেছে','সঠিক শব্দ ব্যবহার করেছি','বানান ও যতিচিহ্ন দেখেছি'].map(x=>'<label><input type="checkbox"> '+x+'</label>').join('')+'<a href="/classroom/">শিক্ষকের দেওয়া কাজ জমা দিতে ক্লাসরুমে যাও →</a>'
  else s+='<p>'+bn(r.q.length)+'টি প্রশ্ন · উত্তর দেওয়ার পরে ব্যাখ্যা দেখবে।</p>'+button('কুইজ শুরু করুন →','take',r.id,'btn')+'<details><summary>অনুশীলনের প্রশ্ন প্রিন্ট করুন</summary><ol>'+r.q.map(q=>'<li>'+q[0]+'<br>'+shuffle(q[1]).join(' / ')+'</li>').join('')+'</ol>'+button('প্রিন্ট','print')+'</details>'
  if(isR)s+=additional(r)
- s+='</section>'+(next?'<p><a href="'+link(next)+'">এরপর · '+next.title+' →</a></p>':'')+'</article><aside><div class="panel"><div class="cap">Source reference</div><h3>'+r.topic+'</h3>'+source(r)+'<p><small>'+r.b+' · ২০২৬<br>নিজস্ব সহায়িকা · শিক্ষক যাচাই বাকি</small></p>'+button(state.pins?.[r.id]?'বুকমার্ক সরান':'বুকমার্ক','pin',r.id)+'</div><details open><summary>আরও পড়ি</summary>'+a.filter(t=>t!==r).slice(Math.max(0,idx-1),Math.max(0,idx-1)+4).map(t=>'<a href="'+link(t)+'">'+t.title+'</a>').join('')+'</details></aside></div>'
+ s+='</section>'+(next?'<p><a href="'+link(next)+'">এরপর · '+next.title+' →</a></p>':'')+'</article><aside><div class="panel"><div class="cap">Source reference</div><h3>'+r.topic+'</h3>'+source(r)+'<p><small>'+r.b+' · ২০২৬<br>নিজস্ব সহায়িকা</small></p>'+button(state.pins?.[r.id]?'বুকমার্ক সরান':'বুকমার্ক','pin',r.id)+'</div><details open><summary>আরও পড়ি</summary>'+a.filter(t=>t!==r).slice(Math.max(0,idx-1),Math.max(0,idx-1)+4).map(t=>'<a href="'+link(t)+'">'+t.title+'</a>').join('')+'</details></aside></div>'
  state.resume=r.id;save();show(s,r.title)
 }
 function studio(){

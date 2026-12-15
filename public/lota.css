@@ -97,3 +97,27 @@ button:active,.btn:active{transform:translateY(2px)}
 .lane:nth-child(2n){animation-delay:.055s}.lane:nth-child(3n){animation-delay:.1s}
 @keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
 }}
+@media screen{
+main article.quizBox{max-width:780px;margin:16px auto;border-radius:26px;padding:clamp(14px,4vw,36px);background:linear-gradient(160deg,#ebfaf6,white 46%);box-shadow:0 16px 44px #193f5610}
+.quizTools,.quizHead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.quizTools button{font-size:14px;border-radius:22px;padding:7px 13px;background:white}
+.quizHead{margin:18px 0 10px}.quizHead h2{margin:4px 0;font-size:clamp(18px,3vw,24px)}
+.quizHead small{color:#126459;font-weight:700}
+.quizBox .dial{position:relative;isolation:isolate;flex:none;width:80px;aspect-ratio:1;display:grid;align-content:center;justify-items:center;line-height:1.24;background:conic-gradient(currentColor var(--arc,360deg),#dceae8 0);color:#067466;border-radius:50%}
+.dial:before{content:"";position:absolute;inset:6px;background:white;border-radius:50%;z-index:-1}
+.dial b{font-size:25px}.dial span{font-size:12px;font-weight:600}.quizBox .urgent{color:#b73629}
+.quizBox progress{width:100%;height:9px;accent-color:#087968}
+.quizBox #choices[hidden]{display:none!important}
+.quizBox #choices.stack{counter-reset:choice;display:grid;gap:12px}
+.quizBox #choices button[data-act=answer]{counter-increment:choice;display:flex;align-items:center;gap:12px;text-align:left;border-radius:15px;padding:12px;border:1px solid #d1dfe6;box-shadow:0 3px #e3ecf1;background:#fff;color:#18344a;font-weight:600;min-width:0}
+.quizBox #choices button[data-act=answer]:before{content:counter(choice,upper-alpha);border-radius:11px;min-width:34px;line-height:34px;background:#ebf0ff;color:#4647a0;text-align:center}
+.quizBox #choices button[data-act=answer]:is(:hover,:focus-visible){background:#effcf7;border-color:#008375}
+.verdict{border-radius:18px;padding:18px;margin:16px 0;line-height:1.6}
+.verdict.win{background:#def8e9;color:#07543a}.verdict.miss{background:#ffefea;color:#8c291d}
+.verdict strong{display:flex;gap:12px;align-items:center;font-size:21px}.verdict p{margin:10px 0}
+.verdict i{display:grid;place-items:center;color:white;background:#098356;border-radius:50%;height:42px;width:42px;font:bold 25px system-ui}
+.miss i{background:#bc3e34}.quizBox #feedback .btn{width:100%}
+@media(prefers-reduced-motion:no-preference){.verdict i{animation:stamp .36s ease-out}.quizBox #choices button{transition:background .2s}}
+@keyframes stamp{0%{transform:scale(.45) rotate(-15deg)}70%{transform:scale(1.12)}}
+@media(max-width:480px){.quizBox .dial{width:70px}.quizTools{font-size:14px}.quizBox #spell{width:100%}}
+}

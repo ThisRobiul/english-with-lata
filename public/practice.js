@@ -4,7 +4,7 @@ const words=L.flatMap(l=>l.words||[]), games=['Word Match','Word Scramble','Sent
 let state={saved:{},history:[],marks:[],g:6},run
 try{Object.assign(state,JSON.parse(localStorage.ewl||'{}'))}catch{}
 function save(){try{localStorage.ewl=JSON.stringify(state)}catch{}}
-function show(s,title='English with Lota'){document.title=title+' · বাংলা সহায়িকায় ইংরেজি';let changed=!!main.querySelector?.(":scope > :not(noscript)");main.innerHTML=s;if(changed)main.focus();scrollTo(0,0)}
+function show(s,title='English with Lota'){clearInterval(ticker);document.title=title+' · বাংলা সহায়িকায় ইংরেজি';let changed=!!main.querySelector?.(":scope > :not(noscript)");main.innerHTML=s;if(changed)main.focus();scrollTo(0,0)}
 const button=(label,action,v='',cl='')=>'<button class="'+cl+'" data-act="'+action+'" data-v="'+v+'">'+label+'</button>'
 const card=(link,title,sub)=>'<a class="card" href="#'+link+'"><small>'+sub+'</small><b>'+title+' →</b></a>'
 const grid=arr=>'<div class="grid">'+arr.join('')+'</div>'
@@ -34,7 +34,7 @@ if(l.q.length)html+='<h2>অনুশীলন</h2>'+button('কুইজ শু
 let related=here(),next=related[(related.indexOf(l)+1)%related.length]
 return show(html+'<a href="#lesson/'+L.indexOf(next)+'">পরবর্তী পাঠ · '+next.title+' →</a></article>',l.title)}
 if(p==='words')return show(switches(p)+'<h1>Vocabulary Lab</h1>শব্দে চাপ দিয়ে অর্থ দেখো। '+a[0].words.map(word).join('')+button('শব্দের কুইজ','game',0))
-if(p==='test')return show(switches(p)+'<article><h1>Practice test</h1><p>পাঠটি আগে পড়ে নাও। এরপর ১০টি প্রশ্নে নিজেকে যাচাই করো। এটি বোর্ড পরীক্ষা নয়।</p><p lang="en">'+a[0].en+'</p>'+button('শুরু','test','','btn')+'</article>')
+if(p==='test')return show(switches(p)+'<article><h1>Quick Quiz</h1><strong>১০টি প্রশ্ন　·　প্রতি প্রশ্নে ৩০ সেকেন্ড</strong><p>পাঠটি আগে পড়ে নাও। এরপর ১০টি প্রশ্নে নিজেকে যাচাই করো। এটি বোর্ড পরীক্ষা নয়।</p><p lang="en">'+a[0].en+'</p>'+button('কুইজ শুরু করি →','test','','btn')+'</article>')
 if(p==='games')return show(switches(p)+'<div class="arcade"><h1>Game Zone</h1><p>একটি খেলা বেছে নাও। খেলা শেষে ভুলগুলো আবার চর্চা করতে পারবে।</p></div><div class="lanes">'+games.map((title,i)=>'<a href="#game/'+i+'" class="lane"><i aria-hidden="true">'+['🔗','🔤','🧱','🔎','🧠','🧩','🔄','🎧'][i]+'</i><div><b>'+title+'</b><span>'+['অর্থ মেলাও','অক্ষর সাজাও','বাক্য বানাও','নিয়ম খুঁজে নাও','জোড়া মনে রাখো','শূন্যস্থান পূরণ করো','সমার্থক ও বিপরীত শব্দ','শুনে চিনে নাও'][i]+'</span><small>খেলি　→</small></div></a>').join('')+'</div>','Game Zone')
 if(p==='game'&&games[n])return show('<article><a href="#games">← সব খেলা</a><h1>'+games[n]+'</h1><p>Class '+g+' · '+['শব্দের সঠিক বাংলা অর্থে চাপ দাও।','এলোমেলো অক্ষর সাজিয়ে শব্দটি লেখো।','শব্দে চাপ দিয়ে বাক্যটি সাজাও।','নিয়ম মেনে সঠিক রূপ বেছে নাও।','শব্দ ও অর্থের জোড়া খুঁজে বের করো।','বাক্যের হারানো শব্দটি খুঁজে নাও।','সমার্থক বা বিপরীত শব্দ বেছে নাও। সব শ্রেণির জন্য।','শুনে অথবা বাক্য দেখে শব্দটি শনাক্ত করো।'][n]+'</p>'+button('শুরু','game',n,'btn')+'</article>',games[n])
 if(p==='search')return show('<h1>খুঁজুন</h1><label>শব্দ, পাঠ বা বিষয় <input type="search" id="find"></label><div id="results">'+list(L)+'</div>')
@@ -47,8 +47,8 @@ show('<h1>পাতা পাওয়া যায়নি</h1><a href="#home">ফ�
 
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function say(t){if(!window.speechSynthesis)return alert('কণ্ঠসেবা নেই। লেখাটি পড়ো।');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.78;speechSynthesis.speak(u)}
-function start(name,q,mode=-1){run={name,q,mode,i:0,score:0,miss:[]};ask()}
-function game(n){
+function start(name,q,mode=-1){unlockAudio();run={name,q,mode,i:0,score:0,miss:[]};ask()}
+function game(n){unlockAudio();
 if(typeof course!=='undefined'){
 let source=course.filter(t=>t.g===Math.min(9,state.g)),bank=source.flatMap(t=>t.words||[])
 if(n===3)return start(games[n],shuffle(source.filter(t=>t.k==='Grammar').flatMap(t=>t.q)).slice(0,8),3)
@@ -77,15 +77,58 @@ let r=run;show('<article><a href="#games">← বের হও</a><h2>Vocabulary
 if(r.done.length===4){r.name=games[4];r.score=4;r.q=Array(4);r.miss=[];r.mode=4;finish()}}
 function finish(){let r=run;if(r.sourceId){state.done??={};state.done[r.sourceId]=[r.score,r.q.length]}state.xp=(state.xp??state.history.reduce((sum,row)=>sum+row[1],0))+r.score;state.history.unshift([r.name,r.score,r.q.length]);state.history.length=Math.min(state.history.length,100);save()
 show('<article class="results"><div class="medal" aria-hidden="true">'+(r.score===r.q.length?'🏆':'🌱')+'</div><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+(r.miss.length?button('ভুলগুলো আবার করি','errors'):'')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>')}
-function ask(){
+let ticker, audioCtx
+function unlockAudio(){
+ if(state.muted)return
+ try{
+  audioCtx??=new (window.AudioContext||window.webkitAudioContext)()
+  if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{})
+ }catch{}
+}
+function chime(ok){
+ if(state.muted||!audioCtx)return
+ try{
+  const ctx=audioCtx,at=ctx.currentTime
+  ;(ok?[523.25,659.25,783.99]:[330,246.94]).forEach((hz,i)=>{
+   const osc=ctx.createOscillator(),gain=ctx.createGain(),t=at+i*.095
+   osc.type='sine';osc.frequency.value=hz
+   gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(.105,t+.014)
+   gain.gain.exponentialRampToValueAtTime(.0001,t+.34)
+   osc.connect(gain).connect(ctx.destination);osc.start(t);osc.stop(t+.36)
+  })
+ }catch{}
+}
+function soundLabel(){return state.muted?'🔇 সাউন্ড বন্ধ':'🔊 সাউন্ড চালু'}
+function clock(r,reset){
+ const dial=$('.dial'),left=$('#secs')
+ if(!reset)r.until=Date.now()+30000
+ function tick(){
+  if(run!==r||!dial.isConnected||r.lock)return
+  const ms=Math.max(0,r.until-Date.now()),sec=Math.ceil(ms/1000)
+  left.textContent=bn(sec)
+  dial.style.setProperty('--arc',ms/30000*360+'deg')
+  dial.classList.toggle('urgent',sec<=5)
+  if(!ms)answer('',true)
+ }
+ ticker=setInterval(tick,100);tick()
+}
+function ask(reset=false){
 let r=run;if(r.i===r.q.length)return finish()
 r.lock=false;r.parts=[];let [s,o]=r.q[r.i],m=r.mode
-show('<article><a href="#class/'+state.g+'">← বের হও</a><h2>'+r.name+'</h2><small>'+(r.i+1)+' / '+r.q.length+' · স্কোর <span id="score">'+r.score+'</span></small><progress aria-label="প্রশ্নের অগ্রগতি" value="'+(r.i+1)+'" max="'+r.q.length+'"></progress>'+((r.name===here()[0].title||r.name==='Class '+state.g)?'<details><summary>গল্পটি আবার পড়ো</summary><p lang="en">'+here()[0].en+'</p></details>':'')+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):shuffle(o.map((_,i)=>i)).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')}
-function answer(v){let r=run;if(r.lock)return;r.lock=true;let item=r.q[r.i],[s,o,a,why,id]=item,ok=r.mode===1?v.trim().toLowerCase()===a.toLowerCase():v.trim()===a.trim()
+show('<article class="quizBox"><div class="quizTools"><a href="#'+(m>=0?'games':'class')+'/'+state.g+'">← বের হও</a>'+button(soundLabel(),'mute')+'</div><div class="quizHead"><div><small>প্রশ্ন '+bn(r.i+1)+' / '+bn(r.q.length)+'　·　★ স্কোর <span id="score">'+bn(r.score)+'</span></small><h2>'+r.name+'</h2></div><div class="dial" role="timer"><b id="secs">৩০</b><span>সেকেন্ড</span></div></div><progress aria-label="প্রশ্নের অগ্রগতি" value="'+(r.i+1)+'" max="'+r.q.length+'"></progress>'+((r.name===here()[0].title||r.name==='Class '+state.g)?'<details><summary>গল্পটি আবার পড়ো</summary><p lang="en">'+here()[0].en+'</p></details>':'')+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):shuffle(o.map((_,i)=>i)).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')
+clock(r,reset)}
+function answer(v,expired=false){let r=run;if(r.lock)return;r.lock=true;clearInterval(ticker)
+expired=expired||Date.now()>=r.until
+if(expired){$('#secs').textContent=bn(0);$('.dial').style.setProperty('--arc','0deg')}
+let item=r.q[r.i],[s,o,a,why,id]=item,ok=!expired&&(r.mode===1?v.trim().toLowerCase()===a.toLowerCase():v.trim()===a.trim())
 if(ok)r.score++;else r.miss.push(item)
-$('#score').textContent=r.score
+$('#score').textContent=bn(r.score);chime(ok)
 if(id!=null){let k=state.saved[id];k.stage=ok?Math.min(4,k.stage+1):0;k.due=Date.now()+[0,1,3,7,14][k.stage]*86400000;save()}
-$('#choices').hidden=true;$('#feedback').innerHTML='<p class="'+(ok?'good':'bad')+'">'+(ok?'ঠিক হয়েছে':'সঠিক উত্তর')+' · '+a+'<br>'+why+'</p>'+button('পরবর্তী →','next','','btn');$('#feedback button').focus()}
+$('#choices').hidden=true
+$('#feedback').innerHTML='<div class="verdict '+(ok?'win':'miss')+'"><strong><i aria-hidden="true">'+(ok?'✓':'✕')+'</i>'+(ok?'একদম ঠিক!':expired?'সময় শেষ!':'ভুল হয়েছে')+'</strong><p>সঠিক উত্তর · <b>'+a+'</b></p>'+(why?'<div>'+why+'</div>':'')+'</div>'+button(r.i+1===r.q.length?'ফলাফল দেখো →':'পরবর্তী প্রশ্ন →','next','','btn')
+$('#feedback button').focus({preventScroll:true})
+$('#feedback').scrollIntoView({block:'nearest'})}
+main.addEventListener('keydown',e=>{if(e.target.id==='spell'&&e.key==='Enter'&&!e.isComposing)answer(e.target.value)})
 main.addEventListener('click',ev=>{
 let b=ev.target.closest('button');if(!b)return;let i=+b.dataset.v,r=run,t=b.dataset.act
 switch(t){
@@ -103,10 +146,11 @@ case 'game':return game(i)
 case 'answer':return answer(r.q[r.i][1][i])
 case 'spell':return answer($('#spell').value)
 case 'part':r.parts.push(b.textContent);b.disabled=true;$('#feedback').textContent=r.parts.join(' ');$('#feedback').insertAdjacentHTML('beforeend',button('নতুন করে সাজাই','reset'));if(r.parts.length===r.q[r.i][1].length)answer(r.parts.join(' '));return
-case 'reset':return ask()
+case 'mute':state.muted=!state.muted;save();b.textContent=soundLabel();unlockAudio();return
+case 'reset':return ask(true)
 case 'next':r.i++;return ask()
-case 'errors':return start(r.name,r.miss);case 'retry':if(r.mode>=0)return game(r.mode);if(r.name==='Revision')return render();start(r.name,shuffle(r.q));run.sourceId=r.sourceId;return
-case 'flip':if(r.other!=null||r.open===i)return;if(r.open==null)r.open=i;else{r.tries++;if(r.deck[r.open][1]===r.deck[i][1]){r.done.push(r.deck[i][1]);r.open=null}else r.other=i}return memory()
+case 'errors':return start(r.name,r.miss,r.mode);case 'retry':if(r.mode>=0)return game(r.mode);if(r.name==='Revision')return render();start(r.name,shuffle(r.q));run.sourceId=r.sourceId;return
+case 'flip':if(r.other!=null||r.open===i)return;if(r.open==null)r.open=i;else{r.tries++;chime(r.deck[r.open][1]===r.deck[i][1]);if(r.deck[r.open][1]===r.deck[i][1]){r.done.push(r.deck[i][1]);r.open=null}else r.other=i}return memory()
 case 'hide':r.open=r.other=null;return memory()
 }})
 main.oninput=e=>{let s=e.target.value.trim();if(e.target.id==='draft')$('output').textContent=(s?s.split(/\s+/).length:0)+' words';if(e.target.id==='find')$('#results').innerHTML=(arr=>arr.length?list(arr):'<p>কিছু পাওয়া যায়নি।</p>')(L.filter(l=>JSON.stringify(l).normalize().toLowerCase().includes(s.normalize().toLowerCase())))}
