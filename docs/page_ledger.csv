@@ -213,12 +213,12 @@ C06_GC,97,92,True,body candidate,92,24,extracted,section source reviewed
 C06_GC,98,93,True,body candidate,94,26,extracted,section source reviewed
 C06_GC,99,94,True,body candidate,94,33,extracted,section source reviewed
 C06_GC,100,95,True,body candidate,93,25,extracted,section source reviewed
-C06_GC,101,96,True,body candidate,95,31,extracted,pending
-C06_GC,102,97,True,body candidate,96,28,extracted,pending
-C06_GC,103,98,True,body candidate,86,35,extracted,pending
-C06_GC,104,99,True,body candidate,86,35,extracted,pending
-C06_GC,105,100,True,body candidate,90,27,extracted,pending
-C06_GC,106,101,True,body candidate,89,31,extracted,pending
+C06_GC,101,96,True,body candidate,95,31,extracted,section source reviewed
+C06_GC,102,97,True,body candidate,96,28,extracted,section source reviewed
+C06_GC,103,98,True,body candidate,86,35,extracted,section source reviewed
+C06_GC,104,99,True,body candidate,86,35,extracted,section source reviewed
+C06_GC,105,100,True,body candidate,90,27,extracted,section source reviewed
+C06_GC,106,101,True,body candidate,89,31,extracted,section source reviewed
 C06_GC,107,102,True,back matter or end,88,26,extracted,pending
 C06_GC,108,103,True,back matter or end,86,29,extracted,pending
 C06_GC,109,104,True,back matter or end,88,34,extracted,pending
