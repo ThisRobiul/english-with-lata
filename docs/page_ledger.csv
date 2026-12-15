@@ -59,10 +59,10 @@ C06_EFT,57,52,True,body candidate,79,26,extracted,section source reviewed
 C06_EFT,58,53,False,body candidate,91,35,extracted,section source reviewed
 C06_EFT,59,54,True,body candidate,69,20,review,section source reviewed
 C06_EFT,60,55,True,body candidate,73,21,review,section source reviewed
-C06_EFT,61,56,True,body candidate,86,33,extracted,pending
-C06_EFT,62,57,True,body candidate,93,19,extracted,pending
-C06_EFT,63,58,True,body candidate,80,25,extracted,pending
-C06_EFT,64,59,True,body candidate,78,23,extracted,pending
+C06_EFT,61,56,True,body candidate,86,33,extracted,section source reviewed
+C06_EFT,62,57,True,body candidate,93,19,extracted,section source reviewed
+C06_EFT,63,58,True,body candidate,80,25,extracted,section source reviewed
+C06_EFT,64,59,True,body candidate,78,23,extracted,section source reviewed
 C06_EFT,65,60,False,body candidate,88,30,extracted,pending
 C06_EFT,66,61,True,body candidate,83,30,extracted,pending
 C06_EFT,67,62,True,body candidate,88,26,extracted,pending

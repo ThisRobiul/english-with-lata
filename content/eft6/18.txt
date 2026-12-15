@@ -1,0 +1,36 @@
+উপকরণ ও রান্নার ক্রিয়া আলাদা করা, ছবি থেকে শব্দ শনাক্ত করা এবং ক্রমবাচক শব্দ দিয়ে নির্দেশনা লেখা।|bread, spread, butter শব্দগুলোর মধ্যে কোনটি দিয়ে এই পাঠে কাজের নির্দেশ শুরু করা যায়? এটি ভাষার অনুশীলন। আগুন বা ধারালো সরঞ্জামের কাজ বড়দের জন্য রাখো।|তিনটি খাবারের নাম, পাঠের অংশ ও একটি কাজের ক্রিয়া দিয়ে ছক লেখো।|Sandwich — A — spread। Omelette — B — beat। Instant noodles — C — stir। অন্য প্রাসঙ্গিক ক্রিয়াও গ্রহণযোগ্য।
+56|A · Ingredients and instructions|Reading a sandwich recipe|নিলুফার আহমেদ আদিবকে ছবির সাহায্যে উপকরণ চেনাচ্ছেন। শুরুতে chicken sandwich বলা হলেও মূল তালিকায় আলাদা করে মুরগির মাংস নেই। তালিকার সব উপকরণের নামও ধাপগুলোতে নেই। তাই তালিকা আর নির্দেশ আলাদা করে পড়ো।|ছবির সঙ্গে মেলাও। a bread, b tomato, c butter, d cheese, e cucumber, f egg, g lettuce। তারপর রুটির মাঝের স্তরগুলো নিচ থেকে ওপরে বলো। তালিকায় থাকলেও কোন পাতার নাম ধাপে নেই?
+ingredients|ইনগ্রিডিয়েন্টস|উপকরণ|noun|ɪnˈɡriːdiənts|components|—|I wrote down the ingredients.|আমি উপকরণগুলো লিখে নিলাম।
+slices|স্লাইসিজ|পাতলা টুকরো|noun|ˈslaɪsɪz|thin pieces|—|Two slices of bread were on the plate.|প্লেটে দুই টুকরো পাউরুটি ছিল।
+spread|স্প্রেড|ছড়িয়ে লাগানো|verb|spred|apply evenly|—|We spread jam on toast.|আমরা টোস্টে জ্যাম মাখাই।
+Which ingredient is listed but not named in the six main steps?|Lettuce|Bread|Cheese|Egg|তালিকায় lettuce আছে, মূল ছয় ধাপে সেটির উল্লেখ নেই।
+The recipe uses two slices of bread.|True|শুরুর ও শেষের স্তর দুটি পাউরুটির।
+What goes directly above the cheese in A?|A অংশে চিজের ঠিক ওপরে কী থাকে?|The egg goes above the cheese.|চিজের ওপরে ডিম থাকে।
+___ the butter thinly.|Spread|Spreads|Spreading|সরাসরি নির্দেশে মূল ক্রিয়া দিয়ে বাক্য শুরু হয়।
+
+57|Handy Hints · A1|Sequencing a set of instructions|তিনটি টিপসে প্রস্তুতি, সতর্কতা ও বিকল্প পুরের কথা আছে। A1-এ first থেকে finally পর্যন্ত ছয়টি সংকেত দেখে আগের পাতার ধাপ সাজাতে হয়। একটির জায়গা বদলালে sandwich-এর স্তর বদলে যেতে পারে।|A1-এর জন্য সংকেত নাও। bread → butter → cheese → egg → tomato ও cucumber → bread। প্রথম বাক্যে two slices of আর শেষটিতে the remaining slice of কেন আছে তা ব্যাখ্যা করো।
+remaining|রিমেইনিং|অবশিষ্ট|adjective|rɪˈmeɪnɪŋ|left over|—|The remaining slice is mine.|অবশিষ্ট টুকরোটি আমার।
+fillings|ফিলিংজ|পুরের উপকরণ|noun|ˈfɪlɪŋz|ingredients placed inside|—|The sandwiches have different fillings.|স্যান্ডউইচগুলোর ভেতরে ভিন্ন পুর আছে।
+finally|ফাইনালি|সবশেষে|adverb|ˈfaɪnəli|lastly|first|We finally reached the last step.|আমরা অবশেষে শেষ ধাপে পৌঁছালাম।
+Which word signals the last instruction in A1?|Finally|First|Second|Then|finally শেষ ধাপের নির্দেশক।
+Handy Hints allows different fillings.|True|তৃতীয় টিপসে বিকল্প পুরের উল্লেখ আছে।
+What closes the sandwich in the last step?|শেষে কী দিয়ে স্যান্ডউইচ ঢাকা হয়?|The other slice of bread.|পাউরুটির অন্য টুকরোটি দিয়ে।
+First, ___ two slices.|take|takes|took|নির্দেশের শুরুতে take-এর মূল রূপ বসে।
+
+57|B · Picture recipe p58|Reading the omelette clues|B-এর নির্দেশ পৃষ্ঠা ৫৭-এ, ছবির অনুচ্ছেদ ও শব্দের বাক্স ৫৮-এ। a small-এর পরে ছবিতে বাটি দেখা যায়, কিন্তু বাক্সে bowl নেই এবং pour দুবার আছে। তাই bowl প্রসঙ্গ থেকে প্রস্তাবিত উত্তর। মূল ছাপায় দুটি আলাদা pour জোর করে বসিও না।|ছবির সম্ভাব্য শব্দগুলো ক্রমে four eggs, bowl, spoon, onion, chilli, fork, cooking oil, frying pan, heat, pour, omelette, stove। bowl নিয়ে শিক্ষককে দেখাও। কোন দুটি জায়গায় কাজের শব্দ বসে বলো।
+fork|ফোর্ক|কাঁটাচামচ|noun|fɔːk|pronged utensil|—|A fork lay beside the plate.|প্লেটের পাশে একটি কাঁটাচামচ ছিল।
+pour|পো|ঢালা|verb|pɔː|let liquid flow|—|I pour water into a glass.|আমি গ্লাসে পানি ঢালি।
+beat|বিট|ফেটানো|verb|biːt|whisk|—|They beat the eggs together.|তারা ডিমগুলো একসঙ্গে ফেটায়।
+Which picture word names a tool with prongs?|Fork|Onion|Chilli|Omelette|fork-এর মাথায় কয়েকটি সরু শিক থাকে।
+Every picture in B represents an action.|False|উপকরণ ও পাত্রের ছবিও আছে।
+What two jobs do pictures do in B?|B-তে ছবি দুই ধরনের কী কাজ করে?|They stand for things and actions.|এগুলো বস্তু ও কাজের জায়গায় ব্যবহৃত হয়েছে।
+The words heat and pour ___ actions here.|describe|describes|described yesterday|দুটি শব্দ একত্রে বহুবচন কর্তা, এখানে বর্তমান সময়ের বর্ণনা।
+
+58|B1 · Images p59 · C|Action words for noodles|B1-এর আটটি কাজের পার্থক্য হাতের ভঙ্গি থেকে ধরো। একটানা নাড়া আর দ্রুত ফেটানো এক নয়। C-তে চারপাশের বিশেষ্য দেখে পাঁচটি ক্রিয়া বাছতে হয়। শেষে ইচ্ছা বোঝাতে if you want আছে।|B1-এর সারি ধরে সম্ভাব্য জোড়া break/beat, boil/chop, fry/pour, stir/slice। C-তে ১ pour, ২ boil, ৩ slice বা প্রাসঙ্গিকভাবে chop, ৫ stir, ৯ fry। এগুলো ভাষার উত্তর। নিজের লেখা রেসিপিতে ধাপ, উপযুক্ত ক্রিয়া ও ক্রমের জন্য ১ করে নম্বর দাও।
+stir|স্টার|নেড়ে মেশানো|verb|stɜː|mix by moving a spoon|—|I stir the juice gently.|আমি রসটি আলতো করে নাড়ি।
+slice|স্লাইস|পাতলা করে কাটা|verb|slaɪs|cut into thin pieces|—|The cooks slice the onions.|রাঁধুনিরা পেঁয়াজ পাতলা করে কাটেন।
+gently|জেন্টলি|আলতো করে|adverb|ˈdʒentli|softly|roughly|She closed the box gently.|সে আলতো করে বাক্সটি বন্ধ করল।
+Which clue in C suggests using stir?|A spoon and a gentle movement|A packet label|A serving dish alone|The name of a shop|চামচ দিয়ে আলতো করে নাড়ার অর্থে stir মানায়।
+The egg in the last instruction is optional.|True|if you want অংশটি পছন্দের সুযোগ দেয়।
+How is slice different from chop?|slice ও chop-এর পার্থক্য কী?|Slice suggests thin pieces, while chop suggests cutting into smaller pieces.|slice-এ পাতলা, chop-এ ছোট টুকরোর ভাব থাকে।
+Stir gently. Which word tells us how?|Gently|Stir|Neither|কাজটি কীভাবে করা হয় তা adverb gently বলে।
