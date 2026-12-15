@@ -1,0 +1,63 @@
+ছবির সূত্রে শব্দ বাছা, পরামর্শের ভাষা চেনা, পাঠ থেকে তথ্য সাজানো ও সময়ের শব্দ দিয়ে রুটিন লেখা।|কেউ যদি বলে I feel fine, তার শরীর ও মন নিয়ে কী বোঝা যায়? এই পাঠে ভাষা শিখব। চিকিৎসার সিদ্ধান্ত নেওয়া এই অনুশীলনের উদ্দেশ্য নয়।|F2-এর তথ্য থেকে সময়, কাজ ও ঘনত্বের চার সারির ছক তৈরি করো।|সকালে প্রায় প্রতিদিন আধা ঘণ্টা জগিং। বিকেলে প্রায় নিয়মিত টেবিল টেনিস। মাঝেমধ্যে ফুটবল। সপ্তাহে একবার যোগব্যায়াম।
+28|A · A1|What does the picture suggest?|ছবিতে হাত কোথায় আছে, ব্যক্তি কী করছেন এবং পাশে কী আছে দেখো। মাথা, দাঁত, পিঠ ও পেটের শব্দের শেষে ache যোগ করলে ব্যথার নাম হয়। সব শব্দ ব্যবহারের দরকার নেই। ছবির সূত্র দিয়ে ভাষা চর্চা করো, রোগ নির্ণয় নয়।|জোড়ায় কাল্পনিক চরিত্র নিয়ে প্রশ্ন করো। প্রথমে recently দিয়ে অভিজ্ঞতা, পরে last year দিয়ে সংখ্যা জানতে চাও। যেমন, How often was Rafi ill last year? কারও নিজের স্বাস্থ্যতথ্য লিখতে হবে না।
+headache|হেডেইক|মাথাব্যথা|noun|ˈhedeɪk|pain in the head|—|The story mentions a headache.|গল্পে মাথাব্যথার উল্লেখ আছে।
+toothache|টুথেইক|দাঁতব্যথা|noun|ˈtuːθeɪk|pain in a tooth|—|The actor pretended to have toothache.|অভিনেতা দাঁতব্যথার ভান করলেন।
+recently|রিসেন্টলি|সম্প্রতি|adverb|ˈriːsəntli|lately|long ago|Have you visited the park recently?|তুমি কি সম্প্রতি পার্কে গিয়েছ?
+Which word names pain in the head?|Headache|Backache|Toothache|Stomachache|head মানে মাথা আর ache মানে ব্যথা।
+There is exactly one word in the box for every picture and none left over.|False|বাক্সে প্রয়োজনের চেয়ে বেশি শব্দ আছে।
+Why look at the person’s hand in each drawing?|ছবিতে হাতের দিকে কেন তাকাবে?|It can point to the body part being described.|এটি শরীরের কোন অংশের কথা হচ্ছে তার সূত্র দিতে পারে।
+How often ___ the character ill last year?|was|is|were|একজন চরিত্র ও গত বছরের ঘটনা বলে was।
+
+29|B · C|Language for suggestions|B-তে সাতটি সমস্যা ও দশটি পরামর্শের বাক্যাংশ আছে। একই সমস্যার জন্য একাধিক ভাষাগত মিল খোঁজা যায়। C-এর দলীয় কথায় একজনের পরে অন্যজন নতুন পরামর্শ যোগ করে। should আর It is a good idea to গঠন দুটি দেখো।|দল ভাগ করে B-এর সাতটি সারিতে প্রস্তাবগুলোর অক্ষর বসাও এবং কারণ বলো। চিকিৎসাসংক্রান্ত উত্তর শিক্ষকের সঙ্গে যাচাই করো। স্বাধীন ভাষাচর্চায় দাও দুটি প্রস্তাব। You should ask an adult. It is a good idea to ask for help.
+advice|অ্যাডভাইস|পরামর্শ|noun|ədˈvaɪs|guidance|—|Thank you for your advice.|তোমার পরামর্শের জন্য ধন্যবাদ।
+several|সেভরাল|কয়েকটি|determiner|ˈsevrəl|a few|—|We discussed several ideas.|আমরা কয়েকটি ধারণা নিয়ে আলোচনা করেছি।
+dentist|ডেন্টিস্ট|দন্তচিকিৎসক|noun|ˈdentɪst|dental practitioner|—|Her sister is a dentist.|তার বোন দন্তচিকিৎসক।
+What does the group model ask speakers to do?|Offer several suggestions|Name a shop|Compare prices|Write a poem|প্রত্যেক বক্তা আলোচনায় নতুন পরামর্শ যোগ করে।
+Advice is normally counted as one advice and two advices.|False|সাধারণ কথায় advice অগণনীয়। গুনতে pieces of advice বলি।
+How could you invite a suggestion in English?|কীভাবে ইংরেজিতে পরামর্শ চাইবে?|What should I do?|আমার কী করা উচিত?
+You should ___ a trusted adult.|ask|asks|asking|should-এর পর মূল ক্রিয়া বসে।
+
+30|D · Pair dialogue|An experience and a time|প্রথম প্রশ্নে জীবনে কখনো এমন অভিজ্ঞতা হয়েছে কি না জানতে চাওয়া হয়। উত্তরে নির্দিষ্ট সময় এলে অতীতের ক্রিয়া আসে। পরের প্রশ্নে করণীয় জানতে নয়, তখন কী ঘটেছিল তা জানতে চায়।|ছকের চারটি বিষয় নিয়ে কাল্পনিক সংলাপ সাজাও। প্রথমে Have you ever…? তারপর When did it happen? ব্যবহার করো। remedy কলামটি কেবল বইয়ের শব্দচর্চার জন্য। বাস্তবে কোনো ওষুধ নির্বাচনের নির্দেশ নয়।
+remedy|রেমিডি|প্রতিকার|noun|ˈremədi|solution|—|We discussed a remedy for the delay.|আমরা দেরি হওয়ার প্রতিকার নিয়ে আলোচনা করলাম।
+bite|বাইট|কামড়|noun|baɪt|an act of biting|—|The picture shows an insect bite.|ছবিতে পোকার কামড় দেখানো হয়েছে।
+actually|অ্যাকচুয়ালি|আসলে|adverb|ˈæktʃuəli|in fact|—|I actually met her yesterday.|আসলে তার সঙ্গে গতকাল আমার দেখা হয়েছিল।
+What time does the model speaker mention?|Last night|Next week|Every Friday|Tomorrow morning|অভিজ্ঞতার উত্তরে আগের রাতের কথা বলা হয়।
+The second question asks about a future plan.|False|did দিয়ে অতীতের কাজ জানতে চাওয়া হয়েছে।
+Which word in the opening question means at any time?|শুরুর প্রশ্নে কখনো বোঝায় কোন শব্দ?|The word is ever.|শব্দটি ever।
+What did the speaker ___ next?|do|did|does|did ইতিমধ্যে অতীত নির্দেশ করে। পরের ক্রিয়া do।
+
+30|E · Opening paragraphs|What wealth means here|প্রথম অনুচ্ছেদে স্বাস্থ্যকে সম্পদের সঙ্গে তুলনা করা হয়েছে। শরীরের পাশাপাশি মন ও সমাজের অন্য মানুষকে সাহায্য করার প্রসঙ্গ আছে। দ্বিতীয় অনুচ্ছেদ পরিচ্ছন্নতার অভ্যাস থেকে খাবার, বিশ্রাম ও শরীরচর্চার প্রসঙ্গে যায়।|প্রথম অনুচ্ছেদে সুস্থতার বর্ণনা আর দ্বিতীয়টিতে অভ্যাসের উদাহরণ আলাদা রঙে চিহ্নিত করো। প্রবাদটির ব্যাখ্যা এক বাক্যে দাও।
+wealth|ওয়েলথ|সম্পদ|noun|welθ|riches|poverty|The poet calls friendship a kind of wealth.|কবি বন্ধুত্বকে এক ধরনের সম্পদ বলেন।
+anxiety|অ্যাংজাইটি|উদ্বেগ|noun|æŋˈzaɪəti|worry|calm|He felt anxiety before the result.|ফলের আগে সে উদ্বেগ অনুভব করেছিল।
+cheerful|চিয়ারফুল|প্রফুল্ল|adjective|ˈtʃɪəfəl|happy|gloomy|She gave a cheerful smile.|সে হাসিমুখে সাড়া দিল।
+What does the first paragraph connect with health besides the body?|The mind|A shopping list|Transport|A bank account|প্রথম অনুচ্ছেদে body ও mind দুটিই আছে।
+The proverb treats money as the only valuable thing.|False|স্বাস্থ্যকেও মূল্যবান সম্পদ হিসেবে দেখানো হয়েছে।
+What social benefit does the passage mention?|পাঠে কোন সামাজিক উপকারের কথা আছে?|It mentions helping other people.|অন্যদের সাহায্য করার কথা আছে।
+A cheerful person ___ others.|helps|help|helping|person একবচন, নিয়মিত কাজ বলে helps।
+
+31|E · a–f · E1|Organising a list of habits|ছয়টি শিরোনামকে তিন জোড়ায় পড়ো। প্রথম জোড়ায় খাবারের ভারসাম্য ও নিজের পরিচ্ছন্নতা। দ্বিতীয় জোড়ায় ঘর এবং খাবার-পানির পরিচ্ছন্নতা। শেষ জোড়ায় শরীরচর্চা ও বিশ্রাম। ব্যক্তিগত অভ্যাসের নিচে আলাদা পাঁচটি উপবিন্দু আছে।|E1-এর উত্তর লেখার আগে চারটি সংকেত লেখো। hygiene-এর অর্থ, E-তে দেওয়া উপাদান, balanced diet-এ সঠিক অনুপাত এবং নিজের পরিচ্ছন্নতার উদাহরণ। শেষটির জন্য হাত, পোশাক, দাঁত, নখ ও পা নিয়ে বইয়ের তথ্য খুঁজে নাও।
+hygiene|হাইজিন|স্বাস্থ্যবিধি|noun|ˈhaɪdʒiːn|cleanliness practices|—|Our poster explains hand hygiene.|আমাদের পোস্টারে হাত পরিচ্ছন্ন রাখার অভ্যাস ব্যাখ্যা করা হয়েছে।
+balanced|ব্যালান্স্ট|সুষম|adjective|ˈbælənst|well-proportioned|unbalanced|The class drew a balanced meal.|শ্রেণির শিক্ষার্থীরা সুষম খাবারের ছবি আঁকল।
+household|হাউসহোল্ড|গৃহস্থালি|noun|ˈhaʊshəʊld|home and its members|—|Everyone in our household shares the work.|আমাদের পরিবারের সবাই কাজ ভাগ করে নেয়।
+Which section contains five smaller points?|Personal hygiene|Regular exercise|Sleep and rest|Cleaning the household|b অংশের নিচে পাঁচটি আলাদা বুলেট আছে।
+The list ends with a heading about rest and sleep.|True|f অংশে ঘুম ও বিশ্রামের কথা আছে।
+What does balanced refer to in the passage?|পাঠে balanced কী বোঝায়?|It refers to the proportions of different parts of the diet.|খাবারের বিভিন্ন উপাদানের সঠিক অনুপাত বোঝায়।
+The six headings ___ different habits.|describe|describes|describing|headings বহুবচন, তাই describe।
+
+32|F · Listening · F1|Listening for a routine|সোহান ও সাইমনের সংলাপে শূন্যস্থান আছে। কোন ঘরে সময়, কোন ঘরে ঘনত্ব আর কোনটিতে দক্ষতার প্রশ্ন হতে পারে আগে অনুমান করো। অডিও যাচাই না হওয়ায় অনুমানগুলোকে মূল উত্তরের মর্যাদা দিও না।|মূল অডিও পাওয়া গেলে প্রথমবার বিষয় শোনো, দ্বিতীয়বার শব্দ বসাও। F1-এ জোড়ায় কথোপকথন করো। আপাতত স্বতন্ত্র অনুশীলন — How often do you play? I play twice a week. এটি বোর্ডের রেকর্ডিং নয়।
+fitness|ফিটনেস|শারীরিক সক্ষমতা|noun|ˈfɪtnəs|physical condition|—|The club held a fitness event.|ক্লাবটি শারীরিক সক্ষমতা নিয়ে অনুষ্ঠান করল।
+jogging|জগিং|ধীরে দৌড়ানো|noun|ˈdʒɒɡɪŋ|running slowly|—|Mira enjoys jogging.|মীরা ধীরে দৌড়াতে পছন্দ করে।
+afternoon|আফটারনুন|বিকেল|noun|ˌɑːftəˈnuːn|time after midday|—|I read in the afternoon.|আমি বিকেলে পড়ি।
+Which sport appears in the visible lines of F?|Table tennis|Cricket|Hockey|Volleyball|মুদ্রিত সংলাপে টেবিল টেনিসের কথা আছে। শূন্যস্থান শুনতে হয় না।
+The printed activity leaves some words for the listener to supply.|True|F অংশটি শূন্যস্থান পূরণের শ্রবণকাজ।
+Who are the speakers in F?|F অংশে কারা কথা বলে?|Sohan and Simon are speaking.|সোহান ও সাইমন কথা বলছে।
+How often ___ you play table tennis?|do|does|is|সাধারণ বর্তমানের প্রশ্নে you-এর আগে do।
+
+32|F2 · F3 · G|From Simon’s timetable to a paragraph|F2-এর বর্ণনায় সময়কাল, দিনের সময় আর কতবার কাজটি হয় তা আলাদা করো। F3-তে নিজের রুটিন বা ইচ্ছা লেখো। G-তে সাইমনের তালিকা কপি না করে E-এর সূত্র ধরে একটি অনুচ্ছেদ গড়ো।|F3-এর মডেল — I walk with my sister in the afternoon. On Fridays we play outside. G-এর জন্য প্রথমে বিষয়বাক্য, পরে পরিচ্ছন্নতা ও বিশ্রামের উদাহরণ, শেষে সারকথা লেখো। ৫ নম্বরের চর্চায় প্রাসঙ্গিক তথ্য ২, সংযোগ ১, ক্রিয়া ১, বানান ও যতিচিহ্ন ১।
+usually|ইউজুয়ালি|সাধারণত|adverb|ˈjuːʒuəli|normally|rarely|I usually write after dinner.|আমি সাধারণত রাতের খাবারের পর লিখি।
+regularly|রেগিউলারলি|নিয়মিত|adverb|ˈreɡjələli|at regular intervals|irregularly|We meet regularly to practise.|অনুশীলনের জন্য আমরা নিয়মিত দেখা করি।
+once|ওয়ান্স|একবার|adverb|wʌns|one time|—|We visit the library once a week.|আমরা সপ্তাহে একবার গ্রন্থাগারে যাই।
+How long does Simon jog according to F2?|Thirty minutes|Five minutes|An hour|Two hours|half an hour মানে ত্রিশ মিনিট।
+Simon reports playing football every day.|False|ফুটবলের আগে sometimes আছে।
+Which activity does Simon do weekly?|সাইমন সপ্তাহে একবার কী করে?|He does yoga once a week.|সে সপ্তাহে একবার যোগব্যায়াম করে।
+Simon usually ___ up early.|gets|get|getting|usually অভ্যাস বোঝায়। Simon একবচন, তাই gets।
