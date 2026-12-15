@@ -1,0 +1,99 @@
+'use strict'
+const $=s=>document.querySelector(s), main=$('main'), grades=[6,7,8,9,10], names=['ষষ্ঠ','সপ্তম','অষ্টম','নবম','দশম'], bn=n=>n.toLocaleString('bn-BD')
+const words=L.flatMap(l=>l.words||[]), games=['Word Match','Word Scramble','Sentence Builder','Grammar Detective','Vocabulary Memory','Missing Word','Synonym & Antonym','Listening Challenge']
+let state={saved:{},history:[],marks:[],g:6},run
+try{Object.assign(state,JSON.parse(localStorage.ewl||'{}'))}catch{}
+function save(){try{localStorage.ewl=JSON.stringify(state)}catch{}}
+function show(s,title='English with Lata'){document.title=title+' · বাংলা সহায়িকায় ইংরেজি';main.innerHTML=s;main.focus();scrollTo(0,0)}
+const button=(label,action,v='',cl='')=>'<button class="'+cl+'" data-act="'+action+'" data-v="'+v+'">'+label+'</button>'
+const card=(link,title,sub)=>'<a class="card" href="#'+link+'"><small>'+sub+'</small><b>'+title+' ↗</b></a>'
+const grid=arr=>'<div class="grid">'+arr.join('')+'</div>'
+const selector='<h2 id="pick">শ্রেণি বেছে নাও</h2><div class="grades">'+grades.map(g=>'<a class="card" href="#class/'+g+'"><span>↗</span><small>CLASS '+g+'</small><b>'+names[g-6]+'</b>১ম ও ২য় পত্র</a>').join('')+'</div>'
+const list=a=>grid(a.map(l=>card('lesson/'+L.indexOf(l),l.title,'CLASS '+l.g+' · '+l.k)))
+const intro='<h2>শিক্ষকের পরিচয়</h2><p>মোছাঃ লতা আখতার · সহকারী শিক্ষক (ইংরেজি)<br>কাহালু সিদ্দিকীয়া কামিল মাদ্রাসা, বগুড়া।</p><p>এটি একটি স্বাধীন শিক্ষামূলক উদ্যোগ।</p>'
+const playLinks=()=>grid(games.map((t,i)=>card('game/'+i,t,'PLAY / 0'+(i+1))))
+const switches=path=>'<div class="row">'+grades.map(g=>'<a class="'+(g===state.g?'btn':'')+'" href="#'+path+'/'+g+'">Class '+g+'</a>').join('')+'</div>'
+const here=()=>L.filter(l=>l.g===state.g)
+function word(w){let i=words.indexOf(w),[en,m,pos,ex,tr]=w;return '<details><summary>'+en+' · '+pos+'</summary><h3>'+m+'</h3>'+ex+'<br>'+tr+'<div class="row">'+button('শুনুন','speak',i)+button(state.saved[i]?'বাদ দিন':'সংরক্ষণ','fav',i)+'</div></details>'}
+function render(){
+let [p,x,y]=location.hash.slice(1).split('/'),n=Number(x)
+run=null
+if(['class','words','games','test','Reading','Grammar','Writing'].includes(p)&&grades.includes(n)){state.g=n;save()}
+let a=here(),g=state.g
+if(!p||p==='home')return show('<section class="hero"><span>LEARN • PRACTICE • PLAY • EXCEL</span><h1>সহজে ইংরেজি শিখি,<br><em>আত্মবিশ্বাসে এগিয়ে যাই।</em></h1><p>দাখিল ষষ্ঠ থেকে দশম শ্রেণি · বাংলা ব্যাখ্যাসহ</p><div class="row"><a class="btn" href="#classes">শ্রেণি নির্বাচন করুন ↓</a><a href="#test">অনুশীলন শুরু করুন →</a></div></section>'+selector+'<h2>আজকের অনুশীলন</h2>'+grid([card('lesson/'+(state.last??0),L[state.last??0].title,state.last!=null?'আবার পড়ো':'READ & LISTEN'),card('words',a[0].words[new Date().getDate()%6][0],'WORD OF THE DAY'),card('games','খেলে শিখি','৮টি শব্দ ও বাক্যের খেলা'),card('test','নিজেকে যাচাই','১০ প্রশ্নের মডেল কুইজ')])+'<h2>Grammar Academy</h2>'+list(a.slice(1,5))+intro)
+if(p==='classes')return show(selector+'<p>২০২৬ · মৌলিক সহায়ক উপকরণ। বোর্ড পাঠের সঙ্গে মিলিয়ে দেখার কাজ বাকি।</p><a href="#books">পাঠ্যবইয়ের উৎস →</a>')
+if(p==='class')return show(switches('class')+'<h1>'+names[g-6]+' শ্রেণি</h1><h2>প্রথম পত্র · Reading & Listening</h2>'+list(a.slice(0,1))+'<h2>দ্বিতীয় পত্র · Grammar & Writing</h2>'+list(a.slice(1))+'<h2>আরও চর্চা</h2>'+grid([card('test','মডেল কুইজ','Exam practice'),card('games','খেলা','Game zone'),card('words','শব্দ','Vocabulary')]),'Class '+g)
+if(['Reading','Grammar','Writing'].includes(p))return show(switches(p)+'<h1>'+p+'</h1>'+list(a.filter(l=>l.k===p)),p)
+if(p==='lesson'&&L[n]){
+let l=L[n];state.last=n;state.g=l.g;save()
+let html='<article><a href="#class/'+l.g+'">← Class '+l.g+'</a>　<span class="tag">'+l.k+' · ২০২৬</span><h1>'+l.title+'</h1><div class="row noprint">'+button(state.marks.includes(n)?'বুকমার্ক সরান':'বুকমার্ক','mark',n)+button('প্রিন্ট','print')+(l.en?button('ধীরে শুনি','listen',n):'')+'</div><p>'+l.bn+'</p>'
+if(l.en)html+='<p lang="en">'+l.en+'</p>'
+if(l.words)html+='<h2>শব্দার্থ</h2>'+l.words.map(word).join('')+'<h2>নিজে বলো</h2>'+l.qa[0]+'<details><summary>নমুনা উত্তর</summary>'+l.qa.slice(1).join('<br>')+'</details><p>Retell the story in three sentences.</p>'
+if(l.prompt)html+='<p>'+l.note+'</p><h2>এবার নিজে লেখো</h2>'+l.prompt+'<label>অনুশীলনের খাতা (সংরক্ষিত হবে না)<textarea id="draft"></textarea></label><output></output><p>নিজে দেখো — বিষয়, বিন্যাস, ব্যাকরণ, শব্দচয়ন, বানান ও যতিচিহ্ন।</p>'
+if(l.q.length)html+='<h2>অনুশীলন</h2>'+button('কুইজ শুরু →','quiz',n,'btn')+'<ol>'+l.q.map(([s,o,ans,why])=>'<li>'+s+'<br>'+o.join(' / ')+'<details><summary>উত্তর দেখো</summary>'+ (s.includes('___')?s.replace('___',ans):ans)+' · '+why+'</details></li>').join('')+'</ol>'
+let related=here(),next=related[(related.indexOf(l)+1)%related.length]
+return show(html+'<a href="#lesson/'+L.indexOf(next)+'">পরবর্তী পাঠ · '+next.title+' →</a></article>',l.title)}
+if(p==='words')return show(switches(p)+'<h1>Vocabulary Lab</h1>শব্দে চাপ দিয়ে অর্থ দেখো। '+a[0].words.map(word).join('')+button('শব্দের কুইজ','quiz',g-6))
+if(p==='test')return show(switches(p)+'<article><h1>Practice test</h1><p>পাঠটি আগে পড়ে নাও। এরপর ১০টি প্রশ্নে নিজেকে যাচাই করো। এটি বোর্ড পরীক্ষা নয়।</p><p lang="en">'+a[0].en+'</p>'+button('শুরু','test','','btn')+'</article>')
+if(p==='games')return show(switches(p)+'<h1>Game Zone</h1>'+playLinks())
+if(p==='game'&&games[n])return show('<article><a href="#games">← সব খেলা</a><h1>'+games[n]+'</h1><p>Class '+g+' · '+['শব্দের সঠিক বাংলা অর্থে চাপ দাও।','এলোমেলো অক্ষর সাজিয়ে শব্দটি লেখো।','শব্দে চাপ দিয়ে বাক্যটি সাজাও।','নিয়ম মেনে সঠিক রূপ বেছে নাও।','শব্দ ও অর্থের জোড়া খুঁজে বের করো।','বাক্যের হারানো শব্দটি খুঁজে নাও।','সমার্থক বা বিপরীত শব্দ বেছে নাও। সব শ্রেণির জন্য।','শুনে অথবা বাক্য দেখে শব্দটি শনাক্ত করো।'][n]+'</p>'+button('শুরু','game',n,'btn')+'</article>',games[n])
+if(p==='search')return show('<h1>খুঁজুন</h1><label>শব্দ, পাঠ বা বিষয় <input type="search" id="find"></label><div id="results">'+list(L)+'</div>')
+if(p==='me'){let h=state.history,due=Object.keys(state.saved).filter(i=>state.saved[i].due<=Date.now())
+return show('<h1>আমার পড়া</h1>এই ব্রাউজারে অনুশীলন · '+h.reduce((s,r)=>s+r[1],0)+' XP<h2>বুকমার্ক</h2>'+list(state.marks.map(i=>L[i]))+'<h2>আজকের রিভিশন</h2>'+(due.length?button('শুরু','review'): 'আজ আর কোনো শব্দ বাকি নেই।')+Object.keys(state.saved).map(i=>word(words[i])).join('')+'<h2>সাম্প্রতিক ফল</h2>'+h.slice(0,15).map(r=>'<p>'+r[0]+' · '+r[1]+'/'+r[2]+'</p>').join('')+button('এই ডিভাইসের অগ্রগতি মুছুন','clear'))}
+if(p==='books')return show('<article><h1>বই ও উৎস</h1><a href="https://nctb.gov.bd/">NCTB · পাঠ্যপুস্তক সূচি</a><p><a href="https://nctb.gov.bd/pages/static-pages/695b9900c4774958d7b704c2">২০২৬ দাখিল অষ্টম শ্রেণির তালিকা</a></p><a href="https://bmeb.gov.bd/pages/files/6919975e933eb65569ddc563">BMEB · ২০২৭ পরীক্ষার নির্দেশনার পাতা</a><p>১৫ ডিসেম্বর ২০২৬ · বইয়ের পাঠ ও সংশোধিত নম্বরবণ্টন যাচাই বাকি। এই সাইটের নিজস্ব অনুশীলনগুলো বোর্ডের পাঠ বা প্রশ্ন নয়।</p></article>')
+if(p==='help')return show(intro+'<details><summary>কীভাবে শুরু করব?</summary>শ্রেণি বেছে একটি পাঠ পড়ো। কুইজ শেষে ভুলগুলো আবার দেখো।</details><details><summary>শব্দ শুনতে পারছি না কেন?</summary>ডিভাইসের ইংরেজি কণ্ঠ প্রয়োজন। বিকল্প হিসেবে লেখা পড়ো।</details><a href="#books">বই ও উৎস</a>')
+if(p==='privacy')return show('<article><h1>গোপনীয়তা ও শর্ত</h1>অতিথির বুকমার্ক, শব্দ ও ফল এই ব্রাউজারে থাকে। শেয়ার করা ফোনে আমার পড়া থেকে মুছে দাও। নাম বা ব্যক্তিগত তথ্য লিখো না। ডিভাইসের কণ্ঠসেবা ইন্টারনেট ব্যবহার করতে পারে। ব্যক্তিগত অনুশীলনের জন্য ব্যবহার করো।<p>Guest progress stays in this browser. Clear it on shared devices. Speech may use your device’s online service. Independent practice only.</p></article>')
+show('<h1>পাতা পাওয়া যায়নি</h1><a href="#home">ফিরে যান</a>')}
+
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function say(t){if(!window.speechSynthesis)return alert('কণ্ঠসেবা নেই। লেখাটি পড়ো।');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.78;speechSynthesis.speak(u)}
+function start(name,q,mode=-1){run={name,q,mode,i:0,score:0,miss:[]};ask()}
+function game(n){
+let w=here()[0].words, q=w.map(([e,m,p,ex,tr],i)=>[m,shuffle(w.map(a=>a[0])),e,ex+' · '+tr])
+if(n===0)q=here()[0].q.slice(3)
+if(n===1)q.forEach(r=>{let s=shuffle(r[2]).join('');r[0]+=' · '+(s===r[2]?s.split('').reverse().join(''):s)})
+if(n===2)q=w.map(([e,m,p,ex,tr])=>[tr,shuffle(ex.split(' ')),ex,ex])
+if(n===3)q=shuffle(here().slice(1).flatMap(l=>l.q)).slice(0,6)
+if(n===4){let deck=shuffle(w.slice(0,4).flatMap(([e,m],i)=>[[e,i],[m,i]]));run={deck,open:null,done:[],tries:0};return memory()}
+if(n===5)q.forEach((r,i)=>{r[0]=w[i][3].replace(new RegExp('\\b'+r[2]+'\\b','i'),'___')})
+if(n===6)q=[['quiet ↔ opposite',['noisy','silent','calm'],'noisy','নীরবের বিপরীত কোলাহলপূর্ণ।'],['genuine ≈ similar',['real','false','late'],'real','দুটিই আসল বোঝায়।'],['wet ↔ opposite',['dry','damp','soft'],'dry','ভেজা ও শুকনো বিপরীত।'],['postpone ≈ similar',['delay','begin','cancel'],'delay','পিছিয়ে দেওয়া।'],['choose ≈ similar',['select','hide','forget'],'select','বেছে নেওয়া।']]
+if(n===7)q.forEach((r,i)=>r[0]=w[i][3])
+start(games[n],shuffle(q),n)}
+function memory(){
+let r=run;show('<article><a href="#games">← বের হও</a><h2>Vocabulary Memory · '+r.done.length+'/4</h2>চেষ্টা '+r.tries+'<div class="grid">'+r.deck.map(([t,id],i)=>r.done.includes(id)?'<p class="good">'+t+' ✓</p>':button(r.open===i||r.other===i?t:'কার্ড '+(i+1),'flip',i)).join('')+'</div>'+(r.other!=null?button('মেলেনি · আবার চেষ্টা','hide'):'')+'</article>')
+if(r.done.length===4){r.name=games[4];r.score=4;r.q=Array(4);r.miss=[];r.mode=4;finish()}}
+function finish(){let r=run;state.history.unshift([r.name,r.score,r.q.length]);state.history.length=Math.min(state.history.length,100);save()
+show('<article><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>')}
+function ask(){
+let r=run;if(r.i===r.q.length)return finish()
+r.lock=false;r.parts=[];let [s,o]=r.q[r.i],m=r.mode
+show('<article><a href="#class/'+state.g+'">← বের হও</a><h2>'+r.name+'</h2><small>'+(r.i+1)+' / '+r.q.length+' · স্কোর '+r.score+'</small>'+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):o.map((_,i)=>i).sort(()=>Math.random()-.5).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')}
+function answer(v){let r=run;if(r.lock)return;r.lock=true;let item=r.q[r.i],[s,o,a,why,id]=item,ok=v.trim().toLowerCase()===a.toLowerCase()
+if(ok)r.score++;else r.miss.push(item)
+if(id!=null){let k=state.saved[id];k.stage=ok?Math.min(4,k.stage+1):0;k.due=Date.now()+[0,1,3,7,14][k.stage]*86400000;save()}
+$('#choices').hidden=true;$('#feedback').innerHTML='<p class="'+(ok?'good':'bad')+'">'+(ok?'ঠিক হয়েছে':'সঠিক উত্তর')+' · '+a+'<br>'+why+'</p>'+button('পরবর্তী →','next','','btn');$('#feedback button').focus()}
+main.addEventListener('click',ev=>{
+let b=ev.target.closest('button');if(!b)return;let i=+b.dataset.v,r=run,t=b.dataset.act
+switch(t){
+case 'print':return print()
+case 'listen':return say(L[i].en)
+case 'speak':return say(words[i][0])
+case 'audio':return say(r.q[r.i][0])
+case 'mark':state.marks=state.marks.includes(i)?state.marks.filter(j=>j!==i):[...state.marks,i];save();return render()
+case 'fav':if(state.saved[i])delete state.saved[i];else state.saved[i]={stage:0,due:0};save();b.textContent=state.saved[i]?'বাদ দিন':'সংরক্ষণ';return
+case 'review':return start('Revision',Object.keys(state.saved).filter(j=>state.saved[j].due<=Date.now()).map(j=>[words[j][1],shuffle(words.map(w=>w[0]).filter(w=>w!==words[j][0])).slice(0,3).concat(words[j][0]),words[j][0],words[j][3],j]))
+case 'clear':if(confirm('মুছে ফেলবে?')){localStorage.removeItem('ewl');location.reload()}return
+case 'test':return start('Class '+state.g,shuffle(here().flatMap(l=>l.q)).slice(0,10))
+case 'quiz':return start(L[i].title,shuffle(L[i].q))
+case 'game':return game(i)
+case 'answer':return answer(r.q[r.i][1][i])
+case 'spell':return answer($('#spell').value)
+case 'part':r.parts.push(b.textContent);b.disabled=true;$('#feedback').textContent=r.parts.join(' ');if(r.parts.length===r.q[r.i][1].length)answer(r.parts.join(' '));return
+case 'next':r.i++;return ask()
+case 'retry':if(r.mode>=0)return game(r.mode);if(r.name==='Revision')return render();return start(r.name,shuffle(r.q))
+case 'flip':if(r.other!=null||r.open===i)return;if(r.open==null)r.open=i;else{r.tries++;if(r.deck[r.open][1]===r.deck[i][1]){r.done.push(r.deck[i][1]);r.open=null}else r.other=i}return memory()
+case 'hide':r.open=r.other=null;return memory()
+}})
+main.oninput=e=>{let s=e.target.value.trim();if(e.target.id==='draft')$('output').textContent=(s?s.split(/\s+/).length:0)+' words';if(e.target.id==='find')$('#results').innerHTML=list(L.filter(l=>JSON.stringify(l).normalize().toLowerCase().includes(s.normalize().toLowerCase())))||'কিছু পাওয়া যায়নি।'}
+window.onhashchange=()=>{window.speechSynthesis?.cancel();render()};render()
+

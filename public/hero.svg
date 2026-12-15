@@ -1,0 +1,9 @@
+<svg viewBox="0 0 400 310" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="201" cy="153" r="138" fill="#194969"/><circle cx="202" cy="156" r="125" fill="none" stroke="#639598" stroke-dasharray="3 9"/>
+<g transform="rotate(-12 145 100)"><rect x="83" y="41" width="116" height="101" rx="19" fill="#8ce0be"/><path fill="#8ce0be" d="M103 139v22l30-23"/><text x="102" y="112" font-family="Georgia" font-size="62" fill="#103859">Aa</text></g>
+<g transform="rotate(11 265 93)"><rect x="220" y="61" width="88" height="77" rx="17" fill="#ffca63"/><path fill="#ffca63" d="M291 136v19l-22-18"/><text x="239" y="116" font-size="48" font-weight="bold" fill="#103859">অ</text></g>
+<path d="M47 177Q130 166 200 213Q264 165 353 177L345 261Q268 246 200 279Q124 244 55 261Z" fill="#42bcac"/>
+<path d="M60 165Q130 153 200 201Q273 150 340 165L332 248Q266 237 200 269Q130 235 67 248Z" fill="#b9dad9"/>
+<path d="M74 149Q139 144 200 193V266Q143 224 78 235Z" fill="#fffdf0"/><path d="M326 149Q261 144 200 193V266Q257 224 322 235Z" fill="#e5f3ef"/>
+<path stroke="#8aadae" stroke-width="5" stroke-linecap="round" fill="none" d="M96 177q44 0 82 26m-82-8q40 0 82 26m48-20q38-24 76-24m-76 42q38-24 76-24"/>
+<path fill="#ffca63" d="M39 92l6 16 16 6-16 6-6 16-6-16-16-6 16-6zM337 24l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></svg>
