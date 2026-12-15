@@ -20,10 +20,25 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const allTerms=course.flatMap(r=>(r.words||[]).map((w,i)=>({w,r,i})))
 function wordRow(r,i){let [term,pron,m,pos,example]=r.words[i],k=wordKey(r,i)
 return '<div class="word"><div><b lang="en">'+term+'</b><small>'+pron+' · '+pos+'</small></div><span>'+m+'</span><div class="tools">'+button('শুনুন','sound',k)+button(state.terms?.[k]?'সরান':'রাখুন','keep',k)+'</div><div class="usage" lang="en">'+example+(r.words[i][5]?'<small>/'+r.words[i][5]+'/ · '+r.words[i][8]+'<br>কাছাকাছি অর্থ · '+r.words[i][6]+(r.words[i][7]==='—'?'':'　বিপরীত · '+r.words[i][7])+'</small>':'')+' '+button('বাক্য শুনি','repeat',k)+'</div></div>'}
+const badges=['📖','🧩','✍️','💬','🎮','🎯']
 function home(){
-let g=state.g,r=course.find(r=>r.id===state.resume&&r.g===ewlGrade(g))||applicable('Reading').find(t=>g!==6||t.u===3)
-let items=catalog[bookID(g,'Reading')].filter(r=>r[2]!=='Back matter')
-return show('<div class="hero"><div><div class="cap">Dakhil English　 /　 2026</div><h1>শব্দ থেকে বাক্য,<br><em>বুঝে পড়ি ইংরেজি।</em></h1><p>আগে শব্দের অর্থ জেনে নাও। তারপর বই খুলে পড়ো, প্রশ্নের উত্তর দাও নিজের মতো করে।</p><a class="btn" href="'+link(r)+'">'+(r.id===state.resume?'আবার পড়ি':'পাঠ শুরু করি')+'　→</a></div><a class="paper" href="'+link(r)+'"><small>'+r.k+'　/　'+(r.lesson||r.topic)+'</small><strong>'+r.title+'</strong>'+(r.words||[]).slice(0,2).map(([w,pr,m])=>'<div><span>'+m+'</span>'+w+'</div>').join('')+'</a></div>'+head('01　 /　 Choose your class','তোমার শ্রেণি বেছে নাও')+gradeStrip('home')+head('02　 /　 Learning paths',names[g-6]+' শ্রেণির পড়াশোনা')+'<div class="split"><a class="card path" href="#Reading/'+g+'"><i class="icon">01</i><h2>English for Today</h2><p>'+bn(items.length)+(g===6?'টি পাঠ':'টি ইউনিট')+' · শব্দার্থ, পাঠসহায়িকা ও কুইজ</p><strong>প্রথম পত্র খুলুন　→</strong></a><a class="card path" href="#Grammar/'+g+'"><i class="icon">02</i><h2>Grammar & Composition</h2><p>'+bn(applicable('Grammar').length)+'টি নিয়মের চর্চা · '+bn(applicable('Writing').length)+'টি লেখার মডেল</p><strong>দ্বিতীয় পত্র খুলুন　→</strong></a></div>'+head('Independent practice','নিজের গতিতে শেখো')+grid([card('words','শব্দ ঝালাই','Vocabulary'),card('games','খেলে শিখি','Game Zone'),card('test','মডেল পরীক্ষা','Self-check')])+'<section class="section panel">'+intro+'</section>','English with Lota')}
+const g=state.g, reading=applicable('Reading'), r=course.find(t=>t.id===state.resume&&t.g===ewlGrade(g))||reading[0]
+const words=reading.reduce((n,t)=>n+t.words.length,0),done=applicable().filter(t=>state.done?.[t.id]).length
+const pathsForGrade=[
+ ['Reading','Reading Studio','গল্প, সংলাপ ও পাঠের কুইজ',reading.length+'টি অংশ'],
+ ['Grammar','Grammar Academy','নিয়ম বুঝে বাক্য বানাও',applicable('Grammar').length+'টি নিয়ম'],
+ ['Writing','Writing Studio','নমুনা দেখে নিজে লেখো',applicable('Writing').length+'টি মডেল'],
+ ['words','Vocabulary Lab','শোনো, বলো ও মনে রাখো',words+'টি এন্ট্রি'],
+ ['games','Game Zone','শব্দ আর বাক্য নিয়ে খেলো',games.length+'টি খেলা'],
+ ['test','Quick Quiz','নিজের প্রস্তুতি যাচাই করো','অনুশীলন']]
+return show(`<section class="sky"><div class="welcome"><span class="skyTag">✦　দাখিল ২০২৬　·　${names[g-6]} শ্রেণি</span><h1>চলো, ইংরেজি শিখি<br><em>গল্পে আর খেলায়!</em></h1>
+<p>${r.id===state.resume?'যেখানে থেমেছিলে':'প্রথম পাঠ'}　·　<strong>${r.title}</strong></p>
+<div class="actions"><a class="btn" href="${link(r)}">${r.id===state.resume?'আবার শুরু করি':'পাঠ শুরু করি'}　→</a><a class="btn alt" href="#games/${g}">খেলে শিখি</a></div></div><img src="/wings.svg" width="560" height="335" alt="" fetchpriority="high"></section>
+<div class="between strand"><h2>তোমার শ্রেণি</h2><a href="#me">★　${done}টি কুইজ সম্পন্ন　›</a></div>
+${gradeStrip('home')}<div class="between strand"><h2>আজ কী শিখবে?</h2><a href="#search">পাঠ খুঁজে নাও　↗</a></div>
+<div class="lanes">${pathsForGrade.map(([path,title,copy,count],i)=>`<a class="lane" href="#${path}/${g}"><i aria-hidden="true">${badges[i]}</i><div><b>${title}</b><span>${copy}</span><small>${count}　→</small></div></a>`).join('')}</div>
+<section class="section panel">${intro}</section>`,'English with Lota')
+}
 function explorer(k){
 let g=state.g,b=bookID(g,k),rows=catalog[b],a=applicable(k)
 let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a target="_blank" rel="noopener noreferrer" href="'+bookLink(a[0])+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
