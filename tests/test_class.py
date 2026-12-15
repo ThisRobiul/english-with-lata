@@ -122,3 +122,45 @@ def test_classroom():
         assert db.session.get(Attempt, 2).score == 0
     send(student, "/logout")
     assert student.get("/work/1").status_code == 403
+
+
+def test_expiry_reset_headers_and_limits():
+    with app.app_context():
+        db.drop_all()
+        migrate()
+        owner = User(name="tester", role="owner", pwd=generate_password_hash(pw))
+        db.session.add(owner)
+        db.session.add(Invite(digest=digest("expired"), expires=now() - 1))
+        db.session.commit()
+    c = app.test_client()
+    send(c, "/activate", 403, name="new", password=pw, token="expired")
+    send(c, "/login", 403, name="' OR 1=1", password=pw)
+    send(c, "/login", name="tester", password=pw)
+    send(c, "/batch", grade=7, title="Batch")
+    r = send(c, "/invite", 200, batch=1)
+    secret = BeautifulSoup(r.data, "html.parser").select_one("article p").text
+    learner = app.test_client()
+    send(learner, "/activate", name="user7", password=pw, token=secret)
+    send(learner, "/login", name="user7", password=pw)
+    r = send(c, "/invite", 200, reset=2)
+    reset = BeautifulSoup(r.data, "html.parser").select_one("article p").text
+    new = secrets.token_urlsafe()
+    send(app.test_client(), "/activate", token=reset, password=new)
+    assert learner.get("/").status_code == 302
+    send(learner, "/login", 403, name="user7", password=pw)
+    send(learner, "/login", name="user7", password=new)
+    r = learner.get("/")
+    assert "no-store" in r.headers["Cache-Control"]
+    assert "frame-ancestors 'none'" in r.headers["Content-Security-Policy"]
+    assert r.headers["X-Robots-Tag"] == "noindex"
+    for path in [
+        "/.env",
+        "/.git/config",
+        "/instance/activate-once.txt",
+        "/backup.sql",
+        "/setup",
+    ]:
+        assert learner.get(path).status_code == 404
+    for i in range(6):
+        r = c.post("/login", data={})
+    assert r.status_code == 429

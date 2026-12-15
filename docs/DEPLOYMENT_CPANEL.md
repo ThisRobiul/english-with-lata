@@ -1,0 +1,8 @@
+# Scoped cPanel installation
+
+1. Confirm the intended account and unused dedicated subdomain. Keep web, application and repository paths distinct. Do not share the main document root. Verify TLS before login.
+2. Clone this release outside any served path. Copy only public/ contents to the new document root. Do not expose the clone, app root, backups or database files.
+3. Create a dedicated MySQL database and user. Grant SELECT, INSERT, UPDATE, DELETE, CREATE, REFERENCES and INDEX on that database alone. Check Unicode defaults.
+4. Set up Python 3.12 on the new subdomain at /classroom. Use an independent private application root, startup passenger_wsgi.py, entry application. Set EWL_DB, EWL_USER and EWL_PASS privately in the scoped environment. No test flag. Copy requirements.txt, app.py, passenger_wsgi.py and templates there, preserving the original generated startup separately. Install requirements in that virtual environment and restart that app only.
+5. Visit the HTTPS login once. Initial migration creates the tables and an owner activation file in the private instance directory. Only the verified owner reads activate-once.txt and submits it at the activation form within 24 hours. A successful owner activation removes the file. No permanent default password. If expired, an authorised operator must verify there is no owner, privately retire the expired file and restart the isolated app to issue a new one. Do not change live owners through bootstrap.
+6. Verify login, a disposable classroom flow, headers, backups and a restore in isolation. The application is independent of the static release except style.css and class.js. Do not deploy .git, instance or repository documentation publicly under the website.
