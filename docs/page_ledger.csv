@@ -347,15 +347,15 @@ C07_EFT,109,104,True,body candidate,90,11,extracted,section source reviewed
 C07_EFT,110,105,True,body candidate,94,26,extracted,section source reviewed
 C07_EFT,111,106,True,body candidate,71,31,review,section source reviewed
 C07_EFT,112,107,True,body candidate,83,23,extracted,section source reviewed
-C07_EFT,113,108,False,back matter or end,92,36,extracted,pending
-C07_EFT,114,109,True,back matter or end,91,32,extracted,pending
-C07_EFT,115,110,True,back matter or end,93,32,extracted,pending
-C07_EFT,116,111,False,back matter or end,90,27,extracted,pending
-C07_EFT,117,112,True,back matter or end,91,29,extracted,pending
-C07_EFT,118,113,True,back matter or end,95,28,extracted,pending
-C07_EFT,119,114,False,back matter or end,91,36,extracted,pending
-C07_EFT,120,115,True,back matter or end,89,39,extracted,pending
-C07_EFT,121,116,True,back matter or end,93,37,extracted,pending
+C07_EFT,113,108,False,back matter or end,92,36,extracted,section source reviewed
+C07_EFT,114,109,True,back matter or end,91,32,extracted,section source reviewed
+C07_EFT,115,110,True,back matter or end,93,32,extracted,section source reviewed
+C07_EFT,116,111,False,back matter or end,90,27,extracted,section source reviewed
+C07_EFT,117,112,True,back matter or end,91,29,extracted,section source reviewed
+C07_EFT,118,113,True,back matter or end,95,28,extracted,section source reviewed
+C07_EFT,119,114,False,back matter or end,91,36,extracted,section source reviewed
+C07_EFT,120,115,True,back matter or end,89,39,extracted,section source reviewed
+C07_EFT,121,116,True,back matter or end,93,37,extracted,section source reviewed
 C07_EFT,122,117,False,back matter or end,81,5,extracted,spot-check only
 C07_GC,1,,False,front,96,4,extracted,pending
 C07_GC,2,,False,front,96,7,extracted,pending

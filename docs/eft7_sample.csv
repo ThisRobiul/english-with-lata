@@ -1,0 +1,14 @@
+question,section,question_pdf,key_pdf,skill,offered,required,marks_each,review_note
+1,Reading,113-114,119,MCQ,7,7,1,distinct questions
+2,Reading,115,119,short,5,5,2,own words
+3,Reading,115,119,cloze,5,5,1,word bank
+4,Reading,115,119,meaning,5,5,1,in context
+5,Reading,116,119,table,5,5,1,log
+6,Reading,116-117,119,true false,5,5,2,book 1 each - practice adds 1 for evidence or correction per item
+7,Reading,117,119,summary,1,1,5,rubric
+8,Reading,117,120,matching,5,5,1,complete sentences
+9,Reading,117,120,sequence,8,8,1,letters
+10,Reading,118,120,poetry,8,5,2,any five
+11,Writing,118,120,story,1,1,10,title plus ten sentences
+12,Writing,118,121,paragraph,1,1,10,150 words
+13,Writing,118,121,dialogue,1,1,10,favourite sports
