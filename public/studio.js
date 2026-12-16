@@ -46,6 +46,7 @@ let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · য
 if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
 if(g===7&&k==="Reading")s+='<a class="line" href="paper7.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্নপত্র, উত্তর ও মূল্যায়ন</small></a>'
 if(g===8&&k==="Reading")s+='<a class="line" href="paper8.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্ন ও উত্তরসংকেত</small></a>'
+if(g>=9&&k==="Reading")s+='<a class="line" href="paper9.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্ন ও উত্তরসংকেত</small></a>'
 rows.forEach(([title,p,type,n],idx)=>{
  if(type==='Back matter'||(k==='Writing')!==type.startsWith('Composition'))return
  let rr=a.filter(l=>l.u===idx+1)

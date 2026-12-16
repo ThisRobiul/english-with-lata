@@ -104,22 +104,22 @@ C08_GC,Composition heading,,Letter writing,195,1,0,0,0,1,reference only,pending,
 C08_GC,Composition heading,,Writing email,204,1,0,0,0,1,reference only,pending,partial
 C08_GC,Composition heading,,Developing Composition,209,1,0,0,0,1,reference only,pending,partial
 C0910_EFT,Unit,1,Sense of Self,1,4,16,40,4,0,reference only,pending,partial
-C0910_EFT,Unit,2,Climate Change,8,1,5,12,1,0,reference only,pending,partial
-C0910_EFT,Unit,3,Pastimes,23,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,4,Events and Festivals,38,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,5,Problems Around Us,50,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,6,Our Neighbours,64,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,7,People Who Stand Out,84,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,8,World Heritage,102,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,9,Unconventional Jobs,113,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,10,Dreams,122,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,11,Reading from English Literature,132,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,12,Roots,151,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,13,Loneliness,164,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,14,Renewable Energy,175,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,15,Media and Modes of E-communication,185,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Unit,16,Graffiti,196,0,0,0,0,0,reference only,pending,not mapped
-C0910_EFT,Back matter,,Sample Question,200,0,0,0,0,0,reference only,pending,not mapped
+C0910_EFT,Unit,2,Climate Change,8,5,17,44,5,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,3,Pastimes,23,5,15,40,5,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,4,Events and Festivals,38,6,18,48,6,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,5,Problems Around Us,50,5,15,40,5,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,6,Our Neighbours,64,5,15,40,5,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,7,People Who Stand Out,84,7,21,56,7,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,8,World Heritage,102,4,12,32,4,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,9,Unconventional Jobs,113,3,9,24,3,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,10,Dreams,122,4,12,32,4,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,11,Reading from English Literature,132,11,33,88,11,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,12,Roots,151,4,12,32,4,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,13,Loneliness,164,3,9,24,3,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,14,Renewable Energy,175,2,6,16,2,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,15,Media and Modes of E-communication,185,3,9,24,3,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Unit,16,Graffiti,196,1,3,8,1,0,reference only,Ready for Teacher Review,partial
+C0910_EFT,Back matter,,Sample Question,201,0,0,0,0,0,reference only,pending,practice in paper9.html
 C0910_GC,Grammar unit,1,The Noun,1,4,0,8,0,0,reference only,pending,partial
 C0910_GC,Grammar unit,2,Pronouns and Possessives,14,1,0,2,0,0,reference only,pending,partial
 C0910_GC,Grammar unit,3,Adjectives,22,1,0,2,0,0,reference only,pending,partial
