@@ -2,9 +2,11 @@
 import hashlib, hmac, secrets, re, json
 from datetime import datetime, timedelta, timezone
 from collections import Counter, defaultdict
+from flask import Response
+import io, csv
 from flask import abort, request, g, session, redirect, url_for, render_template, flash
 from werkzeug.security import check_password_hash, generate_password_hash
-from app import app, db, now, User, Batch, Invite, digest, guard, field, num, get, Task, Event, dummy
+from app import Attempt, app, db, now, User, Batch, Invite, digest, guard, field, num, get, Task, Event, dummy
 from scorebook import PracticeResult
 
 DHAKA = timezone(timedelta(hours=6))
@@ -90,6 +92,8 @@ def student(lock=False):
 
 @app.before_request
 def public_classroom():
+    if request.method=='GET' and not g.user and request.endpoint in ('leaderboard','challenge','personal_scores'):
+        return redirect(url_for('mobile_login',next=request.endpoint))
     if request.endpoint=='home' and g.user and g.user.role=='student':
         if not g.user.batch or request.args.get('batch')!='1':
             return dashboard()
@@ -145,7 +149,7 @@ def mobile_login():
     if g.user:
         return redirect(url_for('home'))
     if request.method=='GET':
-        return portal('signin')
+        return portal('signin',destination=request.args.get('next','dashboard'))
     key=mobile_key(field('mobile'))
     p=Learner.query.filter_by(mobile=key).first() if key else None
     u=get(User,p.uid) if p else None
@@ -153,7 +157,8 @@ def mobile_login():
     if not (valid and u and u.role=='student'):
         return failed('signin','নম্বর অথবা পাসওয়ার্ড মেলেনি।',403)
     sign_in(u)
-    return redirect(url_for('dashboard'),303)
+    target=request.form.get('next')
+    return redirect(url_for(target if target in ('leaderboard','challenge','personal_scores') else 'dashboard'),303)
 
 
 @app.route('/recover',methods=['GET','POST'])
@@ -313,7 +318,17 @@ def dashboard(code=None):
     practice=PracticeResult.query.filter_by(student=p.uid)
     ranks=board(p)
     badges=[label for label,ok in [('First challenge',rows),('First star',awards),('Daily goal',days[today]>=p.goal),('7-day streak',series[0]>=7),('30-day streak',series[0]>=30)] if ok]
-    return portal('dashboard',p=p,code=code,xp=xp,active=activity,streak=series,done=days[today],
+    batch=db.session.get(Batch,g.user.batch) if g.user.batch else None
+    tasks=[]
+    if batch and batch.active:
+        finished={a.task for a in Attempt.query.filter_by(student=p.uid,closed=True)}
+        tasks=[x for x in Task.query.filter(Task.batch==batch.id,Task.ends>now()).order_by(Task.ends) if x.id not in finished]
+    level='Beginner'
+    for required,label in [(30,'Explorer'),(80,'English Star'),(150,'English Achiever')]:
+        if xp['all']>=required:
+            level=label
+    last=rows[:6]
+    return portal('dashboard',p=p,code=code,level=level,tasks=tasks,latest=[(BANK[r.key][0],r.correct,r.closed) for r in last if r.key in BANK],xp=xp,active=activity,streak=series,done=days[today],
         rank=next((r for r,item,mine in ranks if mine),None),weak=weak,badges=badges,
         n=len(rows),right=correct,accuracy=round(100*correct/len(rows)) if rows else None,
         practice=practice.order_by(PracticeResult.id.desc()).limit(5).all(),count=practice.count())
@@ -340,7 +355,17 @@ def challenge():
             if mine.filter(Round.started>t-3600).count()>=50:
                 abort(429)
             won={x.key for x in Award.query.filter_by(uid=p.uid)}
-            pool=list(set(BANK)-won) or list(BANK)
+            # Revisit a missed question on a later Dhaka day, without duplicate XP.
+            previous=mine.filter(Round.chosen>=0).order_by(Round.closed.desc()).limit(150).all()
+            seen=set()
+            due=[]
+            for attempt in previous:
+                if attempt.key in seen or attempt.key not in BANK:
+                    continue
+                seen.add(attempt.key)
+                if not attempt.correct and attempt.closed<periods(t)['today'][0]:
+                    due.append(attempt.key)
+            pool=due or list(set(BANK)-won) or list(BANK)
             recent=mine.order_by(Round.started.desc()).first()
             if recent and recent.started>=t:
                 return redirect(url_for('challenge'),303)
@@ -388,13 +413,33 @@ def insights():
         return redirect(url_for('insights'),303)
     week=periods(now())['week'][0]
     active=db.session.query(db.func.count(db.distinct(Round.uid))).filter(Round.closed>=week,Round.chosen>=0).scalar()
+    members=db.session.query(Learner,Batch).join(User,User.id==Learner.uid).join(Batch,Batch.id==User.batch).filter(User.role=='student')
+    for name,column in [('grade',Batch.grade),('batch',Batch.id),('uid',Learner.uid)]:
+        if request.args.get(name):
+            value=request.args.get(name,type=int)
+            if not value or value>2147483647:
+                abort(400)
+            members=members.filter(column==value)
+    stats=defaultdict(Counter)
+    for uid,key,ok,n in db.session.query(Round.uid,Round.key,Round.correct,db.func.count()).join(User,User.id==Round.uid).filter(
+            User.batch.isnot(None),Round.closed>=week,Round.chosen>=0).group_by(Round.uid,Round.key,Round.correct):
+        stats[uid]['tries']+=n
+        stats[uid]['right']+=n if ok else 0
+        if not ok and key in BANK:
+            stats[uid][BANK[key][0]]+=n
     entries=[]
-    for u in User.query.filter(User.role=='student',User.batch.isnot(None)).all():
-        p=db.session.get(Learner,u.id)
-        if p:
-            q=Round.query.filter(Round.uid==u.id,Round.closed>=week,Round.chosen>=0)
-            entries.append((p,get(Batch,u.batch).title,q.count(),q.filter_by(correct=True).count()))
-    return portal('insights',entries=entries,active=active,count=User.query.filter_by(role='student').count(),cfg=config())
+    for p,b in members.order_by(Batch.id,Learner.alias):
+        q=stats[p.uid]
+        review=', '.join(k for k in q if k not in ('right','tries') and q[k]>=2)
+        entries.append((p,b,q['tries'],q['right'],review))
+    if request.args.get('export')=='csv':
+        out=io.StringIO()
+        writer=csv.writer(out)
+        writer.writerow(['Alias','Class','Batch ID','Weekly attempts','Correct','Topics with repeated mistakes'])
+        for p,b,n,k,review in entries:
+            writer.writerow([p.alias,b.grade,b.id,n,k,review])
+        return Response(out.getvalue(),mimetype='text/csv',headers={'Content-Disposition':'attachment; filename=weekly-practice.csv'})
+    return portal('insights',entries=entries,active=active,count=User.query.filter_by(role='student').count(),cfg=config(),batches=Batch.query.all())
 
 @app.get('/progress')
 def practice_progress():

@@ -16,7 +16,7 @@ a,b,t=app.test_client(),app.test_client(),app.test_client()
 phone='০১৭০০০০০০০০'
 pw=secrets.token_hex(20)
 fields=dict(password=pw,confirm=pw,consent='guardian-v1')
-assert a.get('/leaderboard').status_code==403
+assert a.get('/leaderboard').status_code==302
 assert a.post('/register').status_code==400
 send(a,'/register',expected=400,mobile='1234',**fields)
 response=send(a,'/register',expected=200,mobile=phone,role='owner',**fields)
@@ -63,6 +63,9 @@ send(a,'/profile','/dashboard',grade=7,goal=4,avatar='Robin',listed='yes')
 assert 'Reader-' not in a.get('/leaderboard').text
 send(t,'/login',name='Owner',password=pw)
 assert t.get('/insights').status_code==200
+assert 'Reader-' in t.get('/insights?grade=7&export=csv').text
+assert 'Reader-' not in t.get('/insights?grade=6&export=csv').text
+assert a.get('/insights?export=csv').status_code==403
 send(t,'/insights','/insights',uid=uid,allow='yes')
 assert 'Reader-' in a.get('/leaderboard').text
 assert 'Reader-' not in b.get('/leaderboard?period=last').text
