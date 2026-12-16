@@ -1,0 +1,18 @@
+Lesson 3 · What Games and Sports Do You Like?|ছবি ও ছক ব্যবহার করে পছন্দ এবং কত ঘন ঘন খেলো তা বলো।|কোন খেলাটি সরঞ্জাম দেখে চিনতে পারো?|দুটি অভ্যাসের ঘনত্ব তুলনা করো।|I often go jogging, but I seldom play tennis.
+78|A · Look for clues|Which activity fits the picture?|ছবির বল, র‍্যাকেট, পুল ও শরীরের ভঙ্গি খেলার সূত্র দেয়। g-তে দুজন দৌড়াচ্ছে, h-তে একজন বসে যোগাভ্যাস করছে। ছবি থেকে কারও ব্যক্তিগত পছন্দ বা সব মেয়ের ও ছেলের অভ্যাস নির্ধারণ করা যায় না।|সঙ্গী ছবির বস্তু বর্ণনা করবে। তুমি অক্ষর ও সম্ভাব্য কাজের নাম বলবে।
+jogging|জগিং|হালকা দৌড়|noun|ˈdʒɒɡɪŋ|slow running|—|They go jogging in pairs.|তারা জোড়ায় হালকা দৌড়ায়।
+yoga|ইয়োগা|যোগব্যায়াম|noun|ˈjəʊɡə|practice of poses and breathing|—|She practises yoga indoors.|সে ঘরে যোগব্যায়াম করে।
+racket|র‍্যাকেট|জালযুক্ত খেলার ব্যাট|noun|ˈrækɪt|racquet|—|He holds a tennis racket.|সে একটি টেনিস র‍্যাকেট ধরে আছে।
+Which illustration shows two people jogging?|g|b|f|h|g-তে দৌড়ের ভঙ্গি দেখা যায়।
+The person in picture h is playing football.|False|বসে যোগাভ্যাসের ভঙ্গি দেখা যায়।
+Which activity does the pool in picture f suggest?|f ছবির পুল কোন কাজের ইঙ্গিত দেয়?|It suggests swimming.|সাঁতার কাটার ইঙ্গিত দেয়।
+Two people ___ jogging in picture g.|are|is|am|people বহুবচন বলে are হয়।
+
+79|B–E · Compare habits|How often do you exercise?|ছকে শিশু থেকে প্রবীণ পর্যন্ত পাঁচটি বয়সের দল আছে। একটি দলে একাধিক কাজ বাছা যায়। এটি মতামতের তুলনা। often মানে প্রায়ই আর seldom মানে কদাচিৎ। hardly ever মানে প্রায় কখনোই নয়।|একজন কাজের নাম বললে অন্যজন কত ঘন ঘন করে জানাবে। morning আর swimming-এর প্রথম অংশে জোর দিয়ে শোনাও।
+seldom|সেলডম|কদাচিৎ|adverb|ˈseldəm|rarely|often|I seldom swim on Fridays.|শুক্রবার আমি কদাচিৎ সাঁতার কাটি।
+hardly ever|হার্ডলি এভার|প্রায় কখনোই নয়|adverb phrase|ˈhɑːdli ˈevə|almost never|almost always|We hardly ever miss a game.|আমরা প্রায় কোনো খেলাই বাদ দিই না।
+middle-aged|মিডল এইজড|মধ্যবয়সী|adjective|ˌmɪdəl ˈeɪdʒd|in middle age|—|Some middle-aged people enjoy tennis.|কিছু মধ্যবয়সী মানুষ টেনিস পছন্দ করেন।
+How many age groups appear across the activity chart?|Five|Three|Eight|Two|শিশু, কিশোর, তরুণ প্রাপ্তবয়স্ক, মধ্যবয়সী ও প্রবীণ মিলে পাঁচ দল।
+The exercise allows several activities for one age group.|True|নির্দেশনায় একাধিক কাজ বাছা যায়।
+What does hardly ever mean in the walking example?|হাঁটার উদাহরণে hardly ever অর্থ কী?|It means almost never.|প্রায় কখনোই নয়।
+She often ___ swimming on Fridays.|goes|go|going|often-এর পরেও একবচন কর্তার জন্য goes হয়।

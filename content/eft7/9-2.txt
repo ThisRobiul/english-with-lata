@@ -1,0 +1,27 @@
+Lesson 2 · What Happens in Bangladesh?|বাংলাদেশের পরিবেশগত প্রভাব ও শর্তযুক্ত অনুমান আলাদা করো।|দীর্ঘ খরা ফসলকে কীভাবে প্রভাবিত করতে পারে?|একটি কারণ ও একটি পরিণাম লিখে সচেতনতার স্লোগান দাও।|Heavy rainfall can leave roads under water. Keep drains clear to help water flow.
+102|A · Read for cause and effect|Water in the wrong place|পাঠে অনিয়মিত বর্ষা, অসময়ে ভারী বৃষ্টির সঙ্গে জলাবদ্ধতা ও ভূমিধসের কথা আছে। খরায় ফসলের ক্ষতি, নদীভাঙনে বসতবাড়ি হারানো এবং উপকূলে লবণাক্ততাও এসেছে। ২০০৯ সালের আইলা একটি নির্দিষ্ট ঘটনার উদাহরণ।|কারণ ও ফলের দুটি কলাম করো। সঙ্গী কারণ বললে পাঠ থেকে সম্ভাব্য ফল বলো। একই ফলের সব কারণ দাবি কোরো না।
+landslide|ল্যান্ডস্লাইড|ভূমিধস|noun|ˈlændslaɪd|fall of earth or rock|—|The landslide blocked the road.|ভূমিধসে পথ বন্ধ হল।
+salinity|স্যালিনিটি|লবণাক্ততা|noun|səˈlɪnəti|salt content|—|They measured the salinity of the water.|তারা পানির লবণাক্ততা মাপল।
+erosion|ইরোশন|ক্ষয় বা ভাঙন|noun|ɪˈrəʊʒən|wearing away|—|River erosion damaged the bank.|নদীভাঙনে পাড় ক্ষতিগ্রস্ত হলো।
+Which cyclone does the Bangladesh passage connect to 2009?|Aila|Sidr|Nargis|The passage names none.|প্রথম পাঠাংশে ২০০৯ সালের আইলার ক্ষতির উল্লেখ আছে।
+The passage describes the monsoon as increasingly regular.|False|পাঠে অনিয়মিত বর্ষার কথা বলা হয়েছে।
+What can happen to crops during drought according to the passage?|পাঠ অনুযায়ী খরায় ফসলের কী হতে পারে?|Crops can be damaged.|ফসলের ক্ষতি হতে পারে।
+Heavy rain can ___ waterlogging.|cause|causes|caused|can-এর পরে মূল verb হয়।
+
+103|B · Conditions and estimates|Read the condition first|আগের পৃষ্ঠার অনুমানে সমুদ্রপৃষ্ঠ ৪৫ সেন্টিমিটার বাড়ার শর্তে প্রায় ১০.৯ শতাংশ এলাকা প্লাবিত হওয়ার কথা বলা হয়েছে। এটি বইয়ের শর্তসাপেক্ষ হিসাব, বর্তমান পরিমাপ নয়। coastal মানে সমুদ্রের কাছাকাছি, prolonged মানে দীর্ঘস্থায়ী।|একজন সংখ্যাটি বলবে, অন্যজন একক বলবে। সেন্টিমিটার ও শতাংশ বদলে ফেললে বাক্যের অর্থ কেন নষ্ট হয় বোঝাও।
+coastal|কোস্টাল|উপকূলীয়|adjective|ˈkəʊstəl|near the sea|inland|They live in a coastal village.|তারা উপকূলীয় গ্রামে থাকে।
+prolonged|প্রোলংড|দীর্ঘস্থায়ী|adjective|prəˈlɒŋd|lasting a long time|brief|A prolonged cold spell affected the crops.|দীর্ঘ শৈত্যপ্রবাহে ফসল ক্ষতিগ্রস্ত হলো।
+estimate|এস্টিমেট|আনুমানিক হিসাব|noun|ˈestɪmət|approximation|—|This figure is an estimate.|এই সংখ্যাটি একটি আনুমানিক হিসাব।
+What rise is assumed in the textbook’s 10.9 percent scenario?|45 centimetres|45 metres|10.9 centimetres|5 centimetres|৪৫ সেন্টিমিটার উচ্চতা বৃদ্ধির শর্তে শতাংশের হিসাবটি এসেছে।
+A coastal region means an area far from the sea.|False|উপকূলীয় অঞ্চল সমুদ্রের কাছে।
+What does a prolonged cold spell mean here?|এখানে prolonged cold spell মানে কী?|A period of cold weather lasting a long time.|দীর্ঘ সময় ধরে চলা ঠান্ডা আবহাওয়া।
+If sea level ___, low areas may flood.|rises|rise|rising|শর্তে একবচন sea level-এর জন্য present simple rises হয়।
+
+104|C–D · Discussion and slogans|Three more messages|দলে আলোচনা করো বন্যপ্রাণী হারানো ঠেকাতে কী করা যায় এবং বন উজাড় হলে কোন সমস্যা হতে পারে। পাঁচটি স্লোগানের প্রথম দুটি দেওয়া। বাকি তিনটির জন্য একটি কাজ ও তার উদ্দেশ্য বেছে নাও।|নিজস্ব তিনটি প্রস্তাব পড়ো। Protect forests, protect homes. Give wildlife space. Save water every day. এবার নিজের একটি লিখে সঙ্গীকে শোনাও।
+deforestation|ডিফরেস্টেইশন|বন উজাড়|noun|diːˌfɒrɪˈsteɪʃən|clearing forests|reforestation|We discussed deforestation in class.|আমরা ক্লাসে বন উজাড় নিয়ে আলোচনা করেছি।
+extinction|এক্সটিঙ্কশন|বিলুপ্তি|noun|ɪkˈstɪŋkʃən|dying out|survival|The species faces extinction.|প্রজাতিটি বিলুপ্তির ঝুঁকিতে আছে।
+slogan|স্লোগান|সংক্ষিপ্ত আহ্বান|noun|ˈsləʊɡən|short campaign phrase|—|Our slogan fits on one line.|আমাদের স্লোগান এক লাইনে ধরে।
+How many slogans must learners add to the two examples?|Three|Two|Five|Seven|মোট পাঁচটি থেকে দেওয়া দুটি বাদে তিনটি।
+The group work includes discussing the consequences of losing forests.|True|দ্বিতীয় প্রশ্নটি বন উজাড়ের ফল নিয়ে।
+What is the purpose of the slogans in D?|D অংশের স্লোগানের উদ্দেশ্য কী?|To raise awareness of climate change problems.|জলবায়ু পরিবর্তনের সমস্যা নিয়ে সচেতনতা বাড়ানো।
+___ wildlife space to live.|Give|Gives|Giving|আহ্বান বা নির্দেশের শুরুতে মূল verb বসে।

@@ -311,42 +311,42 @@ C07_EFT,73,68,True,body candidate,74,32,review,section source reviewed
 C07_EFT,74,69,True,body candidate,71,23,review,section source reviewed
 C07_EFT,75,70,True,body candidate,92,29,extracted,section source reviewed
 C07_EFT,76,71,True,body candidate,86,18,extracted,section source reviewed
-C07_EFT,77,72,False,body candidate,60,18,review,pending
-C07_EFT,78,73,True,body candidate,62,27,review,pending
-C07_EFT,79,74,False,body candidate,91,27,extracted,pending
-C07_EFT,80,75,True,body candidate,64,27,review,pending
-C07_EFT,81,76,True,body candidate,88,29,extracted,pending
-C07_EFT,82,77,True,body candidate,91,29,extracted,pending
-C07_EFT,83,78,True,body candidate,69,28,review,pending
-C07_EFT,84,79,True,body candidate,81,30,extracted,pending
-C07_EFT,85,80,True,body candidate,75,25,extracted,pending
-C07_EFT,86,81,True,body candidate,94,28,extracted,pending
-C07_EFT,87,82,True,body candidate,78,28,extracted,pending
-C07_EFT,88,83,True,body candidate,94,32,extracted,pending
-C07_EFT,89,84,True,body candidate,88,19,extracted,pending
-C07_EFT,90,85,True,body candidate,86,32,extracted,pending
-C07_EFT,91,86,False,body candidate,58,20,review,pending
-C07_EFT,92,87,True,body candidate,93,33,extracted,pending
-C07_EFT,93,88,True,body candidate,86,40,extracted,pending
-C07_EFT,94,89,True,body candidate,94,27,extracted,pending
-C07_EFT,95,90,True,body candidate,77,17,extracted,pending
-C07_EFT,96,91,True,body candidate,95,37,extracted,pending
-C07_EFT,97,92,True,body candidate,90,24,extracted,pending
-C07_EFT,98,93,True,body candidate,90,37,extracted,pending
-C07_EFT,99,94,True,body candidate,87,34,extracted,pending
-C07_EFT,100,95,True,body candidate,72,31,review,pending
-C07_EFT,101,96,True,body candidate,58,20,review,pending
-C07_EFT,102,97,True,body candidate,62,7,review,pending
-C07_EFT,103,98,False,body candidate,70,16,review,pending
-C07_EFT,104,99,True,body candidate,94,32,extracted,pending
-C07_EFT,105,100,True,body candidate,84,30,extracted,pending
-C07_EFT,106,101,True,body candidate,64,19,review,pending
-C07_EFT,107,102,True,body candidate,83,33,extracted,pending
-C07_EFT,108,103,True,body candidate,85,30,extracted,pending
-C07_EFT,109,104,True,body candidate,90,11,extracted,pending
-C07_EFT,110,105,True,body candidate,94,26,extracted,pending
-C07_EFT,111,106,True,body candidate,71,31,review,pending
-C07_EFT,112,107,True,body candidate,83,23,extracted,pending
+C07_EFT,77,72,False,body candidate,60,18,review,section source reviewed
+C07_EFT,78,73,True,body candidate,62,27,review,section source reviewed
+C07_EFT,79,74,False,body candidate,91,27,extracted,section source reviewed
+C07_EFT,80,75,True,body candidate,64,27,review,section source reviewed
+C07_EFT,81,76,True,body candidate,88,29,extracted,section source reviewed
+C07_EFT,82,77,True,body candidate,91,29,extracted,section source reviewed
+C07_EFT,83,78,True,body candidate,69,28,review,section source reviewed
+C07_EFT,84,79,True,body candidate,81,30,extracted,section source reviewed
+C07_EFT,85,80,True,body candidate,75,25,extracted,section source reviewed
+C07_EFT,86,81,True,body candidate,94,28,extracted,section source reviewed
+C07_EFT,87,82,True,body candidate,78,28,extracted,section source reviewed
+C07_EFT,88,83,True,body candidate,94,32,extracted,section source reviewed
+C07_EFT,89,84,True,body candidate,88,19,extracted,section source reviewed
+C07_EFT,90,85,True,body candidate,86,32,extracted,section source reviewed
+C07_EFT,91,86,False,body candidate,58,20,review,section source reviewed
+C07_EFT,92,87,True,body candidate,93,33,extracted,section source reviewed
+C07_EFT,93,88,True,body candidate,86,40,extracted,section source reviewed
+C07_EFT,94,89,True,body candidate,94,27,extracted,section source reviewed
+C07_EFT,95,90,True,body candidate,77,17,extracted,section source reviewed
+C07_EFT,96,91,True,body candidate,95,37,extracted,section source reviewed
+C07_EFT,97,92,True,body candidate,90,24,extracted,section source reviewed
+C07_EFT,98,93,True,body candidate,90,37,extracted,section source reviewed
+C07_EFT,99,94,True,body candidate,87,34,extracted,section source reviewed
+C07_EFT,100,95,True,body candidate,72,31,review,section source reviewed
+C07_EFT,101,96,True,body candidate,58,20,review,section source reviewed
+C07_EFT,102,97,True,body candidate,62,7,review,section source reviewed
+C07_EFT,103,98,False,body candidate,70,16,review,section source reviewed
+C07_EFT,104,99,True,body candidate,94,32,extracted,section source reviewed
+C07_EFT,105,100,True,body candidate,84,30,extracted,section source reviewed
+C07_EFT,106,101,True,body candidate,64,19,review,section source reviewed
+C07_EFT,107,102,True,body candidate,83,33,extracted,section source reviewed
+C07_EFT,108,103,True,body candidate,85,30,extracted,section source reviewed
+C07_EFT,109,104,True,body candidate,90,11,extracted,section source reviewed
+C07_EFT,110,105,True,body candidate,94,26,extracted,section source reviewed
+C07_EFT,111,106,True,body candidate,71,31,review,section source reviewed
+C07_EFT,112,107,True,body candidate,83,23,extracted,section source reviewed
 C07_EFT,113,108,False,back matter or end,92,36,extracted,pending
 C07_EFT,114,109,True,back matter or end,91,32,extracted,pending
 C07_EFT,115,110,True,back matter or end,93,32,extracted,pending

@@ -1,0 +1,27 @@
+Lesson 1 · Tales of Two Players (1)|ছবি ও দিন মিলিয়ে খেলোয়াড়ের সাপ্তাহিক কাজ বোঝো।|তোমার ছুটি আর অনুশীলনের দিন কি আলাদা?|একজন খেলোয়াড়ের ছুটি ও খেলার দিনের পার্থক্য লেখো।|Sabbir plays a match on Thursday. On Friday he goes home to his village.
+73|A–B · Picture clues|Sabbir’s weekend|স্থানীয় ফ্রেন্ডস ক্লাবে সাব্বির স্ট্রাইকার। বৃহস্পতিবার বিকেলে ফুটবল খেলে। শুক্র ও শনিবার তার ছুটি। শুক্রবার গ্রামের বাড়িতে মা তার অপেক্ষা করেন। সে বন্ধুদের সঙ্গে সাইকেল চালায় বা হাঁটে। পরদিন বিকেলে কাবাডি খেলে।|ছবিতে সাইকেল ও কাবাডি চিহ্নিত করে সঙ্গীকে দিন দুটি বলো। পরের পৃষ্ঠার C-তে আলাদা নাম Ashish Biswas আছে। B-এর বর্ণনায় সাব্বিরের নামই ব্যবহার করো।
+striker|স্ট্রাইকার|আক্রমণভাগের খেলোয়াড়|noun|ˈstraɪkə|forward|—|Our striker scored twice.|আমাদের আক্রমণভাগের খেলোয়াড় দুবার গোল করল।
+cycling|সাইক্লিং|সাইকেল চালানো|noun|ˈsaɪklɪŋ|riding a bicycle|—|We go cycling together.|আমরা একসঙ্গে সাইকেল চালাতে যাই।
+local|লোকাল|স্থানীয়|adjective|ˈləʊkəl|nearby|distant|He plays for a local club.|সে স্থানীয় ক্লাবে খেলে।
+Which game does Sabbir play on Saturday afternoon?|Kabadi|Tennis|Cricket|Basketball|শুক্রবারের পরের দিন শনিবার। সেদিন বিকেলে সে কাবাডি খেলে।
+Friday is a regular club practice day for Sabbir.|False|সাব্বিরের ছুটি শুক্র ও শনিবার।
+Who waits for Sabbir in the village?|গ্রামে সাব্বিরের জন্য কে অপেক্ষা করেন?|His mother waits for him.|তার মা অপেক্ষা করেন।
+Sabbir ___ home on Fridays.|goes|go|going|নিয়মিত কাজে একবচন কর্তা হলে go থেকে goes হয়।
+
+74|B–E · Practice days|From training to selection|রবি থেকে বৃহস্পতিবার সকাল সাতটায় অনুশীলন শুরু হয়। সোমবার বিকেলে চিকিৎসক খেলোয়াড়দের দেখেন। মঙ্গলবার কোচ ম্যাচের ভিডিও দেখান। বৃহস্পতিবার ম্যানেজার অনুশীলন দেখে দল বাছেন। বিকেল চারটায় খেলা শুরু।|সঙ্গী একটি দিন বললে দায়িত্বপ্রাপ্ত ব্যক্তির কাজ বলো। E-এর শ্রবণ প্রশ্নের জন্য আলাদা নোট রাখো।
+coach|কোচ|প্রশিক্ষক|noun|kəʊtʃ|trainer|—|The coach showed a video.|প্রশিক্ষক ভিডিও দেখালেন।
+select|সিলেক্ট|বাছাই করা|verb|sɪˈlekt|choose|reject|Managers select players.|ম্যানেজাররা খেলোয়াড় বাছাই করেন।
+performance|পারফরম্যান্স|খেলার নৈপুণ্য|noun|pəˈfɔːməns|standard of play|—|Her performance improved.|তার খেলার নৈপুণ্য বেড়েছে।
+What happens on Tuesdays at Sabbir’s club?|The coach shows match videos.|The weekend starts.|The team doctor selects players.|Sabbir visits his village.|মঙ্গলবার ভিডিও দেখে খেলোয়াড়েরা শেখে।
+The manager keeps a record before choosing the team.|True|অনুশীলনে কে কেমন খেলল তা লিখে রাখেন।
+When does the Thursday match begin?|বৃহস্পতিবার ম্যাচ কখন শুরু হয়?|It begins at four in the afternoon.|বিকেল চারটায় শুরু হয়।
+Training runs ___ Sunday to Thursday.|from|since|at|শুরু ও শেষের সীমা জানাতে from ও to লাগে।
+
+75|F–H · Listening text 8|A timetable for Aslam|শোনার ছকে ঘুম থেকে ওঠা থেকে শুতে যাওয়া পর্যন্ত নয়টি কাজ আছে। G-এর নমুনায় আসলাম ছয়টায় ওঠে এবং শুক্রবার অনুশীলন করে না। এই উদাহরণ ও সাব্বিরের সময়সূচি এক কোরো না। অডিও ছাড়া বাকি ঘর নির্ধারণ করা হয়নি।|নিজস্ব অনুশীলন হিসেবে সঙ্গী বলবে I jog at seven. সময় লিখে বলো He jogs at seven. এটি আসলামের তথ্য নয়।
+jog|জগ|ধীরে দৌড়ানো|verb|dʒɒɡ|run slowly|—|They jog at dawn.|তারা ভোরে ধীরে দৌড়ায়।
+practise|প্র্যাকটিস|অনুশীলন করা|verb|ˈpræktɪs|train|—|I practise on Sundays.|আমি রবিবার অনুশীলন করি।
+shower|শাওয়ার|ঝরনায় গোসল|noun|ˈʃaʊə|wash under running water|—|I have a shower after jogging.|ধীরে দৌড়ানোর পর আমি গোসল করি।
+Which time is printed in the example about Aslam getting up?|Six o’clock|Four o’clock|Nine o’clock|Noon|G-এর নমুনা বাক্যে ছয়টা আছে।
+The final row of the listening chart is about going to bed.|True|তালিকার শেষ কাজ শুতে যাওয়া।
+What goes beside each activity in exercise F?|F-এ প্রতিটি কাজের পাশে কী বসবে?|The time heard in the recording.|শ্রবণপাঠে শোনা সময়।
+He does not ___ on Fridays.|practise|practises|practising|does not-এর পর মূল verb হয়।

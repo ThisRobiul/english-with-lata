@@ -74,3 +74,16 @@ PASS 6 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, prin
 PASS 6 1 blocks 3 words 9 questions 3 route-width checks, matching, notes, print DOM, assessment
 PASS 6 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
 PASS 6 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+PASS 7 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+PASS 7 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+PASS 7 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+PASS 7 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+PASS 7 4 blocks 12 words 36 questions 12 route-width checks, matching, notes, print DOM, assessment
+PASS 8 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+PASS 8 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+PASS 8 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+PASS 8 2 blocks 6 words 18 questions 6 route-width checks, matching, notes, print DOM, assessment
+PASS 8 4 blocks 12 words 36 questions 12 route-width checks, matching, notes, print DOM, assessment
+PASS 9 4 blocks 12 words 36 questions 12 route-width checks, matching, notes, print DOM, assessment
+PASS 9 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment
+PASS 9 3 blocks 9 words 27 questions 9 route-width checks, matching, notes, print DOM, assessment

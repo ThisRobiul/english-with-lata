@@ -52,9 +52,9 @@ C07_EFT,Unit,3,What are Friends for?,16,10,30,90,10,0,reference only,Ready for T
 C07_EFT,Unit,4,People Who Make a Difference,26,31,93,279,31,0,reference only,Ready for Teacher Review,partial
 C07_EFT,Unit,5,Great Women to Remember,48,9,27,81,9,0,reference only,Ready for Teacher Review,partial
 C07_EFT,Unit,6,Leisure,55,21,63,189,21,0,reference only,Ready for Teacher Review,partial
-C07_EFT,Unit,7,Games and Sports,72,0,0,0,0,0,reference only,pending,not mapped
-C07_EFT,Unit,8,Likes and Dislikes,86,0,0,0,0,0,reference only,pending,not mapped
-C07_EFT,Unit,9,Climate Change,98,0,0,0,0,0,reference only,pending,not mapped
+C07_EFT,Unit,7,Games and Sports,72,15,45,135,15,0,reference only,Ready for Teacher Review,partial
+C07_EFT,Unit,8,Likes and Dislikes,86,12,36,108,12,0,reference only,Ready for Teacher Review,partial
+C07_EFT,Unit,9,Climate Change,98,10,30,90,10,0,reference only,Ready for Teacher Review,partial
 C07_EFT,Back matter,,Sample Question,108,0,0,0,0,0,reference only,pending,not mapped
 C07_GC,Grammar unit,1,Parts of Speech,1,2,0,4,0,0,reference only,pending,partial
 C07_GC,Grammar unit,2,Modals,12,1,0,2,0,0,reference only,pending,partial
