@@ -1,0 +1,6 @@
+197-200 Graffiti
+A public *wall can carry a message.|জনসমক্ষে দেয়াল বার্তা বহন করতে পারে।|ওয়াল|দেয়াল|noun
+Artists combine words with *symbols.|শিল্পী শব্দের সঙ্গে প্রতীক মেলান।|সিম্বলস|প্রতীক|noun
+A painted question can express collective *grief.|আঁকা প্রশ্ন সম্মিলিত শোক প্রকাশ করতে পারে।|গ্রিফ|শোক|noun
+Which emotion can the question convey?|Grief|Amusement|Envy|Excitement|উত্তরের সূত্রটি পাঠে দাগ দাও।|3
+কাগজে ঐক্যের একটি প্রতীক পরিকল্পনা করো।|Linked hands can represent solidarity.
