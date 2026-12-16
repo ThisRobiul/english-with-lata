@@ -152,7 +152,7 @@ with open("docs/coverage.csv", "w") as f:
                         if any(x.get("review") for x in a)
                         else "pending"
                     ),
-                    "partial" if a else ("practice in paper7.html" if b=="C07_EFT" and t=="Sample Question" else "not mapped"),
+                    "partial" if a else ("practice in paper7.html" if b=="C07_EFT" and t=="Sample Question" else "practice in paper8.html" if b=="C08_EFT" and t=="Sample Question" else "not mapped"),
                 ]
             )
 with open("docs/activities.csv", "w") as f:
