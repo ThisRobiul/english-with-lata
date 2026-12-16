@@ -118,6 +118,8 @@ expand(records, add)
 extend(add, catalog, records)
 import bridges
 bridges.expand(add, catalog, records)
+import guided_gc
+guided_gc.expand(records)
 for r in records:
     for stem, opts, key, why in r["q"]:
         assert len(set(opts)) == len(opts) and opts.count(key) == 1 and why, stem
@@ -152,7 +154,7 @@ with open("docs/coverage.csv", "w") as f:
                         if any(x.get("review") for x in a)
                         else "pending"
                     ),
-                    "partial" if a else ("practice in paper7.html" if b=="C07_EFT" and t=="Sample Question" else "practice in paper8.html" if b=="C08_EFT" and t=="Sample Question" else "practice in paper9.html" if b=="C0910_EFT" and t=="Sample Question" else "not mapped"),
+                    "partial" if a else ("practice in paper7.html" if b=="C07_EFT" and t=="Sample Question" else "practice in paper8.html" if b=="C08_EFT" and t=="Sample Question" else "practice in paper9.html" if b=="C0910_EFT" and t=="Sample Question" else "practice in second7.html" if b=="C07_GC" and t.startswith("Sample Question") else "practice in second9.html" if b=="C0910_GC" and t=="Sample Question" else "not mapped"),
                 ]
             )
 with open("docs/activities.csv", "w") as f:

@@ -56,26 +56,26 @@ C07_EFT,Unit,7,Games and Sports,72,15,45,135,15,0,reference only,Ready for Teach
 C07_EFT,Unit,8,Likes and Dislikes,86,12,36,108,12,0,reference only,Ready for Teacher Review,partial
 C07_EFT,Unit,9,Climate Change,98,10,30,90,10,0,reference only,Ready for Teacher Review,partial
 C07_EFT,Back matter,,Sample Question,108,0,0,0,0,0,reference only,pending,practice in paper7.html
-C07_GC,Grammar unit,1,Parts of Speech,1,2,0,4,0,0,reference only,pending,partial
-C07_GC,Grammar unit,2,Modals,12,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,3,The Tense,16,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,4,Forms of Verbs,30,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,5,More about Adjectives,49,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,6,More about Adverbs,58,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,7,More about Prepositions,65,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,8,Linking Words,79,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,9,Introducing Articles,83,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,10,Possessives,90,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,11,The Sentence,95,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,12,Introductory ‘There’,113,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,13,There Isn’t/ There Aren’t,119,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,14,"Infinitives, Gerunds and Participles",124,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,15,Capitalization and Punctuation,130,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,16,Direct Speech and Indirect Speech,136,1,0,2,0,0,reference only,pending,partial
-C07_GC,Grammar unit,17,Voice,148,1,0,2,0,0,reference only,pending,partial
-C07_GC,Composition unit,18,Writing Paragraphs,166,1,0,0,0,1,reference only,pending,partial
-C07_GC,Composition unit,19,Letter Writing,178,1,0,0,0,1,reference only,pending,partial
-C07_GC,Back matter,,Sample Question & Guidelines,191,0,0,0,0,0,reference only,pending,not mapped
+C07_GC,Grammar unit,1,Parts of Speech,1,2,0,6,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,2,Modals,12,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,3,The Tense,16,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,4,Forms of Verbs,30,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,5,More about Adjectives,49,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,6,More about Adverbs,58,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,7,More about Prepositions,65,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,8,Linking Words,79,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,9,Introducing Articles,83,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,10,Possessives,90,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,11,The Sentence,95,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,12,Introductory ‘There’,113,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,13,There Isn’t/ There Aren’t,119,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,14,"Infinitives, Gerunds and Participles",124,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,15,Capitalization and Punctuation,130,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,16,Direct Speech and Indirect Speech,136,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Grammar unit,17,Voice,148,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C07_GC,Composition unit,18,Writing Paragraphs,166,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C07_GC,Composition unit,19,Letter Writing,178,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C07_GC,Back matter,,Sample Question & Guidelines,191,0,0,0,0,0,reference only,pending,practice in second7.html
 C08_EFT,Unit,1,A Glimpse of Our Culture,1,11,40,109,11,0,reference only,Ready for Teacher Review,partial
 C08_EFT,Unit,2,Food and Nutrition,13,5,15,40,5,0,reference only,Ready for Teacher Review,partial
 C08_EFT,Unit,3,Health and Hygiene,20,8,24,64,8,0,reference only,Ready for Teacher Review,partial
@@ -88,21 +88,21 @@ C08_EFT,Unit,9,Things that Have Changed Our Lives,113,7,21,56,7,0,reference only
 C08_EFT,Unit,10,Fables,132,4,12,32,4,0,reference only,Ready for Teacher Review,partial
 C08_EFT,Unit,11,Women’s Role in Uprisings,141,1,3,8,1,0,reference only,Ready for Teacher Review,partial
 C08_EFT,Back matter,,Sample Question,145,0,0,0,0,0,reference only,pending,practice in paper8.html
-C08_GC,Grammar unit,1,Parts of Speech,1,3,0,6,0,0,reference only,pending,partial
-C08_GC,Grammar unit,2,Modals,53,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,3,"Articles, linking words and Possessives",70,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,4,Degrees of Adjectives,90,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,5,Tenses,99,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,6,"Infinitive, Gerund and Participle",125,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,7,Sentences,136,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,8,Voice,150,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,9,Direct and Indirect Speech,163,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,10,Suffixes and Prefixes,176,1,0,2,0,0,reference only,pending,partial
-C08_GC,Grammar unit,11,Capitalisation and Punctuation,180,1,0,2,0,0,reference only,pending,partial
-C08_GC,Composition heading,,Writing process,188,1,0,0,0,1,reference only,pending,partial
-C08_GC,Composition heading,,Letter writing,195,1,0,0,0,1,reference only,pending,partial
-C08_GC,Composition heading,,Writing email,204,1,0,0,0,1,reference only,pending,partial
-C08_GC,Composition heading,,Developing Composition,209,1,0,0,0,1,reference only,pending,partial
+C08_GC,Grammar unit,1,Parts of Speech,1,3,0,9,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,2,Modals,53,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,3,"Articles, linking words and Possessives",70,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,4,Degrees of Adjectives,90,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,5,Tenses,99,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,6,"Infinitive, Gerund and Participle",125,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,7,Sentences,136,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,8,Voice,150,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,9,Direct and Indirect Speech,163,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,10,Suffixes and Prefixes,176,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Grammar unit,11,Capitalisation and Punctuation,180,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C08_GC,Composition heading,,Writing process,188,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C08_GC,Composition heading,,Letter writing,195,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C08_GC,Composition heading,,Writing email,204,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C08_GC,Composition heading,,Developing Composition,209,1,0,0,0,1,reference only,Ready for Teacher Review,partial
 C0910_EFT,Unit,1,Sense of Self,1,4,16,40,4,0,reference only,pending,partial
 C0910_EFT,Unit,2,Climate Change,8,5,17,44,5,0,reference only,Ready for Teacher Review,partial
 C0910_EFT,Unit,3,Pastimes,23,5,15,40,5,0,reference only,Ready for Teacher Review,partial
@@ -120,26 +120,26 @@ C0910_EFT,Unit,14,Renewable Energy,175,2,6,16,2,0,reference only,Ready for Teach
 C0910_EFT,Unit,15,Media and Modes of E-communication,185,3,9,24,3,0,reference only,Ready for Teacher Review,partial
 C0910_EFT,Unit,16,Graffiti,196,1,3,8,1,0,reference only,Ready for Teacher Review,partial
 C0910_EFT,Back matter,,Sample Question,201,0,0,0,0,0,reference only,pending,practice in paper9.html
-C0910_GC,Grammar unit,1,The Noun,1,4,0,8,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,2,Pronouns and Possessives,14,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,3,Adjectives,22,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,4,Verbs and Tenses,33,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,5,Verbs: Modals,74,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,6,Kinds of Verbs,97,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,7,The Adverb,111,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,8,The Preposition,118,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,9,Sentences,126,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,10,Introductory ‘it’ & ‘there’,167,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,11,Conditionals,172,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,12,The Passive,180,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Grammar unit,13,Speech,191,1,0,2,0,0,reference only,pending,partial
-C0910_GC,Composition unit,14,Letters,209,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,15,CV & Cover Letter,223,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,16,E-mails,232,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,17,Short Composition: Paragraphs,237,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,18,Short Composition,263,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,19,Completing Stories,273,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,20,Writing Summaries,277,1,0,0,0,1,reference only,pending,partial
-C0910_GC,Composition unit,21,Describing Graphs and Charts,287,1,0,0,0,1,reference only,pending,partial
+C0910_GC,Grammar unit,1,The Noun,1,4,0,12,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,2,Pronouns and Possessives,14,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,3,Adjectives,22,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,4,Verbs and Tenses,33,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,5,Verbs: Modals,74,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,6,Kinds of Verbs,97,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,7,The Adverb,111,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,8,The Preposition,118,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,9,Sentences,126,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,10,Introductory ‘it’ & ‘there’,167,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,11,Conditionals,172,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,12,The Passive,180,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Grammar unit,13,Speech,191,1,0,3,0,0,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,14,Letters,209,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,15,CV & Cover Letter,223,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,16,E-mails,232,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,17,Short Composition: Paragraphs,237,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,18,Short Composition,263,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,19,Completing Stories,273,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,20,Writing Summaries,277,1,0,0,0,1,reference only,Ready for Teacher Review,partial
+C0910_GC,Composition unit,21,Describing Graphs and Charts,287,1,0,0,0,1,reference only,Ready for Teacher Review,partial
 C0910_GC,Back matter,,Answer key,300,0,0,0,0,0,reference only,pending,not mapped
-C0910_GC,Back matter,,Sample Question,302,0,0,0,0,0,reference only,pending,not mapped
+C0910_GC,Back matter,,Sample Question,302,0,0,0,0,0,reference only,pending,practice in second9.html

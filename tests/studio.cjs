@@ -7,6 +7,7 @@ for(const g of grades){
  for(const k of ['Reading','Grammar','Writing']){
   location.hash='#'+k+'/'+g;studio()
   if(k==='Reading'&&g>=7)assert(main.innerHTML.includes('paper'+Math.min(9,g)+'.html'))
+  if(k!=="Reading"&&g>=7)assert(main.innerHTML.includes("second"+Math.min(9,g)+".html"))
   for(const r of applicable(k,g)){
    location.hash='#study/'+r.id+'/'+g;studio()
    assert(main.innerHTML.includes(r.title),r.id)

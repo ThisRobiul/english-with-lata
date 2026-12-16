@@ -44,6 +44,7 @@ function explorer(k){
 let g=state.g,b=bookID(g,k),rows=catalog[b],a=applicable(k)
 let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a target="_blank" rel="noopener noreferrer" href="'+bookLink(a[0])+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
 if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
+if(g>=7&&k!=='Reading')s+='<a class="line" href="second'+Math.min(9,g)+'.html">দ্বিতীয় পত্র · '+(g>=9?'১০০':'৫০')+' নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
 if(g===7&&k==="Reading")s+='<a class="line" href="paper7.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্নপত্র, উত্তর ও মূল্যায়ন</small></a>'
 if(g===8&&k==="Reading")s+='<a class="line" href="paper8.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্ন ও উত্তরসংকেত</small></a>'
 if(g>=9&&k==="Reading")s+='<a class="line" href="paper9.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্ন ও উত্তরসংকেত</small></a>'
@@ -83,6 +84,7 @@ function writingContext(r){
  return '<aside class="note">'+source(r)+'<br>'+tip+'</aside>'
 }
 function rulePanel(r){
+ if(r.revision)return '<div class="rulePanel"><h3>নিজে চেষ্টা করো</h3><p>'+esc(r.revision[0])+'</p><details><summary>উত্তর ও কারণ</summary>'+esc(r.revision[1])+' · '+esc(r.revision[2])+'</details></div>'
  if(!r.rule)return ''
  const [form,error,hint,task,key]=r.rule
  return '<div class="rulePanel"><small>'+source(r)+'</small><h3>গঠন</h3><p lang="en">'+form+'</p><h3>ভুল এড়াও</h3><p>'+error+'</p><h3>একসঙ্গে করি</h3><p>'+hint+'</p><h3>নিজে লিখি</h3><p>'+task+'</p><details class="noprint"><summary>নমুনা উত্তর মিলিয়ে নাও</summary><p>'+key+'</p></details></div>'
@@ -98,6 +100,7 @@ let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্�
  }
  if(isW)s+='<p class="serif">'+r.task+'</p><label>খসড়া · এই ডিভাইসে রাখার জন্য সেভ করো।<textarea id="journal">'+esc(state.notes?.[r.id]||'')+'</textarea></label><output id="wc"></output>'+button('খসড়া রাখুন','note',r.id,'btn')+'<h3>নিজে যাচাই করো</h3>'+['মূল প্রশ্নের উত্তর দিয়েছি','ভাবগুলো সাজিয়েছি','কর্তা ও ক্রিয়া মিলেছে','সঠিক শব্দ ব্যবহার করেছি','বানান ও যতিচিহ্ন দেখেছি'].map(x=>'<label><input type="checkbox"> '+x+'</label>').join('')+'<a href="/classroom/">শিক্ষকের দেওয়া কাজ জমা দিতে ক্লাসরুমে যাও →</a>'
  else s+='<p>'+bn(r.q.length)+'টি প্রশ্ন · উত্তর দেওয়ার পরে ব্যাখ্যা দেখবে।</p>'+button('কুইজ শুরু করুন →','take',r.id,'btn')+'<details><summary>অনুশীলনের প্রশ্ন প্রিন্ট করুন</summary><ol>'+r.q.map(q=>'<li>'+q[0]+'<br>'+shuffle(q[1]).join(' / ')+'</li>').join('')+'</ol>'+button('প্রিন্ট','print')+'</details>'
+ if(isW&&r.response)s+='<details><summary>খসড়া মিলিয়ে দেখো · সম্ভাব্য উত্তর</summary><p lang="en">'+esc(r.response).replaceAll('\n','<br>')+'</p></details>'
  if(isR)s+=additional(r)
  s+='</section>'+(next?'<p><a href="'+link(next)+'">এরপর · '+next.title+' →</a></p>':'')+'</article><aside><div class="panel"><div class="cap">Source reference</div><h3>'+r.topic+'</h3>'+source(r)+'<p><small>'+r.b+' · ২০২৬<br>নিজস্ব সহায়িকা</small></p>'+button(state.pins?.[r.id]?'বুকমার্ক সরান':'বুকমার্ক','pin',r.id)+'</div><details open><summary>আরও পড়ি</summary>'+a.filter(t=>t!==r).slice(Math.max(0,idx-1),Math.max(0,idx-1)+4).map(t=>'<a href="'+link(t)+'">'+t.title+'</a>').join('')+'</details></aside></div>'
  state.resume=r.id;save();show(s,r.title)
