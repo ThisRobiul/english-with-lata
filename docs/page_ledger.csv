@@ -577,12 +577,12 @@ C08_EFT,8,3,True,body candidate,95,38,extracted,section source reviewed
 C08_EFT,9,4,True,body candidate,85,27,extracted,section source reviewed
 C08_EFT,10,5,True,body candidate,95,36,extracted,section source reviewed
 C08_EFT,11,6,True,body candidate,88,27,extracted,section source reviewed
-C08_EFT,12,7,True,body candidate,61,36,review,pending
-C08_EFT,13,8,True,body candidate,91,30,extracted,pending
-C08_EFT,14,9,True,body candidate,86,26,extracted,pending
-C08_EFT,15,10,True,body candidate,94,31,extracted,pending
-C08_EFT,16,11,True,body candidate,96,36,extracted,pending
-C08_EFT,17,12,True,body candidate,91,31,extracted,pending
+C08_EFT,12,7,True,body candidate,61,36,review,section source reviewed
+C08_EFT,13,8,True,body candidate,91,30,extracted,section source reviewed
+C08_EFT,14,9,True,body candidate,86,26,extracted,section source reviewed
+C08_EFT,15,10,True,body candidate,94,31,extracted,section source reviewed
+C08_EFT,16,11,True,body candidate,96,36,extracted,section source reviewed
+C08_EFT,17,12,True,body candidate,91,31,extracted,section source reviewed
 C08_EFT,18,13,False,body candidate,53,19,review,pending
 C08_EFT,19,14,True,body candidate,66,26,review,pending
 C08_EFT,20,15,True,body candidate,91,27,extracted,pending

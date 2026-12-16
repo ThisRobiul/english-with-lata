@@ -1,0 +1,18 @@
+Lesson 4 · Bangladeshi Cuisine|প্রধান খাবার আর উৎসবের খাবারের পার্থক্য বোঝাও।|তোমাদের বাড়ির একটি খাবারের উপকরণ বলো।|একটি দৈনন্দিন ও একটি বিশেষ দিনের খাবার নিয়ে দুটি বাক্য লেখো।|We usually eat rice with vegetables. At a winter fair we share pitha.
+9|A–B · Meals|Rice, fish and a festive plate|ভাত প্রধান খাবার। সঙ্গে ডাল, সবজি, মাছ বা মাংস থাকতে পারে। পুকুরে মাছ চাষ হয়, নদী ও হ্রদেও মাছ মেলে। পান্তা ইলিশে রান্না করা ভাত পানিতে ভিজিয়ে ভাজা ইলিশ দিয়ে পরিবেশন করা হয়।|জোড়ায় একজন পদ বলো, অন্যজন মূল উপকরণ শুনে তালিকা করো।
+cuisine|কুইজিন|রন্ধনশৈলী|noun|kwɪˈziːn|style of cooking|—|Our cuisine uses many spices.|আমাদের রান্নায় নানা মসলা লাগে।
+staple|স্টেইপল|প্রধান|adjective|ˈsteɪpəl|basic|—|Rice is a staple food here.|এখানে ভাত প্রধান খাবার।
+soak|সোক|ভিজিয়ে রাখা|verb|səʊk|leave in liquid|dry|Please soak the rice in water.|দয়া করে চাল পানিতে ভিজিয়ে রাখো।
+What happens to the cooked rice in the festive dish?|It is soaked in water.|It is ground dry.|It is baked into bread.|It is boiled in syrup.|পান্তার জন্য রান্না করা ভাত ভেজানো হয়।
+The text mentions only rivers as sources of fish.|False|পুকুর আর হ্রদের কথাও বলা হয়েছে।
+Which occasion is associated with panta ilish here?|কোন উপলক্ষের সঙ্গে পান্তা ইলিশের কথা এসেছে?|Pohela Boishakh.|পহেলা বৈশাখ।
+Fish are ___ in ponds.|raised|raise|raises|চাষ করা হয় বোঝাতে are ও past participle লাগে।
+
+10|B–E · Celebrations|Sharing good news|শীতে পিঠা উৎসবের কথা এসেছে। চালের গুঁড়া, গুড় ও কখনও দুধ দিয়ে পিঠা হয়। বিয়ে বা পদোন্নতির খুশিতে মিষ্টি ভাগ করা সামাজিক আনন্দের প্রকাশ। সব পিঠা বা মিষ্টির উপকরণ এক নয়।|দুই পরিবারের প্রতিদিনের খাবার তুলনা করো। শুধু বাসস্থান দেখে খাদ্যাভ্যাস স্থির কোরো না।
+molasses|মোল্যাসিজ|ঘন গুড়ের রস|noun|məˈlæsɪz|thick sugar syrup|—|She sweetens the cake with molasses.|তিনি গুড়ের রস দিয়ে পিঠা মিষ্টি করেন।
+distribute|ডিস্ট্রিবিউট|বিতরণ করা|verb|dɪˈstrɪbjuːt|hand out|collect|We distribute sweets after the news.|খবরটির পর আমরা মিষ্টি বিতরণ করি।
+relative|রেলেটিভ|আত্মীয়|noun|ˈrelətɪv|family member|—|A relative sent us pitha.|একজন আত্মীয় আমাদের পিঠা পাঠিয়েছেন।
+When is the pitha festival held in the text?|In winter|Throughout the year|Only in July|Every morning|বর্ণনায় শীতকালের কথা আছে।
+The text says that milk is always needed for pitha.|False|কখনও দুধ ব্যবহার হয়।
+Why might a family give sweets to relatives after a promotion?|পদোন্নতির পর মিষ্টি দেওয়া হয় কেন?|To share their happiness.|আনন্দ ভাগ করে নিতে।
+Good news ___ quickly.|travels|travel|are travelling|News দেখতে বহুবচনের মতো হলেও একবচন।

@@ -55,7 +55,7 @@ rows.forEach(([title,p,type,n],idx)=>{
 })
 show(s+head('Extra practice','অতিরিক্ত মৌলিক অনুশীলন')+list(here().filter(l=>l.k===k)),k+' • Class '+g)
 }
-function lessonGroup(r){return course.filter(x=>x.b===r.b&&x.u===r.u&&x.k===r.k&&(r.b!=="C07_EFT"||r.u===1||x.lesson===r.lesson))}
+function lessonGroup(r){return course.filter(x=>x.b===r.b&&x.u===r.u&&x.k===r.k&&((r.b!=="C08_EFT"&&(r.b!=="C07_EFT"||r.u===1))||x.lesson===r.lesson))}
 function worksheet(r,withKey){
  const items=lessonGroup(r)
  const sheet=document.createElement('div')

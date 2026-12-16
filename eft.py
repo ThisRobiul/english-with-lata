@@ -11,7 +11,7 @@ def extend(add, catalog, records):
         w.writerow(
             "book lesson print pdf activity title ID vocabulary closed distinct_QA rights academic".split()
         )
-        paths = list(Path("content/eft6").glob("*.txt")) + list(Path("content/eft7").glob("*.txt"))
+        paths = list(Path("content/eft6").glob("*.txt")) + list(Path("content/eft7").glob("*.txt")) + list(Path("content/eft8").glob("*.txt"))
         for path in sorted(paths, key=lambda p:(p.parent.name,*map(int,p.stem.split("-")))):
             grade = int(path.parent.name[-1])
             book = f"C0{grade}_EFT"
@@ -22,11 +22,11 @@ def extend(add, catalog, records):
             assert not any(c in data for c in "<>")
             first, rest = data.split("\n", 1)
             sections = rest.strip().split("\n\n")
-            if grade == 7:
+            if grade in (7,8):
                 p=int(sections[0].split("|",1)[0])
                 end=int(sections[-1].split("|",1)[0])
             lesson = title
-            if grade == 7:
+            if grade in (7,8):
                 lesson,first = first.split("|",1)
             goal, prep, task, key = first.split("|")
             for block in sections:
@@ -88,7 +88,7 @@ def extend(add, catalog, records):
                         u,
                         page,
                         page + 5,
-                        (lesson+" · " if grade==7 else "")+label,
+                        (lesson+" · " if grade in (7,8) else "")+label,
                         name,
                         records[-1]["id"],
                         len(words),
