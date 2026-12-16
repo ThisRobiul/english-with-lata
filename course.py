@@ -116,6 +116,8 @@ writing6.expand(records, add)
 from gc_lessons import expand
 expand(records, add)
 extend(add, catalog, records)
+import bridges
+bridges.expand(add, catalog, records)
 for r in records:
     for stem, opts, key, why in r["q"]:
         assert len(set(opts)) == len(opts) and opts.count(key) == 1 and why, stem
