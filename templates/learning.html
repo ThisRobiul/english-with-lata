@@ -1,0 +1,51 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>শেখার খাতা · English with Lota</title><link rel="icon" href="/stars-v33/lota-star.svg">
+<link rel="stylesheet" href="/stars-v33/lota.css"><link rel="stylesheet" href="/orbit-v4/orbit.css"><script src="/orbit-v4/orbit.js" defer></script></head>
+<body class="orbit"><main>
+{% macro form(endpoint) %}<form action="{{url_for(endpoint)}}" method="post"><input type="hidden" name="csrf_token" value="{{csrf_token()}}">{% endmacro %}
+{% macro start() %}{{form('challenge')}}<button name="begin" value="yes" class="btn">চ্যালেঞ্জ শুরু →</button></form>{% endmacro %}
+<nav><a href="/"><img src="/stars-v33/lota-star.svg" width="35" alt=""> English with Lota</a>
+{% if g.user %}<a href="{{url_for('home')}}">ড্যাশবোর্ড</a>{{form('logout')}}<button>সব ডিভাইসে লগআউট</button></form>
+{% else %}<a href="{{url_for('login')}}">শিক্ষক ও ব্যাচের লগইন</a>{% endif %}</nav>
+{% if page in ['register','recover','signin'] %}
+<section class="gate"><aside><span>LEARN AT YOUR PACE</span><h1>অল্প অল্প করে<br>প্রতিদিন এগোই</h1><img src="/stars-v33/wings.svg" alt="" width="400"><p>নিজের অগ্রগতি দেখো। ভুলগুলো বুঝে আবার চেষ্টা করো।</p></aside>
+<article><h2>{{{'signin':'মোবাইল দিয়ে লগইন','register':'শিক্ষার্থী অ্যাকাউন্ট খোলো','recover':'পাসওয়ার্ড ফিরিয়ে আনো'}[page]}}</h2>
+{% if error %}<p role="alert">{{error}}</p>{% endif %}
+{{form({'register':'public_account','signin':'mobile_login','recover':'recover'}[page])}}
+<label>বাংলাদেশি মোবাইল নম্বর<input name="mobile" inputmode="tel" autocomplete="username" minlength="11" maxlength="11" required placeholder="01XXXXXXXXX"></label>
+{% if page=='recover' %}<label>গোপন রিকভারি কোড<input type="password" name="code" required autocomplete="off"></label>{% endif %}
+<label>পাসওয়ার্ড<input type="password" name="password" minlength="15" maxlength="128" required autocomplete="{{'current-password' if page=='signin' else 'new-password'}}"></label>
+{% if page!='signin' %}<small>১৫–১২৮ অক্ষর, অন্তত ৬টি আলাদা চিহ্ন বা অক্ষর। শুধু সংখ্যা ব্যবহার কোরো না।</small><label>আবার পাসওয়ার্ড দাও<input type="password" name="confirm" required autocomplete="new-password"></label>{% endif %}
+{% if page=='register' %}<p>আমন্ত্রণ কোড লাগবে না। নম্বরটি শুধু লগইনের জন্য গোপন সংকেতে রাখা হবে। নম্বরের মালিকানা যাচাই করা হচ্ছে না। স্কোর ও অগ্রগতি অ্যাকাউন্টে থাকবে।</p>
+<label>সম্মতি<select name="consent" required><option value="">নির্বাচন করুন</option><option value="guardian-v1">আমি অভিভাবক। সন্তানের জন্য অনুমতি দিচ্ছি।</option><option value="adult-v1">আমি প্রাপ্তবয়স্ক ও সম্মত।</option></select></label>
+<small>১৮ বছরের কম হলে অভিভাবককে দিয়ে নিবন্ধন করাও। অ্যাকাউন্ট মুছতে বা তথ্য সংশোধনে শিক্ষকের সঙ্গে যোগাযোগ করো।</small>{% endif %}
+<button class="btn">{{{'register':'অ্যাকাউন্ট তৈরি করি','signin':'লগইন','recover':'নতুন পাসওয়ার্ড রাখি'}[page]}} →</button></form>
+<div class="links">{% if page!='signin' %}<a href="{{url_for('mobile_login')}}">মোবাইল লগইন</a>{% endif %}{% if page!='register' %}<a href="{{url_for('public_account')}}">নিবন্ধন</a>{% endif %}<a href="{{url_for('student_join')}}">ব্যাচের কোড</a>{% if page=='signin' %}<a href="{{url_for('recover')}}">পাসওয়ার্ড ভুলেছি</a>{% endif %}</div></article></section>
+{% elif page=='dashboard' %}
+{% if code %}<article class="notice"><b>এই গোপন কোডটি এখনই নিরাপদে রাখো। পরে আর দেখা যাবে না।</b><p>পাসওয়ার্ড ভুললে মোবাইল নম্বরের সঙ্গে এই কোড লাগবে। কাউকে দেবে না।</p><code>{{code}}</code><a href="{{url_for('dashboard')}}">রেখেছি, কোড লুকাও →</a></article>{% endif %}
+<section class="cover"><div><span>CLASS {{p.grade}}　/　{{p.avatar}}</span><h1>{{p.alias}}</h1><p>আজকের লক্ষ্য　{{done}} / {{p.goal}} প্রশ্ন</p><progress value="{{[done,p.goal]|min}}" max="{{p.goal}}"></progress></div><img src="/stars-v33/wings.svg" width="230" alt=""></section>
+<div class="links"><a class="btn" href="{{url_for('challenge')}}">XP চ্যালেঞ্জ →</a><a href="{{url_for('leaderboard')}}">লিডারবোর্ড</a><a href="/#road/{{p.grade}}">পাঠের পথ</a><a href="/#games/{{p.grade}}">খেলা</a><a href="{{url_for('personal_scores')}}">অনুশীলনের ফল</a>{% if g.user.batch %}<a href="{{url_for('home',batch=1)}}">ব্যাচের কাজ ও পরীক্ষা</a>{% endif %}</div>
+<section class="stats">{% for title,value in [('মোট XP',xp.all),('আজকের XP',xp.today),('এই সপ্তাহ',xp.week),('সাপ্তাহিক স্থান',rank or '—'),('ধারাবাহিক দিন',streak[0]),('সর্বোচ্চ দিন',streak[1]),('চ্যালেঞ্জের উত্তর',n),('সঠিক উত্তর',('%.0f%%'|format(accuracy)) if n else '—')] %}<div>{{title}}<strong>{{value}}</strong></div>{% endfor %}</section>
+<div class="pairing"><article><h2>সপ্তাহের চর্চা</h2>{% for day in ['সোম','মঙ্গল','বুধ','বৃহস্পতি','শুক্র','শনি','রবি'] %}<label class="day">{{day}}<progress value="{{active[loop.index0]}}" max="{{([p.goal]+active)|max}}"></progress>{{active[loop.index0]}}</label>{% endfor %}<p>প্রতিদিনের চ্যালেঞ্জের উত্তরসংখ্যা</p></article>
+<article><h2>আবার চর্চা করি</h2>{% for topic in weak %}<p>{{topic}}</p>{% else %}আরও চ্যালেঞ্জ খেললে কোন বিষয়ে চর্চা দরকার বোঝা যাবে।{% endfor %}<h2>অর্জন</h2>{% for badge in badges %}<span class="chip">★ {{badge}}</span>{% else %}প্রথম চ্যালেঞ্জের উত্তর দিয়ে শুরু করো।{% endfor %}
+<h2>অনুশীলন · {{count}} বার</h2>{% for r in practice %}<p>{{r.title}} · {{r.points}}/{{r.total}}</p>{% else %}এখনো কোনো ফল নেই।{% endfor %}</article></div>
+<details><summary>শ্রেণি, লক্ষ্য ও গোপনীয়তা</summary>{{form('profile')}}<label>শ্রেণি<select name="grade">{% for i in range(6,11) %}<option {{'selected' if p.grade==i}}>{{i}}</option>{% endfor %}</select></label><label>দৈনিক লক্ষ্য<input type="number" name="goal" min="1" max="20" required value="{{p.goal}}"></label>
+<label>প্রতীক<select name="avatar">{% for v in ['Owl','Fox','Robin','Panda'] %}<option {{'selected' if p.avatar==v}}>{{v}}</option>{% endfor %}</select></label>
+<label><input type="checkbox" name="listed" value="yes" {{'checked' if p.listed}}> অনুমতি নিয়ে ছদ্মনাম ও XP দেখাতে চাই। ব্যাচ শিক্ষকের অনুমোদনও লাগবে।</label><button>রাখো</button></form></details>
+{% if not g.user.batch %}<details><summary>প্রাইভেট ব্যাচে যোগ দাও</summary>{{form('enrol')}}<label>শিক্ষকের কোড<input type="password" name="code" required></label><button>যোগ দাও</button></form></details>{% endif %}
+{% elif page=='challenge' %}
+<article class="round"><span>XP CHALLENGE　/　{{seconds}} সেকেন্ড</span>
+{% if not row %}<h1>একটি করে প্রশ্ন, নিজের গতিতে</h1><p>প্রতি প্রশ্নের প্রথম সঠিক উত্তরে XP পাবে। সাধারণ চর্চার স্কোর আলাদা।</p>{{start()}}
+{% else %}<h2>{{group}}</h2><p lang="en">{{stem}}</p>
+{% if not row.closed and left %}{{form('challenge')}}<input type="hidden" name="round" value="{{row.id}}"><strong id="time" data-left="{{left}}">{{left}}</strong> সেকেন্ড
+{% for i,v in choices %}<button class="option" name="answer" value="{{i}}">{{v}}</button>{% endfor %}</form>
+{% else %}<h2>{{'✓ ঠিক হয়েছে!' if row.correct else 'সময় শেষ' if row.chosen==-1 or not row.closed else 'চলো বুঝে নিই'}}</h2><p>{{answer}} · {{why}}</p>
+{% if row.correct %}<b>{{('+' ~ award.xp ~ ' XP') if award and award.at==row.closed else 'আগেই XP পেয়েছ।'}}</b>{% endif %}{{start()}}{% endif %}{% endif %}</article>
+{% elif page=='board' %}<h1>লিডারবোর্ড</h1><p>সোমবার থেকে রবিবার · বাংলাদেশ সময়। সমান XP-তে একই স্থান।</p>
+<form method="get" class="links"><select aria-label="সময়" name="period">{% for k,t in [('week','এই সপ্তাহ'),('last','গত সপ্তাহ'),('month','এই মাস'),('all','সব সময়')] %}<option value="{{k}}" {{'selected' if k==period}}>{{t}}</option>{% endfor %}</select>
+<select aria-label="দল" name="group">{% for k,t in [('all','সকল অংশগ্রহণকারী'),('grade','আমার শ্রেণি'),('batch','আমার ব্যাচ')] %}<option value="{{k}}" {{'selected' if k==group}}>{{t}}</option>{% endfor %}</select><button>দেখো</button></form>
+{% for rank,r,mine in rows %}<article class="rank {{'mine' if mine}}"><b>{{rank}}　{{r.avatar}} · {{r.alias}} {{'· আমি' if mine}}</b><span>{{r.activities}} প্রশ্ন　{{r.points}} XP</span></article>{% else %}<article>এই তালিকায় এখনো অনুমোদিত অংশগ্রহণকারী নেই।</article>{% endfor %}
+{% elif page=='insights' %}<h1>শিক্ষকের প্রতিবেদন</h1><p>{{count}} শিক্ষার্থী · এই সপ্তাহে চ্যালেঞ্জে সক্রিয় {{active}} জন</p>
+{{form('insights')}}<label>সময় (১৫–৩০০ সেকেন্ড)<input type="number" name="seconds" value="{{cfg.seconds}}"></label><label>প্রথম সঠিক উত্তরে XP (১–২৫)<input type="number" name="points" value="{{cfg.points}}"></label><button>সংরক্ষণ</button></form>
+{% for s,b,n,k in entries %}<article>{{s.alias}} · {{b}} · সঠিক {{k}}/{{n}} {{form('insights')}}<input type="hidden" name="uid" value="{{s.uid}}"><label><input type="checkbox" name="allow" value="yes" {{'checked' if s.approved}}> অভিভাবকের সম্মতি নিশ্চিত করে ছদ্মনামে র‍্যাঙ্কিং দেখানোর অনুমতি দিন</label><button>সংরক্ষণ</button></form></article>{% endfor %}
+{% endif %}</main></body></html>

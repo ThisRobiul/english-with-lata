@@ -33,8 +33,8 @@ const pathsForGrade=[
  ['test','Quick Quiz','১০ প্রশ্নে নিজেকে যাচাই করো','প্রতি প্রশ্নে ৩০ সেকেন্ড']]
 return show(`<section class="sky"><div class="welcome"><span class="skyTag">✦　দাখিল ২০২৬　·　${names[g-6]} শ্রেণি</span><h1>চলো, ইংরেজি শিখি<br><em>গল্পে আর খেলায়!</em></h1>
 <p>${r.id===state.resume?'যেখানে থেমেছিলে':'প্রথম পাঠ'}　·　<strong>${r.title}</strong></p>
-<div class="actions"><a class="btn" href="${link(r)}">${r.id===state.resume?'আবার শুরু করি':'পাঠ শুরু করি'}　→</a><a class="btn alt" href="#games/${g}">খেলে শিখি</a></div></div><img src="/wings.svg" width="560" height="335" alt="" fetchpriority="high"></section>
-<section class="club"><div><b>✦　আমার শেখার খাতা</b><small>লগইন করে কুইজ খেললে স্কোর অ্যাকাউন্টে থাকবে।</small></div><div><a href="/classroom/join">অ্যাকাউন্ট খোলো</a><a href="/classroom/login">লগইন</a><a href="/classroom/scores">★ আমার স্কোর</a></div></section>
+<div class="actions"><a class="btn" href="${link(r)}">${r.id===state.resume?'আবার শুরু করি':'পাঠ শুরু করি'}　→</a><a class="btn alt" href="#games/${g}">খেলে শিখি</a></div></div><img src="${state.still?'/still.svg':'/wings.svg'}" width="560" height="335" alt="" fetchpriority="high"></section>
+<div class="routeLinks"><a href="#road/${g}">পাঠের পথ　↗</a><a href="#lab/${g}">Speaking Lab</a><a href="/classroom/dashboard">XP ও অগ্রগতি</a><button data-act="motion">${state.still?'অ্যানিমেশন চালু করি':'অ্যানিমেশন বন্ধ করি'}</button></div><section class="club"><div><b>✦　আমার শেখার খাতা</b><small>লগইন করে কুইজ খেললে স্কোর অ্যাকাউন্টে থাকবে।</small></div><div><a href="/classroom/register">অ্যাকাউন্ট খোলো</a><a href="/classroom/signin">লগইন</a><a href="/classroom/scores">★ আমার স্কোর</a></div></section>
 <div class="between strand"><h2>তোমার শ্রেণি</h2><a href="#me">★　${done}টি কুইজ সম্পন্ন　›</a></div>
 ${gradeStrip('home')}<div class="between strand"><h2>আজ কী শিখবে?</h2><a href="#search">পাঠ খুঁজে নাও　↗</a></div>
 <div class="lanes">${pathsForGrade.map(([path,title,copy,count],i)=>`<a class="lane" href="#${path}/${g}"><i aria-hidden="true">${badges[i]}</i><div><b>${title}</b><span>${copy}</span><small>${count}　→</small></div></a>`).join('')}</div>
@@ -101,8 +101,12 @@ let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্�
 }
 function studio(){
 let [p,x,y]=location.hash.slice(1).split('/');p=p||'home';nav(p);document.body.classList.remove('focus');window.speechSynthesis?.cancel()
-if(grades.includes(+x)&&['home','class','Reading','Grammar','Writing','words'].includes(p)){state.g=+x;save()}
+if(grades.includes(+x)&&['home','class','Reading','Grammar','Writing','words','road','lab'].includes(p)){state.g=+x;save()}
 let r=course.find(t=>t.id===x)
+endLab()
+document.body.classList.toggle('noMotion',!!state.still)
+if(p==='road')return roadmap(+y===2?2:1)
+if(p==='lab')return lab()
 if(p==='home'||p==='workspace'||p==='classes')return home()
 if(p==='class')return explorer('Reading')
 if(['Reading','Grammar','Writing'].includes(p))return explorer(p)
@@ -125,6 +129,7 @@ main.addEventListener('click',ev=>{
  if(act==='size'||act==='focus')document.body.classList.toggle(act==='size'?'large':'focus')
  if(act==='jump')document.getElementById(v)?.scrollIntoView()
  if(act==='voice')say(r.en)
+ if(act==='motion'){state.still=!state.still;save();return studio()}
  if(act==='stop')window.speechSynthesis?.cancel()
  if(act==='revisit'){
  const due=allTerms.filter(t=>state.terms?.[wordKey(t.r,t.i)])

@@ -44,6 +44,7 @@ def snapshot():
         cur.execute("START TRANSACTION WITH CONSISTENT SNAPSHOT")
         cur.execute("SHOW TABLES")
         tables = {r[0] for r in cur.fetchall()}
+        required.update(tables.intersection({'learner','round','award','reward_config'}))
         if 'practice_result' in tables:
             required.add('practice_result')
         if tables != required:
@@ -66,6 +67,8 @@ def snapshot():
                 root / "passenger_wsgi.py",
                 root / "requirements.txt",
                 root / "scorebook.py",
+                root / "learning.py",
+                root / "templates/learning.html",
                 root / "templates/student.html",
                 root / "templates/class.html",
                 *web.iterdir(),

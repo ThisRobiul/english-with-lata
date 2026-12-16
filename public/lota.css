@@ -132,3 +132,11 @@ main article.quizBox{max-width:780px;margin:16px auto;border-radius:26px;padding
 body.private .studentPage{width:min(92%,680px);margin:auto;padding:24px 0}
 .joinBox img{float:right;width:26%}.joinBox label,.joinBox input,.joinBox button{display:block;width:100%;margin:12px 0 5px}.joinBox input{padding:12px}.scoreLine strong{color:#076457;font-size:22px;text-align:right}.scoreLine div{min-width:0}.scoreLine progress{max-width:100%;accent-color:#008976}
 @media(max-width:985px){.club{align-items:start;flex-direction:column;gap:10px}.club a{font-size:13px;padding:9px}.club,.scoreLine{padding:14px}.scoreLine strong{flex:none}.report{padding:14px}.percent{width:90px;height:90px}}
+.routeLinks{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin:18px 0}.routeLinks button{margin-left:auto;font-size:14px}
+.lab{max-width:720px;margin:auto}.lab select,.lab audio{width:100%;margin:12px 0}.lab #lineText{font-size:24px;font-weight:600;color:#135d53;background:#e2f9f2;padding:22px;border-radius:18px}
+.step{padding:16px 18px;margin:12px 0;border:1px solid #d6e6ec;border-left:5px solid #179381;background:white;border-radius:16px}.step summary{font-size:18px}.step summary small{display:block;margin-left:22px;color:#4d6775}
+.owlFace{width:76px;flex:none}.quizHead>div:first-of-type{margin-right:auto}
+@media(max-width:550px){.owlFace{width:46px}.routeLinks{gap:10px;font-size:14px}.routeLinks button{margin:0}}
+@media(prefers-reduced-motion:no-preference){.happy{animation:hop .55s ease-in-out 2;animation-iteration-count:2}.kind{animation:nod .7s ease-in-out}.noMotion *{animation:none!important;transition:none!important}}
+@keyframes hop{45%{transform:translateY(-9px) rotate(-8deg)}75%{transform:rotate(6deg)}}
+@keyframes nod{40%{transform:rotate(10deg)}}

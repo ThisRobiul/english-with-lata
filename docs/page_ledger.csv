@@ -265,11 +265,11 @@ C07_EFT,27,22,True,body candidate,89,28,extracted,section source reviewed
 C07_EFT,28,23,True,body candidate,90,34,extracted,section source reviewed
 C07_EFT,29,24,True,body candidate,89,27,extracted,section source reviewed
 C07_EFT,30,25,True,body candidate,89,38,extracted,section source reviewed
-C07_EFT,31,26,False,body candidate,70,21,review,pending
-C07_EFT,32,27,True,body candidate,85,26,extracted,pending
-C07_EFT,33,28,True,body candidate,89,34,extracted,pending
-C07_EFT,34,29,True,body candidate,89,30,extracted,pending
-C07_EFT,35,30,True,body candidate,91,32,extracted,pending
+C07_EFT,31,26,False,body candidate,70,21,review,section source reviewed
+C07_EFT,32,27,True,body candidate,85,26,extracted,section source reviewed
+C07_EFT,33,28,True,body candidate,89,34,extracted,section source reviewed
+C07_EFT,34,29,True,body candidate,89,30,extracted,section source reviewed
+C07_EFT,35,30,True,body candidate,91,32,extracted,L2 only; L3 pending
 C07_EFT,36,31,True,body candidate,72,36,review,pending
 C07_EFT,37,32,True,body candidate,72,35,review,pending
 C07_EFT,38,33,True,body candidate,83,37,extracted,pending

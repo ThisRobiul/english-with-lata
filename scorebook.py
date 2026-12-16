@@ -31,7 +31,7 @@ def student_join():
 def practice_session():
     if not g.user or g.user.role != 'student':
         return dict(student=False, signed=bool(g.user))
-    if not get(Batch, g.user.batch).active:
+    if g.user.batch and not get(Batch, g.user.batch).active:
         return dict(student=False, signed=True)
     return dict(student=True, signed=True, csrf=generate_csrf(),
                 ticket=tickets.dumps([g.user.id, g.user.epoch]))
@@ -52,7 +52,7 @@ def personal_scores():
         rows = mine.order_by(PracticeResult.id.desc()).offset((page-1)*20).limit(21).all()
         return render_template('student.html', join=False, rows=rows[:20],
                                more=len(rows)>20, page=page, count=mine.count())
-    if not get(Batch, g.user.batch).active:
+    if g.user.batch and not get(Batch, g.user.batch).active:
         abort(403)
     try:
         if tickets.loads(field('ticket', 256), max_age=7200) != [g.user.id, g.user.epoch]:

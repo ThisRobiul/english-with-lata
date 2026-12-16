@@ -22,7 +22,7 @@ def learner(name):
     params['csrf_token']=token(c.get('/login'))
     assert c.post('/activate',data=params).status_code==403
     assert c.post('/login',data=params).status_code==303
-    assert '/classroom/scores' in c.get('/').text
+    assert '/scores' in c.get('/').text
     return c
 with app.app_context():
     db.session.add(Batch(title='Test',grade=6))

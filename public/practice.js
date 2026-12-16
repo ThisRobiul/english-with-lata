@@ -34,12 +34,12 @@ if(l.q.length)html+='<h2>অনুশীলন</h2>'+button('কুইজ শু
 let related=here(),next=related[(related.indexOf(l)+1)%related.length]
 return show(html+'<a href="#lesson/'+L.indexOf(next)+'">পরবর্তী পাঠ · '+next.title+' →</a></article>',l.title)}
 if(p==='words')return show(switches(p)+'<h1>Vocabulary Lab</h1>শব্দে চাপ দিয়ে অর্থ দেখো। '+a[0].words.map(word).join('')+button('শব্দের কুইজ','game',0))
-if(p==='test')return show(switches(p)+'<article><h1>Quick Quiz</h1><strong>১০টি প্রশ্ন　·　প্রতি প্রশ্নে ৩০ সেকেন্ড</strong><p>পাঠটি আগে পড়ে নাও। এরপর ১০টি প্রশ্নে নিজেকে যাচাই করো। এটি বোর্ড পরীক্ষা নয়।</p><p lang="en">'+a[0].en+'</p>'+button('কুইজ শুরু করি →','test','','btn')+'</article>')
+if(p==='test')return show(switches(p)+'<article><h1>Quick Quiz</h1><label>সময় বেছে নাও<select id="tempo"><option value="30">প্রতি প্রশ্নে ৩০ সেকেন্ড</option><option value="free">সময় ছাড়াই চর্চা</option></select></label><p>পাঠটি আগে পড়ে নাও। এরপর ১০টি প্রশ্নে নিজেকে যাচাই করো। এটি বোর্ড পরীক্ষা নয়।</p><p lang="en">'+a[0].en+'</p>'+button('কুইজ শুরু করি →','test','','btn')+'</article>')
 if(p==='games')return show(switches(p)+'<div class="arcade"><h1>Game Zone</h1><p>একটি খেলা বেছে নাও। খেলা শেষে ভুলগুলো আবার চর্চা করতে পারবে।</p></div><div class="lanes">'+games.map((title,i)=>'<a href="#game/'+i+'" class="lane"><i aria-hidden="true">'+['🔗','🔤','🧱','🔎','🧠','🧩','🔄','🎧'][i]+'</i><div><b>'+title+'</b><span>'+['অর্থ মেলাও','অক্ষর সাজাও','বাক্য বানাও','নিয়ম খুঁজে নাও','জোড়া মনে রাখো','শূন্যস্থান পূরণ করো','সমার্থক ও বিপরীত শব্দ','শুনে চিনে নাও'][i]+'</span><small>খেলি　→</small></div></a>').join('')+'</div>','Game Zone')
 if(p==='game'&&games[n])return show('<article><a href="#games">← সব খেলা</a><h1>'+games[n]+'</h1><p>Class '+g+' · '+['শব্দের সঠিক বাংলা অর্থে চাপ দাও।','এলোমেলো অক্ষর সাজিয়ে শব্দটি লেখো।','শব্দে চাপ দিয়ে বাক্যটি সাজাও।','নিয়ম মেনে সঠিক রূপ বেছে নাও।','শব্দ ও অর্থের জোড়া খুঁজে বের করো।','বাক্যের হারানো শব্দটি খুঁজে নাও।','সমার্থক বা বিপরীত শব্দ বেছে নাও। সব শ্রেণির জন্য।','শুনে অথবা বাক্য দেখে শব্দটি শনাক্ত করো।'][n]+'</p>'+button('শুরু','game',n,'btn')+'</article>',games[n])
 if(p==='search')return show('<h1>খুঁজুন</h1><label>শব্দ, পাঠ বা বিষয় <input type="search" id="find"></label><div id="results">'+list(L)+'</div>')
 if(p==='me'){let h=state.history,due=Object.keys(state.saved).filter(i=>state.saved[i].due<=Date.now())
-return show('<h1>আমার পড়া</h1>এই ব্রাউজারে অনুশীলন · '+(state.xp??h.reduce((s,r)=>s+r[1],0))+' XP<h2>বুকমার্ক</h2>'+list(state.marks.map(i=>L[i]))+'<h2>আজকের রিভিশন</h2>'+(due.length?button('শুরু','review'): 'আজ আর কোনো শব্দ বাকি নেই।')+Object.keys(state.saved).map(i=>word(words[i])).join('')+'<h2>সাম্প্রতিক ফল</h2>'+h.slice(0,15).map(r=>'<p>'+r[0]+' · '+r[1]+'/'+r[2]+'</p>').join('')+button('এই ডিভাইসের অগ্রগতি মুছুন','clear'))}
+return show('<h1>আমার পড়া</h1>এই ব্রাউজারে অনুশীলন · '+(state.xp??h.reduce((s,r)=>s+r[1],0))+' পয়েন্ট<h2>বুকমার্ক</h2>'+list(state.marks.map(i=>L[i]))+'<h2>আজকের রিভিশন</h2>'+(due.length?button('শুরু','review'): 'আজ আর কোনো শব্দ বাকি নেই।')+Object.keys(state.saved).map(i=>word(words[i])).join('')+'<h2>সাম্প্রতিক ফল</h2>'+h.slice(0,15).map(r=>'<p>'+r[0]+' · '+r[1]+'/'+r[2]+'</p>').join('')+button('এই ডিভাইসের অগ্রগতি মুছুন','clear'))}
 if(p==='books')return show('<h1>দাখিল · ২০২৬ শিক্ষাবর্ষ</h1><p>সূচির সংখ্যা বইয়ে ছাপা পৃষ্ঠা বোঝায়। PDF-এর প্রথম কয়েকটি পাতার জন্য স্ক্রিনের পৃষ্ঠা আলাদা হতে পারে। পাঠসহায়িকা দেখতে Reading Studio ও Grammar Academy খুলুন।</p>'+books.map(([grade,path,r,gram,titles,pages],i)=>'<article><h2>'+grade+' শ্রেণি</h2><div class="row"><a class="btn" href="https://drive.google.com/file/d/'+r+'/view?usp=drive_link">English For Today →</a><a href="https://drive.google.com/file/d/'+gram+'/view?usp=drive_link">English Grammar and Composition →</a></div><details><summary>প্রথম পত্র · '+bn(pages.length)+(i?'টি ইউনিট':'টি পাঠ')+'</summary><ol>'+titles.split('|').map((title,j)=>'<li>'+title+' · পৃ. '+bn(pages[j])+'</li>').join('')+'</ol></details><a href="https://nctb.gov.bd/pages/static-pages/'+path+'">NCTB বইয়ের তালিকা →</a></article>').join('')+'<a href="https://nctb.gov.bd/pages/static-pages/6922de8f933eb65569e1b977">Listening Text · NCTB</a><p>১৫ ডিসেম্বর ২০২৬ · নিজস্ব অনুশীলন বোর্ডের প্রশ্ন নয়। ২০২৭ সালের পরীক্ষা কাঠামো যাচাই বাকি।</p>','দাখিল ইংরেজি বই ২০২৬')
 if(p==='help')return show(intro+'<details><summary>কীভাবে শুরু করব?</summary>শ্রেণি বেছে একটি পাঠ পড়ো। কুইজ শেষে ভুলগুলো আবার দেখো।</details><details><summary>শব্দ শুনতে পারছি না কেন?</summary>ডিভাইসের ইংরেজি কণ্ঠ প্রয়োজন। বিকল্প হিসেবে লেখা পড়ো।</details><a href="#books">বই ও উৎস</a>')
 if(p==='privacy')return show('<article><h1>গোপনীয়তা ও শর্ত</h1>অতিথির বুকমার্ক, শব্দ ও ফল এই ব্রাউজারে থাকে। শেয়ার করা ফোনে আমার পড়া থেকে মুছে দাও। নাম বা ব্যক্তিগত তথ্য লিখো না। ডিভাইসের কণ্ঠসেবা ইন্টারনেট ব্যবহার করতে পারে। ব্যক্তিগত অনুশীলনের জন্য ব্যবহার করো।<p>Guest progress stays in this browser. Clear it on shared devices. Speech may use your device’s online service. Independent practice only.</p></article>')
@@ -62,7 +62,7 @@ async function storeScore(r,el){
   state.xp=(state.xp??state.history.reduce((sum,row)=>sum+row[1],0))+r.score
   state.history.unshift([r.name,r.score,r.q.length,Date.now()])
   state.history.length=Math.min(state.history.length,100);save()
-  el.innerHTML='এই ব্রাউজারের ফল · <a href="#me">আগের ফল</a><br><a href="/classroom/login">পরের কুইজের আগে লগইন করো →</a>'
+  el.innerHTML='এই ব্রাউজারের ফল · <a href="#me">আগের ফল</a><br><a href="/classroom/signin">পরের কুইজের আগে লগইন করো →</a>'
   return
  }
  if(!auth?.student){el.textContent=auth?'স্কোর সংরক্ষণে সক্রিয় শিক্ষার্থী অ্যাকাউন্ট প্রয়োজন।':'অ্যাকাউন্ট যাচাই করা যায়নি। স্কোর সংরক্ষিত হয়নি।';return}
@@ -80,7 +80,7 @@ async function storeScore(r,el){
  }
 }
 function attemptInfo(){return {auth:prepareScore(),grade:state.g,attempt:Array.from(crypto.getRandomValues(new Uint8Array(16)),v=>v.toString(16).padStart(2,'0')).join('')}}
-function start(name,q,mode=-1){unlockAudio();run={...attemptInfo(),name,q,mode,i:0,score:0,miss:[]};ask()}
+function start(name,q,mode=-1){unlockAudio();run={...attemptInfo(),free:$('#tempo')?.value==='free',name,q,mode,i:0,score:0,miss:[]};ask()}
 function game(n){unlockAudio();
 if(typeof course!=='undefined'){
 let source=course.filter(t=>t.g===Math.min(9,state.g)),bank=source.flatMap(t=>t.words||[])
@@ -110,7 +110,7 @@ let r=run;show('<article><a href="#games">← বের হও</a><h2>Vocabulary
 if(r.done.length===4){r.name=games[4];r.score=4;r.q=Array(4);r.miss=[];r.mode=4;finish()}}
 function finish(){let r=run
 const pct=Math.round(100*r.score/r.q.length)
-show('<article class="results"><div class="report"><div class="percent" style="--pct:'+pct+'%">'+bn(pct)+'%</div><div><small>কুইজের ফলাফল</small><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1><b>✓ সঠিক '+bn(r.score)+'　·　আবার দেখো '+bn(r.miss.length)+'</b></div></div><p id="sync" role="status">স্কোর যাচাই চলছে…</p>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+(r.miss.length?button('ভুলগুলো আবার করি','errors'):'')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>');storeScore(r,$('#sync'))}
+show('<article class="results"><div class="report"><img class="owlFace happy" src="/still.svg" alt=""><div class="percent" style="--pct:'+pct+'%">'+bn(pct)+'%</div><div><small>কুইজের ফলাফল</small><h1>'+r.name+' · '+r.score+'/'+r.q.length+'</h1><b>✓ সঠিক '+bn(r.score)+'　·　আবার দেখো '+bn(r.miss.length)+'</b></div></div><p id="sync" role="status">স্কোর যাচাই চলছে…</p>'+(r.tries?'জোড়া খুঁজতে চেষ্টা '+r.tries+' বার।':'')+(r.miss.length?'<h2>আবার দেখো</h2>'+r.miss.map(([s,o,a,why])=>'<p>'+s+' → <b>'+a+'</b><br>'+why+'</p>').join(''):'সবগুলো সঠিক!')+'<div class="row">'+button('আবার শুরু','retry')+(r.miss.length?button('ভুলগুলো আবার করি','errors'):'')+'<a href="#class/'+state.g+'">পাঠে ফিরি</a></div></article>');storeScore(r,$('#sync'))}
 let ticker, audioCtx
 function unlockAudio(){
  if(state.muted)return
@@ -135,6 +135,7 @@ function chime(ok){
 function soundLabel(){return state.muted?'🔇 সাউন্ড বন্ধ':'🔊 সাউন্ড চালু'}
 function clock(r,reset){
  const dial=$('.dial'),left=$('#secs')
+ if(r.free){r.until=Infinity;dial.outerHTML='<b class="tag">সময়মুক্ত</b>';return}
  if(!reset)r.until=Date.now()+30000
  function tick(){
   if(run!==r||!dial.isConnected||r.lock)return
@@ -149,17 +150,18 @@ function clock(r,reset){
 function ask(reset=false){
 let r=run;if(r.i===r.q.length)return finish()
 r.lock=false;r.parts=[];let [s,o]=r.q[r.i],m=r.mode
-show('<article class="quizBox"><div class="quizTools"><a href="#'+(m>=0?'games':'class')+'/'+state.g+'">← বের হও</a>'+button(soundLabel(),'mute')+'</div><div class="quizHead"><div><small>প্রশ্ন '+bn(r.i+1)+' / '+bn(r.q.length)+'　·　★ স্কোর <span id="score">'+bn(r.score)+'</span></small><h2>'+r.name+'</h2></div><div class="dial" role="timer"><b id="secs">৩০</b><span>সেকেন্ড</span></div></div><progress aria-label="প্রশ্নের অগ্রগতি" value="'+(r.i+1)+'" max="'+r.q.length+'"></progress>'+((r.name===here()[0].title||r.name==='Class '+state.g)?'<details><summary>গল্পটি আবার পড়ো</summary><p lang="en">'+here()[0].en+'</p></details>':'')+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):shuffle(o.map((_,i)=>i)).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')
+show('<article class="quizBox"><div class="quizTools"><a href="#'+(m>=0?'games':'class')+'/'+state.g+'">← বের হও</a>'+button(soundLabel(),'mute')+'</div><div class="quizHead"><img class="owlFace" src="/still.svg" alt=""><div><small>প্রশ্ন '+bn(r.i+1)+' / '+bn(r.q.length)+'　·　★ স্কোর <span id="score">'+bn(r.score)+'</span></small><h2>'+r.name+'</h2></div><div class="dial" role="timer"><b id="secs">৩০</b><span>সেকেন্ড</span></div></div><progress aria-label="প্রশ্নের অগ্রগতি" value="'+(r.i+1)+'" max="'+r.q.length+'"></progress>'+((r.name===here()[0].title||r.name==='Class '+state.g)?'<details><summary>গল্পটি আবার পড়ো</summary><p lang="en">'+here()[0].en+'</p></details>':'')+(m===7?'<p>'+button('বাক্য শুনি','audio')+'</p><details><summary>লেখা দেখো</summary>'+s+'</details>':'<h2>'+s+'</h2>')+'<div id="choices" class="'+(m===2?'row':'stack')+'">'+(m===1?'<label>Spelling <input id="spell" autocomplete="off"></label>'+button('যাচাই','spell'):shuffle(o.map((_,i)=>i)).map(i=>button(o[i],m===2?'part':'answer',i)).join(''))+'</div><div id="feedback" aria-live="polite"></div></article>')
 clock(r,reset)}
 function answer(v,expired=false){let r=run;if(r.lock)return;r.lock=true;clearInterval(ticker)
 expired=expired||Date.now()>=r.until
 if(expired){$('#secs').textContent=bn(0);$('.dial').style.setProperty('--arc','0deg')}
 let item=r.q[r.i],[s,o,a,why,id]=item,ok=!expired&&(r.mode===1?v.trim().toLowerCase()===a.toLowerCase():v.trim()===a.trim())
+$('.owlFace').className='owlFace '+(ok?'happy':'kind')
 if(ok)r.score++;else r.miss.push(item)
 $('#score').textContent=bn(r.score);chime(ok)
 if(id!=null){let k=state.saved[id];k.stage=ok?Math.min(4,k.stage+1):0;k.due=Date.now()+[0,1,3,7,14][k.stage]*86400000;save()}
 $('#choices').hidden=true
-$('#feedback').innerHTML='<div class="verdict '+(ok?'win':'miss')+'"><strong><i aria-hidden="true">'+(ok?'✓':'✕')+'</i>'+(ok?'একদম ঠিক!':expired?'সময় শেষ!':'ভুল হয়েছে')+'</strong><p>সঠিক উত্তর · <b>'+a+'</b></p>'+(why?'<div>'+why+'</div>':'')+'</div>'+button(r.i+1===r.q.length?'ফলাফল দেখো →':'পরবর্তী প্রশ্ন →','next','','btn')
+$('#feedback').innerHTML='<div class="verdict '+(ok?'win':'miss')+'"><strong><i aria-hidden="true">'+(ok?'✓':'✕')+'</i>'+(ok?'একদম ঠিক!':expired?'সময় শেষ!':'আবার চেষ্টা করি')+'</strong><p>সঠিক উত্তর · <b>'+a+'</b></p>'+(why?'<div>'+why+'</div>':'')+'</div>'+button(r.i+1===r.q.length?'ফলাফল দেখো →':'পরবর্তী প্রশ্ন →','next','','btn')
 $('#feedback button').focus({preventScroll:true})
 $('#feedback').scrollIntoView({block:'nearest'})}
 main.addEventListener('keydown',e=>{if(e.target.id==='spell'&&e.key==='Enter'&&!e.isComposing)answer(e.target.value)})
