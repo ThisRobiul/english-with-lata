@@ -18,7 +18,8 @@ def expand(add, catalog, records):
                 span, title = header.split(" ", 1)
                 start, end = map(int, span.split("-"))
                 assert units[unit-1][1] <= start <= end < units[unit][1]
-                lesson = f"Lesson {index} · {title}"
+                number = index + int(grade == 9 and unit == 2)
+                lesson = title if (grade, unit) in ((8, 11), (9, 16)) else f"Lesson {number} · {title}"
                 words, english, bangla = [], [], []
                 for line in lines:
                     raw, bn, pron, meaning, pos = line.split("|")
