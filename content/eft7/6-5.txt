@@ -1,0 +1,9 @@
+Lesson 5 · Travelling by Train (2)|যাত্রার সময়, গন্তব্য ও জানালার পাশের অভিজ্ঞতা খুঁজে বের করো।|সময়সূচি আর ছাড়ার আসল সময় আলাদা হলে দেরি মাপবে কীভাবে?|জুলির দৃষ্টিকোণ থেকে যাত্রার দুই বাক্যের ডায়েরি লেখো।|Our train left half an hour late. I sat by the window and noticed that the view reminded me of a poem.
+61|A–B · Read the journey|The train that left at eight|কমলাপুরে জিশান ও জুলি বাবা-মায়ের সঙ্গে দেওয়ানগঞ্জগামী তিস্তা এক্সপ্রেসে ওঠে। ছাড়ার কথা সকাল সাড়ে সাতটায়, ছেড়েছে আটটায়। কামরা অর্ধেক খালি ছিল। জানালার পাশে বসে জুলি আগের দিন ডাউনলোড করে ছাপানো রবার্ট লুই স্টিভেনসনের কবিতার সঙ্গে বাইরের দৃশ্যের মিল পায়।|একজন সময়সূচি ও প্রকৃত সময় পড়ে শোনাও। অন্যজন মিনিটে দেরি বলো। তারপর কবিতাটি জুলি কীভাবে পেল দুটি ক্রিয়ায় বোঝাও।
+departure|ডিপার্চার|যাত্রা শুরু|noun|dɪˈpɑːtʃə|leaving|arrival|The departure time changed.|ছাড়ার সময় বদলে গেল।
+compartment|কম্পার্টমেন্ট|ট্রেনের কামরা|noun|kəmˈpɑːtmənt|section of a train|—|Our compartment was quiet.|আমাদের কামরা শান্ত ছিল।
+printout|প্রিন্টআউট|ছাপানো কপি|noun|ˈprɪntaʊt|printed copy|—|Julie held a printout.|জুলি একটি ছাপানো কপি ধরেছিল।
+How late was the Tista Express in this account?|30 minutes|15 minutes|45 minutes|60 minutes|সাড়ে সাতটা থেকে আটটা পর্যন্ত ৩০ মিনিট।
+Every seat in the family’s compartment was taken.|False|কামরাটি অর্ধেক খালি ছিল।
+What made Julie begin reading the poem on the train?|ট্রেনে জুলি কবিতাটি পড়তে শুরু করল কেন?|The scenery reminded her of the poem.|বাইরের দৃশ্যের সঙ্গে কবিতার মিল পেয়েছিল।
+Julie ___ the poem before the journey began.|had downloaded|has download|downloading|অতীতের যাত্রা শুরুরও আগের ঘটনা বোঝাতে had ও past participle হয়।

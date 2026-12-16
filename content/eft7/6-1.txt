@@ -1,0 +1,18 @@
+Lesson 1 · A Day in Zishan’s Life|সময় দেখে দৈনন্দিন কাজ ও অবসর আলাদা করো।|পড়াশোনার বাইরে কী করতে ভালো লাগে?|নিজের রুটিনের দুটি সময় ও অবসরের একটি কাজ লেখো।|I get up at six. At four in the afternoon I play with my neighbours.
+56|A–B · Daily timetable|Reading the clock|জিশান সাড়ে ছয়টায় ওঠে। সকাল সাড়ে আটটা থেকে বেলা তিনটা মাদ্রাসা। বিকেল চারটা থেকে পাঁচটা নাশতা ও অবসর। এরপর শিক্ষকদের সঙ্গে এক ঘণ্টা করে দুটি পর্ব, তারপর সাড়ে সাতটা থেকে এক ঘণ্টা বাড়ির কাজ। এই তিন পর্বে মোট তিন ঘণ্টা, মাদ্রাসার সময় আলাদা।|সঙ্গী একটি সময় বলবে। তালিকা দেখে কাজটি বলো। সন্ধ্যা ছয়টা থেকে সোয়া ছয়টা পর্যন্ত কত মিনিট ফাঁক আছে হিসাব করো।
+routine|রুটিন|দৈনন্দিন কাজের ধারা|noun|ruːˈtiːn|regular pattern|—|My morning routine begins at six.|আমার সকালবেলার কাজ ছয়টায় শুরু হয়।
+snack|স্ন্যাক|হালকা খাবার|noun|snæk|light meal|—|We have a snack at four.|আমরা চারটায় হালকা খাবার খাই।
+supper|সাপার|রাতের খাবার|noun|ˈsʌpə|evening meal|—|We talk after supper.|রাতের খাবারের পর আমরা কথা বলি।
+Which hour includes Zishan’s snack and free time?|4–5 pm|5–6 pm|9–10 pm|7–8 am|তালিকায় বিকেল চারটা থেকে পাঁচটা নাশতা ও অবসরের জন্য।
+The homework period lasts two hours.|False|সাড়ে সাতটা থেকে সাড়ে আটটা এক ঘণ্টা।
+What happens at 8:30 pm in the timetable?|রাত সাড়ে আটটায় কোন কাজ হয়?|Zishan has supper.|জিশান রাতের খাবার খায়।
+He wakes up ___ half past six.|at|in|on|নির্দিষ্ট ঘড়ির সময়ের আগে at বসে।
+
+56|B–D · Friday and free time|A different Friday|শুক্রবার জিশান মাদ্রাসায় যায় না। ধর্মীয় শিক্ষকের কাছে এক ঘণ্টা পড়ে, নিজেও পাঠ চর্চা করে। প্রায়ই বাবা-মায়ের সঙ্গে আত্মীয়দের দেখতে যায়। পর্যাপ্ত খেলার সময় আছে কি না তা নিজের যুক্তি দিয়ে বলতে হবে।|সঙ্গীর শুক্রবারের রুটিন শুনে নিজের সঙ্গে একটি মিল ও একটি অমিল বলো। পড়া ও খেলার ভারসাম্য রাখতে কী বদলাবে লেখো।
+free time|ফ্রি টাইম|অবসর সময়|noun phrase|friː taɪm|leisure|—|I draw in my free time.|আমি অবসরে ছবি আঁকি।
+often|অফেন|প্রায়ই|adverb|ˈɒfən|frequently|rarely|We often visit our cousins.|আমরা প্রায়ই কাজিনদের দেখতে যাই।
+by himself|বাই হিমসেলফ|নিজে নিজে|phrase|baɪ hɪmˈself|on his own|—|He studies by himself.|সে নিজে নিজে পড়ে।
+How long does Zishan study with his religious studies teacher on Fridays?|One hour|Two hours|Thirty minutes|Three hours|শুক্রবার ওই শিক্ষকের কাছে এক ঘণ্টা পড়ে।
+Zishan never studies on Fridays.|False|মাদ্রাসায় না গেলেও সে পড়ে।
+Who often goes with Zishan to visit relatives?|জিশানের সঙ্গে প্রায়ই কারা আত্মীয়দের বাড়ি যান?|His parents go with him.|তার বাবা-মা যান।
+He does not ___ to madrasah on Fridays.|go|goes|went|does not-এর পরে go বসে।

@@ -1,0 +1,18 @@
+Lesson 10 · A Friend of the Poor|স্বাস্থ্যকেন্দ্র নিয়ে শব্দজাল তৈরি করো এবং শোনার সময় তথ্য নাও।|চিকিৎসা শব্দের সঙ্গে আর কোন শব্দ মনে আসে?|শিক্ষকের পাঠ শুনে স্থান ও কাজের তথ্য দুটি আলাদা কলামে নাও।|Use two headings, Place and Action. Leave a space if you need to hear the detail again.
+43|A · Word web|A centre and its services|মাঝে স্বাস্থ্যকেন্দ্র আর চারপাশে ছয়টি বৃত্ত। একটিতে চিকিৎসা দেওয়া আছে। বাকি পাঁচটির জন্য নিজের অভিজ্ঞতা থেকে ভাবো। যেমন nurse একজন মানুষ আর waiting room একটি স্থান। এগুলো আমাদের উদাহরণ।|সঙ্গীকে না দেখিয়ে একটি শব্দ বলো। শুনে সেটি ব্যক্তি, স্থান নাকি সেবা তা বলুক। একই শব্দ দুইবার লিখো না।
+treatment|ট্রিটমেন্ট|চিকিৎসা|noun|ˈtriːtmənt|medical care|—|The centre provides treatment.|কেন্দ্রটি চিকিৎসা দেয়।
+patient|পেইশেন্ট|রোগী|noun|ˈpeɪʃənt|person receiving care|—|A patient waited by the door.|একজন রোগী দরজার কাছে অপেক্ষা করলেন।
+nurse|নার্স|সেবাকর্মী|noun|nɜːs|nursing professional|—|The nurse greeted the family.|নার্স পরিবারটিকে অভিবাদন জানালেন।
+Which word is already supplied in an outer circle?|Treatment|Ambulance|Reception|Medicine|উপরের বৃত্তে treatment লেখা আছে।
+The central circle names a healthcare centre.|True|মাঝের বিষয় থেকেই সম্পর্কিত শব্দ খুঁজতে হবে।
+How many outer circles remain for learners to fill?|শিক্ষার্থীদের পূরণের জন্য বাইরের কয়টি বৃত্ত খালি আছে?|Five circles are empty.|পাঁচটি বৃত্ত খালি আছে।
+There ___ five empty circles around the centre.|are|is|was|five empty circles বহুবচন হওয়ায় are।
+
+44|B · Listening text 5 · Preparation only|Listen for a place or an action|শিক্ষক বা অনুমোদিত অডিও থেকে ডা. মাহমুদ হাসানের জন্মস্থান, যুদ্ধকালীন কাজ, সিদ্ধান্ত, গ্রামে ফেরার সময়, অর্থ ও সেবার স্থান শুনে নাও। অডিও ছাড়া ছয়টি মূল প্রশ্নের উত্তর নির্ধারণ করা হয়নি। এখানে শুধু প্রশ্ন বোঝার অনুশীলন।|নিজস্ব অনুশীলন বাক্যটি সঙ্গীকে পড়ে শোনাও। A nurse visited two homes on Friday. সঙ্গী কোথায় ও কখন লিখুক। এটি বইয়ের জীবনী নয়।
+village|ভিলিজ|গ্রাম|noun|ˈvɪlɪdʒ|small rural settlement|—|Our village has a school.|আমাদের গ্রামে একটি বিদ্যালয় আছে।
+grant|গ্রান্ট|অনুদান|noun|ɡrɑːnt|financial award|—|A grant paid for new books.|অনুদানের টাকায় নতুন বই কেনা হলো।
+assistant|অ্যাসিস্ট্যান্ট|সহকারী|noun|əˈsɪstənt|helper|—|An assistant opened the gate.|একজন সহকারী ফটক খুললেন।
+What detail should you listen for when asked where someone was born?|A place|An amount of money|A job title|A length of time|where দিয়ে স্থান জানতে চাওয়া হয়।
+Before and after can help a listener put events in order.|True|দুটি শব্দই ঘটনার সময়ক্রম বুঝতে সাহায্য করে।
+When did the nurse visit in our practice sentence?|আমাদের অনুশীলন বাক্যে নার্স কখন গিয়েছিলেন?|The visit was on Friday.|শুক্রবার গিয়েছিলেন।
+Where ___ the doctor born?|was|were|did|একবচন ও অতীত বলে was born হবে।

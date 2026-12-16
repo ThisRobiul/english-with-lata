@@ -1,0 +1,18 @@
+Lesson 4 · Two women|চার্ট থেকে মিল ও অমিল বোঝাতে also এবং but ব্যবহার করো।|একই সালে জন্ম হলেও দুজনের শিক্ষা কি একই পথে হতে হবে?|৫৪ পৃষ্ঠার তথ্য ব্যবহার করে ফ্লোরেন্স নাইটিঙ্গেলের কাজ নিয়ে সংক্ষিপ্ত রচনা লেখো।|Florence Nightingale was born in Florence, Italy, in 1820. She trained in Germany and began hospital work in London. During the Crimean War she travelled to Turkey with a group of nurses. They cared for sick and wounded soldiers. Back in England, she founded a school in London to train nurses. She died in 1910.
+53|A · Chart rows 1–4|The same year, different homes|রোকেয়া ও হেলেন দুজনই ১৮৮০ সালে জন্মেছিলেন। একজনের জন্ম রংপুরে, অন্যজনের আলাবামায়। রোকেয়ার বাবা জমিদার ছিলেন। হেলেনের পরিবার ধনী ছিল না। শারীরিক অবস্থা সম্পর্কে পাঠে যা নেই তা অনুমান করে ঘর পূরণ কোরো না।|দুইজনের নাম কলামের মাথায় লেখো। সঙ্গী একটি সূত্র বলবে, তুমি সঠিক কলাম বেছে নেবে। কোন তথ্য দুটো কলামেই যায় বলো।
+nationality|ন্যাশন্যালিটি|জাতীয়তা|noun|ˌnæʃəˈnæləti|national identity|—|The chart asks about nationality.|চার্টে জাতীয়তা জানতে চাওয়া হয়েছে।
+income|ইনকাম|আয়|noun|ˈɪnkʌm|earnings|—|Farming was a source of income.|কৃষিকাজ আয়ের একটি উৎস ছিল।
+compare|কমপেয়ার|তুলনা করা|verb|kəmˈpeə|examine similarities and differences|—|We compare two lives.|আমরা দুটি জীবন তুলনা করি।
+Which detail is the same for both women in the chart?|Year of birth|Place of birth|Family income source|Route to education|দুজনের জন্মসাল ১৮৮০।
+Rokeya and Helen were both born in Alabama.|False|রোকেয়ার জন্ম রংপুরের পায়রাবন্দে।
+Which family earned its main income from cotton?|কোন পরিবারের আয়ের প্রধান উৎস তুলা ছিল?|Helen Keller’s family did.|হেলেন কেলারের পরিবারের।
+Both women ___ born in 1880.|were|was|is|both women বহুবচন এবং জন্ম অতীতের ঘটনা।
+
+54|A–C · Connect facts and compose|Two linking words and a biography|একই তথ্য যোগ করতে also, বিপরীত তথ্য জুড়তে but ব্যবহার করো। রোকেয়া ভাইয়ের কাছে ভাষা শেখেন, হেলেন প্রাতিষ্ঠানিক শিক্ষা নেন। C অংশে ফ্লোরেন্স নাইটিঙ্গেলের জন্ম, প্রশিক্ষণ, যুদ্ধকালে সেবা ও নার্সিং স্কুল গড়ার তথ্য কালক্রমে সাজাতে হবে।|শিক্ষার অমিলটি but দিয়ে বলো। এবার সঙ্গী ফ্লোরেন্সের কাজগুলো পড়ে শোনাবে। কোন কাজটি তুরস্কে আর কোনটি লন্ডনে হয়েছিল আলাদা লেখো।
+wounded|উনডিড|আঘাতপ্রাপ্ত|adjective|ˈwuːndɪd|injured|unhurt|Nurses cared for wounded soldiers.|নার্সরা আহত সৈনিকদের সেবা করেন।
+nursing|নার্সিং|রোগীর সেবার পেশা|noun|ˈnɜːsɪŋ|patient care|—|She studied nursing in Germany.|তিনি জার্মানিতে নার্সিং পড়েন।
+achievement|অ্যাচিভমেন্ট|অর্জন|noun|əˈtʃiːvmənt|accomplishment|failure|Opening the school was an achievement.|বিদ্যালয় প্রতিষ্ঠা ছিল একটি অর্জন।
+Where did Florence establish a school for nurses according to the notes?|London|Alabama|Rangpur|Florence|জন্মস্থান ফ্লোরেন্স, কিন্তু নার্সদের স্কুল লন্ডনে।
+The notes place Florence’s nursing training in Turkey.|False|প্রশিক্ষণ জার্মানিতে, যুদ্ধকালীন সেবা তুরস্কে।
+What work took Florence and the nurses to Turkey?|ফ্লোরেন্স ও নার্সরা কী কাজে তুরস্কে গিয়েছিলেন?|They went to care for sick and wounded soldiers.|তাঁরা অসুস্থ ও আহত সৈনিকদের সেবা করতে গিয়েছিলেন।
+Rokeya learnt at home, ___ Helen attended schools and college.|but|because of|during|দুটি শিক্ষাপদ্ধতির পার্থক্য বোঝাতে but দিয়ে পূর্ণ বাক্যাংশ দুটি যুক্ত হয়।

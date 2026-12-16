@@ -1,0 +1,18 @@
+Lesson 3 · What are They Doing?|ছবির সূত্র থেকে কাজ চেনো এবং অবসর নিয়ে মত দাও।|একই খেলা মাঠে ও পর্দায় দেখার অভিজ্ঞতা কেমন?|অবসরে কোথায় কী করো এবং কেন তা ভালো লাগে লেখো।|I play football in the field with my friends. I like it because we learn to work together.
+58|A–B · Match descriptions|A screen or a playground?|ছবি A-তে কম্পিউটার, B-তে মাঠের ফুটবল, C-তে টিভি আর D-তে দাগ কাটা ঘরে এক পায়ে লাফানোর খেলা। লেখা ১–৪-এর সঙ্গে যথাক্রমে D, A, C, B মেলে। কোনো তথ্য যন্ত্র থেকে পাঠানো আর যন্ত্রে নামানোর দিক আলাদা।|সঙ্গী একটি ছবির কাজ বর্ণনা করুক। ছবি না দেখে অক্ষরটি বলো। দিক বোঝাতে দুটি তীর এঁকে upload ও download লেখো।
+hop|হপ|এক পায়ে লাফানো|verb|hɒp|jump on one foot|—|We hop across the squares.|আমরা এক পায়ে ঘরগুলো পার হই।
+upload|আপলোড|তথ্য অনলাইনে পাঠানো|verb|ˌʌpˈləʊd|send to a server|download|I upload my drawing.|আমি আমার আঁকা ছবি অনলাইনে পাঠাই।
+download|ডাউনলোড|তথ্য নিজের যন্ত্রে নামানো|verb|ˌdaʊnˈləʊd|receive a file|upload|We download a worksheet.|আমরা একটি অনুশীলনপত্র নামাই।
+Which picture matches the description of hopping across squares?|D|A|B|C|D ছবিতে মাটিতে দাগ কাটা ঘর আছে।
+Picture C shows children playing football outdoors.|False|C-তে টিভি দেখা হচ্ছে। মাঠের ফুটবল B-তে।
+Why do the players hop back across the squares?|খেলোয়াড়রা লাফিয়ে ফিরে আসে কেন?|They go back to pick up the stone.|পাথরটি তুলে নিতে ফিরে আসে।
+The girls ___ playing a game in the picture.|are|is|am|চলমান কাজ ও বহুবচন কর্তা হওয়ায় are playing হবে।
+
+59|C–E · Give a reason|The same activity can feel different|তালিকায় পরীক্ষার পড়া, গান শোনা, গল্পের বই পড়া ও বাড়ির কাজে সাহায্যের মতো কাজ আছে। কোনো কাজ অবসর কি না তা উদ্দেশ্যের ওপরও নির্ভর করে। নিজের আনন্দে গান শোনা আর নির্দিষ্ট সংগীত ক্লাসে যোগ দেওয়ার যুক্তি আলাদা হতে পারে।|সঙ্গীকে নিজের পছন্দের কাজ, জায়গা, সঙ্গী ও বাধা নিয়ে প্রশ্ন করো। গ্রাম ও শহর দুজায়গায় সম্ভব এমন একটি কাজের কারণ শোনো।
+occasionally|অকেইঝনালি|মাঝেমধ্যে|adverb|əˈkeɪʒənəli|sometimes|constantly|We occasionally go on a picnic.|আমরা মাঝেমধ্যে বনভোজনে যাই।
+housework|হাউসওয়ার্ক|গৃহস্থালির কাজ|noun|ˈhaʊswɜːk|household chores|—|I help with housework.|আমি ঘরের কাজে সাহায্য করি।
+difficulty|ডিফিকাল্টি|অসুবিধা|noun|ˈdɪfɪkəlti|problem|ease|We had difficulty finding a field.|মাঠ খুঁজতে আমাদের অসুবিধা হয়েছিল।
+Which listed activity explicitly involves preparing for an examination?|Studying for exams|Walking in a park|Visiting relatives|Going on a picnic|পরীক্ষার প্রস্তুতির উদ্দেশ্য প্রথম কাজেই স্পষ্ট।
+Activity E asks about possible problems during leisure activities.|True|শেষ প্রশ্নে সমস্যা বা অসুবিধার কথা আছে।
+What two settings does activity C compare?|C অংশে কোন দুটি পরিবেশ তুলনা করা হয়েছে?|It compares cities and villages.|শহর ও গ্রাম তুলনা করা হয়েছে।
+I enjoy ___ stories on holidays.|reading|read|to read|enjoy-এর পরে কাজ বোঝালে verb-এর ing রূপ বসে।

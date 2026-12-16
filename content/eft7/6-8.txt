@@ -1,0 +1,18 @@
+Lesson 8 · The Selfish Giant (1)|গল্পের ভেতরের গল্প এবং চরিত্রের কাজ থেকে স্বার্থপরতার প্রমাণ খুঁজে বের করো।|সবার প্রিয় জায়গায় ঢোকা বন্ধ হলে কেমন লাগবে?|পরিচিত কোনো বাগানের আকার, গাছ ও খেলার জায়গা বর্ণনা করো।|A small garden stands beside our school. It has two mango trees, a flower bed and an open corner for games.
+65|A–B · A story within a story|Grandfather starts a tale|উঠানের আড্ডায় শিশুরা দাদাকে গল্প বলতে বলে। তাঁর গল্পে অন্য একদল শিশু স্কুল থেকে ফেরার পথে প্রতিদিন বিকেলে এক দৈত্যের বাগানে খেলতে যেত। নরম ঘাস ও ফুলের বর্ণনা দিয়ে বাগানের আকর্ষণ বোঝানো হয়েছে।|উঠানের শিশু আর বাগানের শিশুদের আলাদা করে বলো। প্রথমে কে গল্প চেয়েছে, তারপর কে গল্প বলেছে তা সঙ্গীকে শোনাও।
+giant|জায়ান্ট|দৈত্য|noun|ˈdʒaɪənt|huge imaginary being|—|A giant owned the garden.|এক দৈত্য বাগানটির মালিক ছিল।
+soft|সফট|নরম|adjective|sɒft|not hard|hard|The grass felt soft.|ঘাস নরম লাগছিল।
+gathering|গ্যাদারিং|সমাবেশ|noun|ˈɡæðərɪŋ|get-together|—|The family gathering continued.|পারিবারিক আড্ডা চলতে থাকল।
+Who tells the garden story to the children in the yard?|Their grandfather|The Giant|Their coach|A visitor from the station|শিশুদের অনুরোধে দাদা গল্প শুরু করেন।
+The garden visits used to happen before sunrise.|False|স্কুল থেকে ফেরার পথে বিকেলে শিশুরা যেত।
+Where did the children in the tale play after school?|গল্পের শিশুরা স্কুলের পর কোথায় খেলত?|They played in the Giant’s garden.|তারা দৈত্যের বাগানে খেলত।
+The children used to ___ there every afternoon.|play|played|playing|অতীতের অভ্যাস বোঝাতে used to-এর পরে মূল verb হয়।
+
+66|B–D · A change of owner’s rules|The wall and the warning|পাখির গান শুনতে শিশুরা খেলা থামাত। সাত বছর বন্ধুর কাছে কাটিয়ে দৈত্য ফিরে আসে। তার কর্কশ কণ্ঠে শিশুরা পালায়। বাগানটি একাই ভোগ করতে সে উঁচু দেয়াল তোলে এবং অনুমতি ছাড়া ঢুকলে শাস্তির সতর্কতা দেয়।|কণ্ঠস্বর ও দেয়াল থেকে কী বোঝা যায় বলো। বাগান বর্ণনায় একটি শব্দ আর দৈত্যের আচরণ বোঝাতে একটি শব্দ বেছে নাও।
+gruff|গ্রাফ|কর্কশ|adjective|ɡrʌf|harsh|gentle|His gruff voice frightened them.|তার কর্কশ স্বরে তারা ভয় পেল।
+trespasser|ট্রেসপাসার|অনধিকার প্রবেশকারী|noun|ˈtrespəsə|intruder|—|A trespasser entered the field.|একজন অনুমতি ছাড়া মাঠে ঢুকল।
+selfish|সেলফিশ|স্বার্থপর|adjective|ˈselfɪʃ|self-centred|generous|It was selfish to keep everything.|সব নিজের কাছে রাখা স্বার্থপরতা ছিল।
+How long had the Giant stayed with his friend?|Seven years|Seven days|One month|Two winters|দূরদেশে বন্ধুর সঙ্গে সাত বছর কাটিয়েছিল।
+The children stopped their games to hear birds singing.|True|পাখির সুর তাদের মনোযোগ টানত।
+Which two actions show that the Giant wanted to exclude others?|কোন দুটি কাজে অন্যদের দূরে রাখার ইচ্ছা বোঝা যায়?|He built a high wall and put up a warning.|সে উঁচু দেয়াল তোলে ও সতর্কবার্তা টাঙায়।
+He ___ a wall around the garden.|built|build|building|build-এর অনিয়মিত অতীত রূপ built।

@@ -1,0 +1,18 @@
+Lesson 10 · The Selfish Giant (3)|শব্দ, গন্ধ ও দৃশ্যের সূত্র ধরে পরিবর্তন ব্যাখ্যা করো।|চোখ বন্ধ করেও ঋতু বদলের কী লক্ষণ বোঝা যায়?|বাগানের দুই অংশের পার্থক্য লিখে ছোট ছেলেটিকে কীভাবে সাহায্য করা যায় বলো।|Most trees are in bloom, but one tree is still covered with snow. Someone could help the boy reach its branches.
+68|A · A sound at the window|Music, scent and blossom|ঘুম ভাঙা অবস্থায় দৈত্য মধুর সুর শুনে ভেবেছিল রাজার সংগীতশিল্পীরা যাচ্ছেন। আসলে জানালার বাইরে ছোট পাখি গাইছিল। বাতাস থামে, সুগন্ধ আসে। দেয়ালের ছোট ফুটো দিয়ে শিশুরা ঢুকে গাছের ডালে বসেছে, ফুলও ফুটেছে।|সঙ্গীকে তিনটি সূত্র বলো। কোনটি কানে শোনা, কোনটি নাকে পাওয়া আর কোনটি চোখে দেখা তা আলাদা করতে বলো।
+awake|অ্যাওয়েইক|জেগে থাকা|adjective|əˈweɪk|not asleep|asleep|I was awake before dawn.|আমি ভোরের আগে জেগে ছিলাম।
+perfume|পারফিউম|সুগন্ধ|noun|ˈpɜːfjuːm|fragrance|stench|The perfume of flowers filled the room.|ফুলের সুগন্ধে ঘর ভরে গেল।
+sight|সাইট|চোখে দেখা দৃশ্য|noun|saɪt|view|—|The garden was a lovely sight.|বাগানটি সুন্দর দৃশ্য ছিল।
+What actually produced the music outside the Giant’s window?|A small bird|The king’s musicians|A passing train|A clock|প্রথম ধারণা ভুল ছিল। জানালার বাইরে পাখি গাইছিল।
+The children entered through a small opening in the wall.|True|শিশুরা দেয়ালের ফুটো দিয়ে ঢুকেছিল।
+What came through the open window after the wind stopped?|হাওয়া থামার পর খোলা জানালা দিয়ে কী এল?|A sweet fragrance came in.|একটি মিষ্টি সুবাস এল।
+A bird was ___ outside the window.|singing|sang|sing|অতীতে চলমান কাজ বোঝাতে was singing হয়।
+
+69|B–C · Match and explain|One corner remains cold|৬৮ পৃষ্ঠার শেষ অনুচ্ছেদে একটি কোণে তখনও শীত। ছোট ছেলেটি ডাল ছুঁতে পারছে না বলে কাঁদছে। বাকি বাগানে ফুল, পাখির কলতান ও শিশুদের উপস্থিতির সঙ্গে এই দৃশ্যের পার্থক্য খুঁজে দেখো।|সঙ্গী একটি শব্দের সংজ্ঞা পড়বে। তুমি awake, perfume, sight বা twitter থেকে সঠিকটি বলো। এরপর কোণের ঘটনাটি নিজের ভাষায় বলো।
+twitter|টুইটার|কিচিরমিচির করা|verb|ˈtwɪtə|chirp|—|The birds twitter at dawn.|পাখিরা ভোরে কিচিরমিচির করে।
+branch|ব্রাঞ্চ|গাছের শাখা|noun|brɑːntʃ|limb of a tree|—|The branch was too high.|ডালটি খুব উঁচুতে ছিল।
+reach|রিচ|নাগাল পাওয়া|verb|riːtʃ|touch by stretching|—|Can you reach the shelf?|তুমি কি তাকের নাগাল পাও?
+Which detail distinguishes the cold corner from the rest of the garden?|A crying boy below a snowy tree|Children on every branch there|A row of musicians|An open gate|সেই কোণে শিশুটি নিচে একা আর গাছে তুষার ছিল।
+The smallest boy was already sitting high in the tree.|False|সে ডালের নাগাল পাচ্ছিল না।
+Why could the child not get onto a branch?|শিশুটি ডালে উঠতে পারছিল না কেন?|He was too small to reach it.|সে এত ছোট ছিল যে ডালের নাগাল পায়নি।
+He was too small ___ the branch.|to reach|reached|reaches|too ও adjective-এর পরে to এবং মূল verb দিয়ে সীমাবদ্ধতা বোঝায়।

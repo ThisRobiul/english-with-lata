@@ -1,0 +1,9 @@
+Lesson 9 · The Selfish Giant (2)|বাইরের বসন্ত ও বাগানের শীতের বৈপরীত্য বোঝো।|বাগান বন্ধের পর শিশুরা কোথায় যেতে পারে?|শিশু ও দৈত্যের মধ্যে অনুমতি চাওয়ার একটি কল্পিত সংলাপ লেখো।|Child asks, “May we play here again?” The Giant replies, “Why do you miss this place?” The child explains, “The roads are too busy.”
+67|A–C · Prediction and contrast|Winter behind the wall|রাস্তায় ভিড়, আশপাশে আর বাগান নেই। শিশুরা দেয়ালের পাশে ঘুরে পুরোনো দিনের কথা বলে। দেশের অন্যত্র বসন্ত এলেও দৈত্যের বাগানে তুষার, বরফ ও উত্তরের হাওয়া রয়ে যায়। প্রাসাদের জানালা দিয়ে দেখে দৈত্য ভাবতে থাকে বসন্ত কেন দেরি করছে।|প্রশ্নের জায়গায় থেমে শিশুরা কী করতে পারে অনুমান করো। একজন বাইরের প্রকৃতি, অন্যজন বাগানের ভেতর বর্ণনা করো।
+castle|কাসল|প্রাসাদ বা দুর্গ|noun|ˈkɑːsəl|fortified residence|—|A castle stood near the garden.|বাগানের কাছে একটি দুর্গ ছিল।
+crowded|ক্রাউডিড|ভিড়পূর্ণ|adjective|ˈkraʊdɪd|packed|empty|The road was crowded.|রাস্তায় ভিড় ছিল।
+frost|ফ্রস্ট|পাতলা জমাট বরফ|noun|frɒst|ice crystals|—|There was frost on the grass.|ঘাসে পাতলা বরফ জমেছিল।
+What makes the roads unsuitable for the children’s games?|Heavy traffic and crowds|A field of flowers|New garden benches|Singing birds|রাস্তাগুলো ব্যস্ত ও ভিড়পূর্ণ ছিল।
+Summer reached the Giant’s garden in this part of the story.|False|এই পর্বে বসন্ত বা গ্রীষ্ম কোনোটি আসেনি।
+Where was the Giant sitting as he wondered about spring?|বসন্তের কথা ভাবতে ভাবতে দৈত্য কোথায় বসেছিল?|He sat by a window in his castle.|সে প্রাসাদের জানালার পাশে বসেছিল।
+There ___ no flowers in his garden then.|were|was|is|অতীত কাল এবং flowers বহুবচন বলে were হয়।
