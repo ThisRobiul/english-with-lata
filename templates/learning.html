@@ -1,6 +1,6 @@
 <!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>শেখার খাতা · English with Lota</title><link rel="icon" href="/stars-v33/lota-star.svg">
-<link rel="stylesheet" href="/stars-v33/lota.css"><link rel="stylesheet" href="/orbit-v4/orbit.css"><script src="/orbit-v4/orbit.js" defer></script></head>
+<link rel="stylesheet" href="/stars-v33/lota.css"><link rel="stylesheet" href="/orbit-v5/orbit.css"><script src="/orbit-v5/orbit.js" defer></script></head>
 <body class="orbit"><main>
 {% macro form(endpoint) %}<form action="{{url_for(endpoint)}}" method="post"><input type="hidden" name="csrf_token" value="{{csrf_token()}}">{% endmacro %}
 {% macro start() %}{{form('challenge')}}<button name="begin" value="yes" class="btn">চ্যালেঞ্জ শুরু →</button></form>{% endmacro %}
@@ -50,5 +50,14 @@
 {% elif page=='insights' %}<h1>শিক্ষকের প্রতিবেদন</h1><p>{{count}} শিক্ষার্থী · এই সপ্তাহে চ্যালেঞ্জে সক্রিয় {{active}} জন</p>
 {{form('insights')}}<label>সময় (১৫–৩০০ সেকেন্ড)<input type="number" name="seconds" value="{{cfg.seconds}}"></label><label>প্রথম সঠিক উত্তরে XP (১–২৫)<input type="number" name="points" value="{{cfg.points}}"></label><button>সংরক্ষণ</button></form>
 <form class="links" method="get"><select name="grade" aria-label="শ্রেণি"><option value="">সব শ্রেণি</option>{% for j in range(6,11) %}<option {{'selected' if request.args.get('grade')==j|string}}>{{j}}</option>{% endfor %}</select><select aria-label="ব্যাচ" name="batch"><option value="">সব ব্যাচ</option>{% for b in batches %}<option value="{{b.id}}" {{'selected' if request.args.get('batch')==b.id|string}}>{{b.title}}</option>{% endfor %}</select><button>দেখুন</button><button name="export" value="csv">CSV নিন</button></form>
+<section class="topics">
+<h2>এই সপ্তাহে কোন বিষয়ে চর্চা দরকার?</h2>
+<p>নির্বাচিত শিক্ষার্থীদের চ্যালেঞ্জের ফল। একই বিষয়ে অন্তত দুবার ভুল হলে পুনরায় চর্চার তালিকায় ধরা হয়েছে।</p>
+{% for topic,total,correct,wrong,repeat in breakdown %}
+<article><b lang="en">{{topic}}</b><progress aria-label="{{topic}} সঠিক উত্তর" max="{{total}}" value="{{correct}}"></progress>
+<span>সঠিক {{correct}}/{{total}} · ভুল {{wrong}} · আবার চর্চা দরকার {{repeat}} জনের</span></article>
+{% else %}<p>এই নির্বাচনে এখনো কোনো উত্তর জমা হয়নি।</p>{% endfor %}
+<div class="links"><a href="{{url_for('insights',grade=request.args.get('grade',''),batch=request.args.get('batch',''),uid=request.args.get('uid',''),export='topics')}}">বিষয়ভিত্তিক CSV</a><button type="button" id="printInsights">রিপোর্ট প্রিন্ট</button></div>
+</section><h2>শিক্ষার্থীভিত্তিক ফল</h2>
 {% for s,b,n,k,review in entries %}<article>{{s.alias}} · {{b.title}} · সঠিক {{k}}/{{n}} <a href="?uid={{s.uid}}&amp;export=csv">ব্যক্তিগত রিপোর্ট</a>{% if review %}<p>একাধিক ভুল · {{review}}</p>{% endif %} {{form('insights')}}<input type="hidden" name="uid" value="{{s.uid}}"><label><input type="checkbox" name="allow" value="yes" {{'checked' if s.approved}}> অভিভাবকের সম্মতি নিশ্চিত করে ছদ্মনামে র‍্যাঙ্কিং দেখানোর অনুমতি দিন</label><button>সংরক্ষণ</button></form></article>{% endfor %}
 {% endif %}</main></body></html>

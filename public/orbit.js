@@ -9,3 +9,4 @@ if(timeNode){
  },200)
 }
 window.addEventListener('pageshow',e=>{if(e.persisted)location.replace('/classroom/')})
+document.getElementById('printInsights')?.addEventListener('click',()=>window.print())

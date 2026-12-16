@@ -1,4 +1,4 @@
-const cacheId='lota-learning-orbit-4'
+const cacheId='lota-learning-orbit-5'
 const root=self.registration.scope
 const safe=['offline.html','lota-star.svg','wings.svg','still.svg','lota.css','app192.png','app512.png','mask512.png'].map(n=>new URL(n,root).href)
 self.addEventListener('install',e=>e.waitUntil((async()=>{

@@ -26,3 +26,7 @@ body.orbit{background:#f4f8fc;padding:0;color:#18344a;font:16px/1.6 "Segoe UI",s
 .orbit .option:hover,.orbit .option:focus-visible{background:#dcfaf4;border-color:#158276}
 .orbit #time{font-size:26px;color:#006d60}
 @media(max-width:720px){.orbit .gate,.orbit .pairing{grid-template-columns:1fr}.orbit .stats{grid-template-columns:1fr 1fr;gap:10px}.orbit .gate aside{display:none}.orbit .cover img{width:29%}.orbit .cover h1{font-size:21px}.orbit .cover{gap:4px}.orbit nav,.orbit .links{gap:9px;font-size:14px}.orbit .links a:not(.btn){padding:8px}.orbit .stats div{padding:12px}.orbit label{font-size:15px}}
+.orbit .topics{background:#e2f4ef;padding:clamp(12px,2vw,24px);border-radius:20px;margin:20px 0}
+.orbit .topics progress{display:block;width:100%;height:13px;accent-color:#007565;margin:9px 0}
+.orbit .topics article{break-inside:avoid}
+@media print{body.orbit{background:white;color:black}.orbit main{width:100%;padding:0}.orbit nav,.orbit .links,.orbit form,.orbit article a,.orbit button{display:none!important}.orbit article{break-inside:avoid;box-shadow:none}.orbit .topics{padding:0;background:transparent}}

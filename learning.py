@@ -1,7 +1,7 @@
 """Student portal. Personal practice scores never drive awards."""
 import hashlib, hmac, secrets, re, json
 from datetime import datetime, timedelta, timezone
-from collections import Counter, defaultdict
+from collections import Counter
 from flask import Response
 import io, csv
 from flask import abort, request, g, session, redirect, url_for, render_template, flash
@@ -412,7 +412,6 @@ def insights():
         db.session.commit()
         return redirect(url_for('insights'),303)
     week=periods(now())['week'][0]
-    active=db.session.query(db.func.count(db.distinct(Round.uid))).filter(Round.closed>=week,Round.chosen>=0).scalar()
     members=db.session.query(Learner,Batch).join(User,User.id==Learner.uid).join(Batch,Batch.id==User.batch).filter(User.role=='student')
     for name,column in [('grade',Batch.grade),('batch',Batch.id),('uid',Learner.uid)]:
         if request.args.get(name):
@@ -420,18 +419,19 @@ def insights():
             if not value or value>2147483647:
                 abort(400)
             members=members.filter(column==value)
-    stats=defaultdict(Counter)
-    for uid,key,ok,n in db.session.query(Round.uid,Round.key,Round.correct,db.func.count()).join(User,User.id==Round.uid).filter(
-            User.batch.isnot(None),Round.closed>=week,Round.chosen>=0).group_by(Round.uid,Round.key,Round.correct):
-        stats[uid]['tries']+=n
-        stats[uid]['right']+=n if ok else 0
-        if not ok and key in BANK:
-            stats[uid][BANK[key][0]]+=n
-    entries=[]
-    for p,b in members.order_by(Batch.id,Learner.alias):
-        q=stats[p.uid]
-        review=', '.join(k for k in q if k not in ('right','tries') and q[k]>=2)
-        entries.append((p,b,q['tries'],q['right'],review))
+    from weekly_report import summarize
+    cohort = members.with_entities(Learner.uid)
+    answers = db.session.query(Round.uid, Round.key, Round.correct, db.func.count()).filter(
+        Round.uid.in_(cohort), Round.closed >= week, Round.chosen >= 0
+    ).group_by(Round.uid, Round.key, Round.correct)
+    entries, active, breakdown = summarize(members.order_by(Batch.id, Learner.alias), answers, BANK)
+    if request.args.get('export') == 'topics':
+        out = io.StringIO()
+        writer = csv.writer(out)
+        writer.writerow(['Topic','Attempts','Correct','Incorrect','Students with 2+ mistakes'])
+        writer.writerows(breakdown)
+        return Response(out.getvalue(), mimetype='text/csv', headers={
+            'Content-Disposition': 'attachment; filename=weekly-topics.csv', 'Cache-Control':'private, no-store'})
     if request.args.get('export')=='csv':
         out=io.StringIO()
         writer=csv.writer(out)
@@ -439,7 +439,7 @@ def insights():
         for p,b,n,k,review in entries:
             writer.writerow([p.alias,b.grade,b.id,n,k,review])
         return Response(out.getvalue(),mimetype='text/csv',headers={'Content-Disposition':'attachment; filename=weekly-practice.csv'})
-    return portal('insights',entries=entries,active=active,count=User.query.filter_by(role='student').count(),cfg=config(),batches=Batch.query.all())
+    return portal('insights',entries=entries,active=active,count=len(entries),breakdown=breakdown,cfg=config(),batches=Batch.query.all())
 
 @app.get('/progress')
 def practice_progress():

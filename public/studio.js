@@ -67,7 +67,7 @@ function additional(r){
  const g=r.guide
  const group=lessonGroup(r)
  const options=shuffle(r.words.map(w=>w[2]))
- return '<section class="afterReading"><h2>শব্দ ও অর্থ মেলাও</h2>'+r.words.map(w=>'<label>'+w[0]+'<select class="pair"><option value="">অর্থ বাছো</option>'+options.map(m=>'<option>'+m+'</option>').join('')+'</select></label>').join('')+button('মিলিয়ে দেখি','match',r.id)+'<output aria-live="polite"></output>'+(g?'<h3>তথ্য সাজাই</h3>'+g[2]+'<details><summary>উত্তর মিলিয়ে দেখি</summary>'+g[3]+'</details>':'')+'<details><summary>নিজের নোট · এই যন্ত্রে</summary><label>ব্যক্তিগত তথ্য লিখবে না<textarea id="journal">'+esc(state.notes?.[r.id]||'')+'</textarea></label><output id="wc"></output>'+button('নোট রাখুন','note',r.id)+'</details><h2>পাঠের মূল্যায়ন</h2><p>সব অংশ থেকে '+bn(group.reduce((n,x)=>n+(x.guide?3:2),0))+'টি প্রশ্ন।</p><div class="tools">'+button('মূল্যায়ন শুরু','finalLesson',r.id,'btn')+button('ওয়ার্কশিট','sheet',r.id)+button('উত্তরপত্র','keys',r.id)+'</div></section>'
+ return '<section class="afterReading"><h2>শব্দ ও অর্থ মেলাও</h2>'+r.words.map(w=>'<label>'+w[0]+'<select class="pair"><option value="">অর্থ বাছো</option>'+options.map(m=>'<option>'+m+'</option>').join('')+'</select></label>').join('')+button('মিলিয়ে দেখি','match',r.id)+'<output aria-live="polite"></output>'+(g?'<h3>তথ্য সাজাই</h3>'+g[2]+'<details><summary>উত্তর মিলিয়ে দেখি</summary>'+g[3]+'</details>':'')+'<details><summary>নিজের নোট · এই যন্ত্রে</summary><label>ব্যক্তিগত তথ্য লিখবে না<textarea id="journal">'+esc(state.notes?.[r.id]||'')+'</textarea></label><output id="wc"></output>'+button('নোট রাখুন','note',r.id)+'</details><h2>পাঠের মূল্যায়ন</h2><p>সব অংশ থেকে '+bn(group.reduce((n,x)=>n+(x.guide?3:2),0))+'টি প্রশ্ন।</p><div class="tools">'+button('মূল্যায়ন শুরু','finalLesson',r.id,'btn')+button('শব্দ কুইজ · '+bn(group.reduce((n,x)=>n+x.words.length,0)),'wordLesson',r.id)+button('ওয়ার্কশিট','sheet',r.id)+button('উত্তরপত্র','keys',r.id)+'</div></section>'
 }
 function chapterNav(r){
  const all=applicable('Reading'), i=all.indexOf(r)
@@ -148,8 +148,17 @@ main.addEventListener('click',ev=>{
  }
  if(act==='finalLesson'){
  const q=lessonGroup(r).flatMap(t=>t.q.slice(0,t.guide?3:2).map(([stem,...rest])=>[t.title+' · '+stem,...rest]))
- start(r.topic,shuffle(q))
- run.sourceId=r.b+'-final-'+r.u
+ start((r.lesson||r.topic)+' · '+r.u+' · মূল্যায়ন',shuffle(q))
+ run.sourceId=lessonGroup(r)[0].id+'-final'
+ }
+ if(act==='wordLesson'){
+ const group=lessonGroup(r)
+ const q=group.flatMap(t=>t.words.map(([term,pron,meaning,pos,example])=>[
+  term+' · '+example,t.words.map(w=>w[2]),meaning,term+' ('+pos+') · '+pron+' · '+meaning
+ ]))
+ if(!q.length)return
+ start((r.lesson||r.topic)+' · '+r.u+' · শব্দ কুইজ',shuffle(q))
+ run.sourceId=group[0].id+'-words'
  }
  if(act==='take'){start(r.title,r.q);run.sourceId=v}
  if(act==='note'){state.notes??={};state.notes[v]=$('#journal').value;try{localStorage.ewl=JSON.stringify(state);b.textContent='সংরক্ষিত ✓'}catch{b.textContent='সংরক্ষণ হয়নি'}}

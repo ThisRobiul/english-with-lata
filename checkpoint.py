@@ -68,6 +68,7 @@ def snapshot():
                 root / "requirements.txt",
                 root / "scorebook.py",
                 root / "learning.py",
+                root / "weekly_report.py",
                 root / "templates/learning.html",
                 root / "templates/student.html",
                 root / "templates/class.html",

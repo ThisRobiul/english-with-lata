@@ -63,6 +63,12 @@ send(a,'/profile','/dashboard',grade=7,goal=4,avatar='Robin',listed='yes')
 assert 'Reader-' not in a.get('/leaderboard').text
 send(t,'/login',name='Owner',password=pw)
 assert t.get('/insights').status_code==200
+assert len(t.get('/insights?grade=6&export=topics').text.splitlines())==1
+topics=t.get('/insights?grade=7&export=topics')
+assert topics.status_code==200 and len(topics.text.splitlines())>1 and 'Reader-' not in topics.text
+assert a.get('/insights?export=topics').status_code==403
+assert '0 শিক্ষার্থী' in t.get('/insights?grade=6').text
+assert '1 শিক্ষার্থী' in t.get('/insights?grade=7').text
 assert 'Reader-' in t.get('/insights?grade=7&export=csv').text
 assert 'Reader-' not in t.get('/insights?grade=6&export=csv').text
 assert a.get('/insights?export=csv').status_code==403

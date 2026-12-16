@@ -140,3 +140,6 @@ body.private .studentPage{width:min(92%,680px);margin:auto;padding:24px 0}
 @media(prefers-reduced-motion:no-preference){.happy{animation:hop .55s ease-in-out 2;animation-iteration-count:2}.kind{animation:nod .7s ease-in-out}.noMotion *{animation:none!important;transition:none!important}}
 @keyframes hop{45%{transform:translateY(-9px) rotate(-8deg)}75%{transform:rotate(6deg)}}
 @keyframes nod{40%{transform:rotate(10deg)}}
+.plan5{display:grid;grid-template-columns:minmax(0,1fr) 34%;background:#e1f5ee;color:#123d42;border-radius:22px;padding:clamp(16px,3vw,30px);align-items:center;gap:10px;margin-bottom:20px;overflow-wrap:anywhere}
+.plan5 img{width:100%}.plan5 h2{margin:6px 0 14px}.plan5 p{margin:10px 0}.plan5 label{display:block;font-size:14px;margin-top:14px}.plan5 progress{display:block;width:100%;height:12px;accent-color:#046b59}.plan5 a:not(.btn){color:#075d59;text-decoration:underline}.plan5 .btn{max-width:100%;white-space:normal}
+@media(max-width:600px){.plan5{display:block;position:relative}.plan5 img{position:absolute;right:8px;top:4px;width:74px}.plan5 h2{font-size:21px;margin-top:15px}}
