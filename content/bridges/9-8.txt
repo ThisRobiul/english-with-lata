@@ -1,0 +1,27 @@
+103-105 The Shat Gambuj Mosque
+Bagerhat preserves a historic *mosque.|বাগেরহাটে ঐতিহাসিক মসজিদ আছে।|মস্ক|মসজিদ|noun
+Builders used *brick.|নির্মাতারা ইট ব্যবহার করেন।|ব্রিক|ইট|noun
+Rows of pillars support the *roof.|সারি সারি স্তম্ভ ছাদ ধরে রাখে।|রুফ|ছাদ|noun
+What supports the roof?|Pillars|Windows|Gates|Tiles|উত্তরের সূত্রটি পাঠে দাগ দাও।|3
+স্থানটি পরিচয় করাও।|The Shat Gambuj Mosque stands in Bagerhat.
+
+105-108 The Somapura Mahavihara
+Paharpur contains the *ruins of a monastery.|পাহাড়পুরে বিহারের ধ্বংসাবশেষ আছে।|রুইনস|ধ্বংসাবশেষ|noun
+Rooms surround a central *courtyard.|কক্ষগুলো মধ্যের উঠান ঘিরে আছে।|কোর্টইয়ার্ড|উঠান|noun
+The remains offer clues about earlier *learning.|নিদর্শনে অতীতের শিক্ষার সূত্র মেলে।|লার্নিং|শিক্ষা|noun
+What is surrounded by rooms?|A courtyard|A harbour|A lake|A tower|উত্তরের সূত্রটি পাঠে দাগ দাও।|2
+স্থান ও স্থাপনা জোড়া দাও।|Paharpur is home to an ancient monastery.
+
+108-111 The Statue of Liberty
+A tall *statue overlooks the harbour.|উঁচু মূর্তি বন্দরমুখী।|স্ট্যাচু|মূর্তি|noun
+It holds a *torch.|হাতে মশাল আছে।|টর্চ|মশাল|noun
+The monument represents *liberty.|স্মারকটি স্বাধীনতার প্রতীক।|লিবার্টি|স্বাধীনতা|noun
+What does the monument symbolise?|Freedom|Wealth|Speed|Distance|উত্তরের সূত্রটি পাঠে দাগ দাও।|3
+দৃশ্যমান বৈশিষ্ট্যটি লেখো।|The statue holds a torch.
+
+111-112 Lake Baikal
+Baikal is a freshwater *lake.|বৈকাল মিঠাপানির হ্রদ।|লেইক|হ্রদ|noun
+Its remarkable *depth attracts attention.|এর অসাধারণ গভীরতা নজর কাড়ে।|ডেপথ|গভীরতা|noun
+Many species depend on this *habitat.|বহু প্রজাতি এই আবাসস্থলের ওপর নির্ভরশীল।|হ্যাবিট্যাট|আবাসস্থল|noun
+What feature attracts attention?|Depth|Salt content|Buildings|Bridges|উত্তরের সূত্রটি পাঠে দাগ দাও।|2
+প্রাকৃতিক ও নির্মিত ঐতিহ্য তুলনা করো।|Baikal is natural while the statue is human-made.
