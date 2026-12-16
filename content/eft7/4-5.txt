@@ -1,0 +1,18 @@
+Lesson 5 · Fixed Price Shop|দরদাম আর নির্ধারিত মূল্যে কেনার পার্থক্য সংলাপে দেখাও।|একই দামে সবাই জিনিস কিনলে কী সুবিধা হতে পারে?|ইংরেজিতে দাম জিজ্ঞাসা করে নির্ধারিত মূল্যে কেনার সংক্ষিপ্ত সংলাপ বলো।|Buyer asks, “How much is this pen?” Seller replies, “It is ten taka. The price is fixed.” Buyer says, “I’ll take it.”
+36|A–B · Read the shelves|More than school supplies|ছবিতে তাকের জিনিসপত্র দেখো। শাহানা হুদার বর্ণনায় লেখার ও আঁকার উপকরণের সঙ্গে খাবার, পানি ও পোশাকের কথাও আছে। ক্রেতাকে দরদাম করতে হয় না। হৃদয়ের প্রশ্ন থেকে দরদামের অর্থ বোঝানোর পালা শুরু হয়।|ছবিতে নিশ্চিত দেখা যায় এমন দুটি জিনিস বলো। শুধু কথোপকথন থেকে জানা একটি পণ্যের নাম আলাদা করে লেখো। সঙ্গী নাম বললে সেটি খাবার নাকি লেখার সরঞ্জাম জানাও।
+stationery|স্টেইশনারি|লেখার সরঞ্জাম|uncountable noun|ˈsteɪʃənəri|writing materials|—|We buy stationery for our art class.|আমরা চারুকলার ক্লাসের জন্য লেখার সরঞ্জাম কিনি।
+uniform|ইউনিফর্ম|নির্দিষ্ট পোশাক|noun|ˈjuːnɪfɔːm|standard outfit|—|My school uniform is blue.|আমার স্কুলের নির্দিষ্ট পোশাক নীল।
+bargain|বার্গিন|দরদাম করা|verb|ˈbɑːɡɪn|haggle|—|They bargain over the price of a shirt.|তারা একটি জামার দাম নিয়ে দরদাম করে।
+Which pair includes one writing item and one food mentioned by Shahana?|A pencil and a banana|Two notebooks|A bun and a biscuit|A shirt and a dress|পেনসিল লেখার জিনিস আর কলা খাবার।
+Hridoy asks what bargaining means.|True|শাহানা সুবিধা বলার পর হৃদয় শব্দটির ব্যাখ্যা চায়।
+Which clothes for school can students buy here?|শিক্ষার্থীরা এখানে স্কুলের কোন পোশাক কিনতে পারে?|They can buy their school uniform.|তারা স্কুলের ইউনিফর্ম কিনতে পারে।
+We need some ___ to write letters.|stationery|stationary|station|লেখার সরঞ্জাম stationery। একই রকম শোনালেও stationary মানে স্থির।
+
+37|B · Negotiating and agreeing|From 300 to 250 taka|সাধারণ বাজারের উদাহরণে বিক্রেতা ৩০০ টাকা চান। ক্রেতা ২০০ বা তারও কম প্রস্তাব করেন, পরে ২২৫ বলেন। শেষ পর্যন্ত দুজন ২৫০ টাকায় রাজি হতে পারেন। এগুলো উদাহরণের দাম। সাজিয়ার প্রশ্নের উত্তরে শিক্ষক জানান, নির্ধারিত মূল্যের দোকানে এমন দরদাম লাগে না।|দুজন পালা করে দাম বলো। তোমার সঙ্গী যে দাম চাইল, তুমি যে দাম প্রস্তাব করলে ও দুজনে যে দামে রাজি হলে, তিনটি আলাদা করে লেখো।
+offer|অফার|দাম প্রস্তাব করা|verb|ˈɒfə|propose|—|I can offer eighty taka for the bag.|ব্যাগটির জন্য আমি আশি টাকা প্রস্তাব করতে পারি।
+agree on|অ্যাগ্রি অন|এক বিষয়ে একমত হওয়া|verb phrase|əˈɡriː ɒn|settle on|disagree on|We agree on a fair price.|আমরা ন্যায্য দামে একমত হই।
+loss|লস|লোকসান|noun|lɒs|financial disadvantage|profit|Selling below cost can cause a loss.|খরচের চেয়ে কমে বিক্রি করলে লোকসান হতে পারে।
+What is the possible final price in the shirt example?|250 taka|225 taka|200 taka|300 taka|২৫০ টাকা দুজনের কাছে গ্রহণযোগ্য সম্ভাব্য দাম।
+The seller immediately accepts the offer of 200 taka.|False|বিক্রেতা ওই দামে বিক্রি করতে অস্বীকার করেন।
+What is different about buying at a fixed price?|নির্ধারিত দামে কেনার পার্থক্য কী?|The buyer need not negotiate the price.|ক্রেতাকে দরদাম করতে হয় না।
+They agreed ___ a price of 250 taka.|on|from|into|যে বিষয়ে একমত হওয়া হয় তার আগে agree on ব্যবহৃত হয়।

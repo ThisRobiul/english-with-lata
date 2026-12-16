@@ -1,0 +1,18 @@
+Lesson 4 · Whose Child is This?|কবিতায় বক্তা ও উত্তরদাতার পার্থক্য এবং Mine থেকে Ours হওয়ার কারণ বোঝো।|তোমার বাড়ি ও বিদ্যালয়ে একই ভালো অভ্যাস কে কে শেখান?|বাড়ি ও বিদ্যালয়ের দুটি কাজকে যুক্ত করে দুটি বাক্য লেখো।|A parent helps a child get ready. A teacher guides the child at school, and both show care.
+34|A · Read aloud|A question at playtime|নাম না জানা কবির কবিতায় একজন কথক খেলায় ব্যস্ত শিশুকে দেখে প্রশ্ন করেন। অভিভাবকের হাসিমাখা উত্তরে শিশুকে গোসল করানো, চুল আঁচড়ানো, পোশাকের পরামর্শ ও ভালো অভ্যাস শেখানোর কথা আসে। প্রশ্নটি আবার উঠলে শিক্ষকও মমতা নিয়ে সাড়া দেন।|বইতে প্রশ্নের জায়গায় একটু থামো। একজন কথকের অংশ আর অন্যজন অভিভাবকের অংশ পড়ে শোনাও। কোন কাজটি শরীরের যত্ন আর কোনটি আচরণের শিক্ষা তা বলো।
+tender|টেন্ডার|স্নেহময়|adjective|ˈtendə|gentle|harsh|The child noticed a tender smile.|শিশুটি একটি স্নেহময় হাসি লক্ষ করল।
+bathe|বেইদ্|গোসল করানো|verb|beɪð|wash|—|They bathe the baby before lunch.|তারা দুপুরের খাবারের আগে শিশুকে গোসল করায়।
+comb|কোম|আঁচড়ানো|verb|kəʊm|tidy with a comb|—|I comb my hair before school.|স্কুলে যাওয়ার আগে আমি চুল আঁচড়াই।
+Who replies first when the speaker sees a child playing?|The parent|The teacher alone|The child|A friend|শুরুতে শিশুর অভিভাবক উত্তর দেন।
+The first reply describes only what happens in a classroom.|False|চুল আঁচড়ানো ও পোশাকের পরামর্শ বাড়িতে যত্নের উদাহরণ।
+What was the child doing when the speaker first asked the question?|প্রথম প্রশ্নের সময় শিশুটি কী করছিল?|The child was playing.|শিশুটি খেলছিল।
+___ child is playing near the door?|Whose|Who’s|Whom|মালিকানা বা সম্পর্ক জানতে noun-এর আগে whose হয়। Who’s মানে who is বা who has।
+
+35|A–D · Silent reading and comparison|Two hands, one responsibility|শিক্ষক শিশুকে নম্রতা, দয়া ও নিয়ম মেনে চলা শেখান। কথক মোট তিনবার প্রশ্ন করেন। শেষে অভিভাবক ও শিক্ষক শিশুটির হাত ধরে একসঙ্গে উত্তর দেন। Mine একজনের দায়িত্ব প্রকাশ করে, Ours দুজনের ভাগ করে নেওয়া ভালোবাসা ও শিক্ষার দায়িত্ব বোঝায়।|তিন কলামে বাড়ি, বিদ্যালয় ও উভয়ের কাজ লেখো। শেষ দৃশ্যের কোন অঙ্গভঙ্গি যৌথ দায়িত্ব বোঝায় তা সঙ্গীকে বলো। সঙ্গীর উত্তর শুনে একটি নতুন কাজ যোগ করো।
+train|ট্রেইন|প্রশিক্ষণ দেওয়া|verb|treɪn|teach|—|Coaches train children to work together.|প্রশিক্ষকেরা শিশুদের একসঙ্গে কাজ করতে শেখান।
+gentle|জেন্টল|কোমল স্বভাবের|adjective|ˈdʒentəl|kind|rough|Be gentle with younger children.|ছোটদের সঙ্গে কোমল আচরণ করো।
+ours|আওয়াজ়|আমাদেরটি|possessive pronoun|ˈaʊəz|belonging to us|—|The task is ours.|কাজটি আমাদের।
+How many times does the speaker ask about the child?|Three times|Only once|Twice|Four times|প্রথমে অভিভাবক, পরে শিক্ষক, শেষে দুজনই উত্তর দেন।
+Both adults take the child’s hands at the end.|True|শেষ দৃশ্যের কাজটি যৌথ দায়িত্ব প্রকাশ করে।
+Why does the last answer change to ours?|শেষ উত্তরে ours কেন আসে?|Both adults accept responsibility for teaching and caring for the child.|শিশুর শিক্ষা ও যত্নের দায়িত্ব দুজনই নেন।
+The books are ___, so we share them.|ours|our|us|এখানে আর noun নেই বলে স্বতন্ত্র possessive pronoun ours বসে। our-এর পরে noun লাগে।

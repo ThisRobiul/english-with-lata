@@ -1,0 +1,18 @@
+Lesson 6 · Morality Shop|দোকানদারবিহীন দোকানের নিয়ম বুঝে সততার পক্ষে যুক্তি দাও।|দোকানে টাকা নেওয়ার লোক না থাকলে কীভাবে দাম দেবে?|তোমার প্রতিষ্ঠানে সততার দোকান চালাতে দুটি নিয়ম প্রস্তাব করো।|Get permission before opening the shop. Label every item and check the cash box with a teacher.
+37|A · Read the conversation|Paying without a cashier|শাহানার প্রস্তাবিত দোকানে দোকানদার নেই। পণ্যের গায়ে ছোট কাগজে দাম লেখা থাকবে। ক্রেতা জিনিস বেছে দাম দেখে বাক্সে টাকা রাখবে। শীলা দাম না দেওয়ার আশঙ্কা জানায়। রাতুলের প্রশ্নের উত্তরে শিক্ষক বিবেকের ধারণা বোঝান।|তিন ধাপের নির্দেশ সঙ্গীকে বলো। একটি ধাপ বাদ দিয়ে আবার বলো। সঙ্গী শুনে বাদ যাওয়া ধাপটি শনাক্ত করুক।
+price tag|প্রাইস ট্যাগ|দাম লেখা চিরকুট|noun|ˈpraɪs tæɡ|price label|—|Read the price tag before paying.|টাকা দেওয়ার আগে দাম লেখা চিরকুটটি পড়ো।
+pick|পিক|বেছে নেওয়া|verb|pɪk|choose|—|Please pick one notebook.|একটি খাতা বেছে নাও।
+conscience|কনশান্স|বিবেক|noun|ˈkɒnʃəns|moral sense|—|My conscience tells me to return the money.|আমার বিবেক আমাকে টাকাটা ফেরত দিতে বলে।
+Where does a customer leave the payment in Shahana’s shop?|In the box provided|On the road|With the next customer|In the school office|ঘরে রাখা নির্দিষ্ট বাক্সেই টাকা দিতে হয়।
+Sheela is sure that every shopper will pay.|False|শীলা বরং দাম না দিয়ে চলে যাওয়ার আশঙ্কা প্রকাশ করে।
+How can a buyer tell how much to pay?|ক্রেতা কীভাবে দাম জানতে পারে?|A label attached to the item shows its price.|পণ্যের সঙ্গে লাগানো চিরকুটে দাম থাকে।
+The price of each item ___ on a tag.|is written|are written|write|মূল subject একবচন price এবং দাম লেখা হয় বলে passive গঠন is written হয়।
+
+38|A–D · Decisions and discussion|The hundred-taka note|শিক্ষকের ব্যাখ্যায় অন্যায় করলে বিবেকের দংশনে শান্তি নষ্ট হতে পারে। অনুশীলনে মাঠে পড়ে থাকা একশ টাকার কথা কল্পনা করতে বলা হয়েছে। দায়িত্বপ্রাপ্ত ব্যক্তির কাছে দিলে মালিক খুঁজে পাওয়ার সুযোগ থাকে। এটি যুক্তিসহ একটি প্রস্তাবিত উত্তর। শেষে দোকানের অনুমতি, পণ্য, তহবিল ও চুরি ঠেকানো নিয়ে আলোচনা করতে হবে।|একজন দোকানের সুবিধা, অন্যজন ঝুঁকি বলো। পরস্পরের যুক্তি শুনে একটি সমাধান লেখো। পাওয়া টাকার মালিক যাচাই করতে কোন প্রশ্ন করবে?
+confused|কনফিউজড|বিভ্রান্ত|adjective|kənˈfjuːzd|puzzled|certain|The new rule left us confused.|নতুন নিয়মটি আমাদের বিভ্রান্ত করেছিল।
+prick|প্রিক|খোঁচা দেওয়া|verb|prɪk|sting|—|A lie can prick your conscience.|মিথ্যা বললে বিবেক দংশন করতে পারে।
+permission|পারমিশন|অনুমতি|noun|pəˈmɪʃən|consent|refusal|Ask for permission to open the shop.|দোকান খোলার অনুমতি চাও।
+What is the amount found in the imagined situation?|100 taka|10 taka|50 taka|500 taka|C অংশে একশ টাকার নোট কল্পনা করতে বলা হয়েছে।
+The group task includes thinking about funds for the shop.|True|D অংশে অর্থের উৎসও আলোচ্য বিষয়।
+Why might someone lose peace of mind after stealing?|চুরির পর মানসিক শান্তি নষ্ট হতে পারে কেন?|Their conscience may trouble them for doing wrong.|অন্যায় করার জন্য বিবেক দংশন করতে পারে।
+If I find lost money, I ___ it to the superintendent.|will hand|handed|handing|সম্ভাব্য ভবিষ্যৎ বোঝাতে if অংশে present simple, ফলাফলে will ও মূল verb বসে।
