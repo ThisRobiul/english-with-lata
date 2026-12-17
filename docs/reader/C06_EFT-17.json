@@ -1,0 +1,24 @@
+{
+  "book": "C06_EFT",
+  "unit": 17,
+  "distribution": "english.shebayan.com",
+  "sha256": "37461761fdfe729f497d65bef079e3cff6b3ae29787ce30b80de0468a82d831c",
+  "review": "pending",
+  "pages": [
+    {
+      "printed": 53,
+      "pdf": 58,
+      "pairs": 31
+    },
+    {
+      "printed": 54,
+      "pdf": 59,
+      "pairs": 9
+    },
+    {
+      "printed": 55,
+      "pdf": 60,
+      "pairs": 8
+    }
+  ]
+}
