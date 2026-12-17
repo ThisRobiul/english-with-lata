@@ -255,6 +255,7 @@ function bookShelf(g,id,requested,bilingual){
    if(token!==speech||signal.aborted)return
    if(!word){
     idx=j
+    tell('কণ্ঠপাঠ · '+bn(j+1)+' / '+bn(rows.length))
     const line=q('line'+j)
     leaves.querySelector('.speaking')?.classList.remove('speaking')
     line?.classList.add('speaking')
@@ -273,7 +274,7 @@ function bookShelf(g,id,requested,bilingual){
     if(whole&&j+1<rows.length)return play(j+1,lang==='bn')
     if(whole&&q('loop').checked)return play(0,lang==='bn')
     if(whole&&q('auto').checked&&pdf<total)return open(pdf+1,true)
-    halt()
+    halt();tell(word?'উচ্চারণ শেষ।':whole?'পাতার কণ্ঠপাঠ শেষ।':'বাক্য শেষ।')
    }
    synth.speak(u)
   }
@@ -328,6 +329,13 @@ function bookShelf(g,id,requested,bilingual){
    const old=leaves.querySelector(delta>0?'figure:last-child':'figure:first-child')||leaves
    old.animate([{transform:'rotateY(0)'},{transform:'rotateY('+(-Math.sign(delta)*86)+'deg)',opacity:.3}],{duration:230,easing:'ease-in',transformOrigin:'center'})
   }
+  if(delta){
+   rows=[];leaves.inert=true
+   if(leaves.getAnimations)await Promise.allSettled(leaves.getAnimations({subtree:true}).map(a=>a.finished))
+   if(v!==version)return
+   leaves.replaceChildren()
+  }
+  leaves.inert=false
   pdf=n;idx=0;rows=[];write('last',pdf)
   const p=printed(),unit=coverage[p]
   q('where').textContent=label(pdf)+' · PDF '+bn(pdf)+' / '+bn(total)
@@ -340,17 +348,16 @@ function bookShelf(g,id,requested,bilingual){
   q('thumbs').innerHTML=Array.from({length:Math.min(7,total)},(_,j)=>Math.min(total-6,Math.max(1,n-3))+j).map(x=>'<button data-do="to:'+x+'"><img alt="" loading="lazy" src="'+image(x,true)+'">'+label(x)+'</button>').join('')
   stats();tell(unit!=null?'পাঠ লোড হচ্ছে…':'অনুবাদ ও কণ্ঠপাঠ প্রস্তুত হয়নি।')
   q('quiz').replaceChildren();q('links').replaceChildren()
-  if(mode==='scan'&&!delta)draw()
+  if(mode==='scan')draw()
   const ready=unit!=null?chunk(unit):Promise.resolve({})
   let loaded
   try{loaded=await ready}catch{loaded=null}
   if(v!==version)return
-  if(delta&&!q('still').checked&&leaves.getAnimations)await Promise.allSettled(leaves.getAnimations({subtree:true}).map(a=>a.finished))
-  if(v!==version)return
+  
   rows=loaded?.[p]||[]
   if(rows.length)tell('শিক্ষক যাচাই বাকি · শব্দে চাপ দিলে অর্থ দেখাবে।')
   else if(unit!=null){tell('পাঠ পাওয়া যায়নি। ');q('msg').insertAdjacentHTML('beforeend',btn('retry','আবার চেষ্টা'))}
-  if(mode!=='scan'||delta||!leaves.querySelector('img'))draw();view.scrollTo(0,0);quiz()
+  if(mode!=='scan'||!leaves.querySelector('img'))draw();view.scrollTo(0,0);quiz()
   if(play)speak(0)
  }
  function dictionary(word){
@@ -419,7 +426,7 @@ function bookShelf(g,id,requested,bilingual){
    case 'retry':return open(pdf)
    case 'play':return speak(0)
    case 'line':return speak(i,false)
-   case 'stop':return halt()
+   case 'stop':halt();return tell('কণ্ঠপাঠ থামানো হয়েছে।')
    case 'pause':if(utter){const s=window.speechSynthesis;if(s.paused){s.resume();e.target.textContent='বিরতি'}else{s.pause();e.target.textContent='চালাই'}}return
    case 'back':return speak(Math.max(0,idx-1),false)
    case 'forward':return speak(Math.min(rows.length-1,idx+1),false)
