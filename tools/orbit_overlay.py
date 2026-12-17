@@ -44,6 +44,17 @@ def build():
         if name.endswith(".html") and name != "offline.html":
             if name not in data["studio.js"] and not name.startswith("second"):
                 raise ValueError(name)
+    # Ship each indexed chapter separately. Original pages are staged outside Git.
+    meta=json.loads(data['parallel.js'].split('=',1)[1].strip().rstrip(';'))
+    for book, pages in meta['books'].items():
+        if not re.fullmatch(r'C0(?:6|7|8|910)_(?:EFT|GC)',book):raise ValueError(book)
+        for unit in set(pages.values()):
+            assert type(unit) is int
+            name=f'texts/{book}/{unit}.json'
+            data[name]=(public/name).read_text(encoding='utf8')
+            part=json.loads(data[name])
+            assert part['book']==book and part['unit']==unit
+            assert set(part['pages'])=={k for k,v in pages.items() if v==unit}
     raw = json.dumps(data, separators=(",", ":"), ensure_ascii=False).encode()
     return raw, len(records)
 

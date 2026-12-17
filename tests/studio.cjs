@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
 const main={setAttribute(){},focus(){},addEventListener(){},classList:{remove(){},toggle(){}}}
-const ctx=vm.createContext({document:{body:main,querySelector:()=>main,addEventListener(){}},location:{hash:'#Reading/8',protocol:'file:'},navigator:{},localStorage:{},scrollTo(){},window:{addEventListener(){}},console,assert,clearInterval,URL,matchMedia:()=>({matches:false})})
+const ctx=vm.createContext({document:{body:main,querySelector:()=>main,addEventListener(){}},location:{hash:'#Reading/8',protocol:'file:'},navigator:{},localStorage:{},scrollTo(){},window:{addEventListener(){}},console,assert,fs,clearInterval,URL,matchMedia:()=>({matches:false})})
 const src=['data','books','syllabus','course','practice','road','parallel','reader','studio'].map(f=>fs.readFileSync('public/'+f+'.js','utf8')).join('\n')
 vm.runInContext(src+`
 for(const g of grades){
@@ -22,8 +22,8 @@ for(const g of grades){
  }
 }
 for (const [id,pages] of Object.entries(parallel.books))for(const [p,lines] of Object.entries(pages)){
- location.hash='#lines/'+Number(id.slice(1,3))+'/'+id+'/'+p;studio()
- assert(main.innerHTML.includes(pairsHTML(lines)))
+ const part=JSON.parse(fs.readFileSync('public/texts/'+id+'/'+lines+'.json','utf8'))
+ assert.equal(part.book,id);assert(part.pages[p].length);assert(pairsHTML(part.pages[p]).includes('lang="bn"'))
 }
 assert.throws(()=>parsePairs('river,'))
 assert.throws(()=>parsePairs('river,নদী'+String.fromCharCode(10)+'river,নদী'))

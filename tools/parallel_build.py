@@ -32,6 +32,32 @@ for r in records:
     for word in r.get('words',[]):
         assert len(word)>8 and word[8] or word[4] in examples
         count+=1
-out=json.dumps(dict(books=books,examples=examples),ensure_ascii=False,separators=(',',':'))
-(base/'public/parallel.js').write_text("const parallel="+out+";\n",encoding="utf8")
-print(len(books),sum(map(len,books.values())),sum(len(a) for b in books.values() for a in b.values()),count)
+from reader_map import editions
+def pack(data):
+    return json.dumps(data,ensure_ascii=False,separators=(',',':'))
+public=base/'public'
+catalog=json.loads((public/'syllabus.js').read_text().split('=',1)[1].strip().rstrip(';'))
+index={}
+ledger={}
+for key,pages in books.items():
+    first,total=editions[key]
+    mapping={p:p+first-1 for p in range(1,total-first+2)}
+    assert set(pages)<=mapping.keys()
+    index[key]={}
+    chunks={}
+    for p,rows in pages.items():
+        assert rows and all(a.count('____')==b.count('____') for a,b in rows)
+        chapter=max([i+1 for i,row in enumerate(catalog[key]) if row[1]<=p] or [0])
+        index[key][p]=chapter
+        chunks.setdefault(chapter,{})[p]=rows
+    dest=public/'texts'/key
+    dest.mkdir(parents=True,exist_ok=True)
+    for unit,part in chunks.items():
+        (dest/f'{unit}.json').write_text(pack(dict(book=key,unit=unit,pages=part))+'\n')
+    ledger[key]=dict(firstPDF=first,totalPDF=total,backCover=total,review='pending',
+        pairs=sum(map(len,pages.values())),paired=list(pages),
+        missingPDF=[n for n in range(1,total+1) if n not in {mapping[p] for p in pages}])
+    print(key,len(pages),ledger[key]['pairs'])
+(base/'content/parallel/coverage.json').write_text(pack(ledger)+'\n')
+out=pack(dict(books=index,examples=examples,editions=editions))
+(public/'parallel.js').write_text("const parallel="+out+";\n",encoding="utf8")

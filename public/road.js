@@ -84,7 +84,7 @@ async function roadmap(paper){
    }
    return '<a class="line" href="'+link(r)+'">'+esc(r.title)+'<small>'+status+'</small></a>'
   }).join('')
-  return '<details class="step" '+(rows.some(r=>r.id===state.resume)?'open':'')+'><summary>'+bn(i+1)+'　'+esc(title)+'<small>পৃষ্ঠা '+bn(page)+' · '+(!rows.length?'শুধু বইয়ের সূচি':quizzes.length?bn(Math.round(100*cleared/quizzes.length))+'% কুইজ সম্পন্ন':'লেখার অনুশীলন')+'</small></summary>'+(contents||'<a href="#books">বই ও উৎস খুলে পড়ো →</a>')+'</details>'
+  return '<details class="step" '+(rows.some(r=>r.id===state.resume)?'open':'')+'><summary>'+bn(i+1)+'　'+esc(title)+'<small>পৃষ্ঠা '+bn(page)+' · '+(!rows.length?'শুধু বইয়ের সূচি':quizzes.length?bn(Math.round(100*cleared/quizzes.length))+'% কুইজ সম্পন্ন':'লেখার অনুশীলন')+'</small></summary>'+contents+'<a href="'+bookLink({b:key},g,page)+'">মূল বই খুলুন →</a>'+'</details>'
  }).join('')
  const review=reviews.sort((a,b)=>a.ratio-b.ratio)[0]
  const next=(!data?.student&&targets.find(r=>r.id===state.resume))||targets[0]
@@ -100,5 +100,5 @@ async function roadmap(paper){
 }
 if('serviceWorker' in navigator && location.protocol==='https:' && document.querySelector('link[rel="manifest"]')){
  const root=new URL('.',document.querySelector('link[rel="manifest"]').href)
- if(root.pathname==='/orbit-v17/')navigator.serviceWorker.register(new URL('learn-worker.js',root),{scope:root.href}).catch(()=>{})
+ if(root.pathname==='/orbit-v18/')navigator.serviceWorker.register(new URL('learn-worker.js',root),{scope:root.href}).catch(()=>{})
 }

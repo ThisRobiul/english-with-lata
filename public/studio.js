@@ -9,11 +9,11 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleMenu(false)})
 document.addEventListener('click',e=>{if(e.target.closest('a,main'))toggleMenu(false)})
 const ewlGrade=g=>Math.min(9,g),bookID=(g,k)=>'C0'+(g>=9?'910':g)+(k==='Reading'?'_EFT':'_GC')
 const applicable=(k,g=state.g)=>course.filter(r=>r.g===ewlGrade(g)&&(!k||r.k===k))
-const bookLink=(r,g=state.g)=>'https://drive.google.com/file/d/'+books[ewlGrade(g)-6][r.k==='Reading'?2:3]+'/view?usp=drive_link'
+const bookLink=(r,g=state.g,p=r.p||r.guide?.[4]||catalog[r.b]?.[r.u-1]?.[1]||1)=>'#book/'+g+'/'+(r.b||bookID(g,r.k))+'/'+p
 const head=(k,t)=>'<div class="section"><div class="cap">'+k+'</div><h2>'+t+'</h2></div>'
 const gradeStrip=path=>'<div class="grades">'+grades.map(g=>'<a class="grade '+(g===state.g?'active':'')+'" href="#'+path+'/'+g+'"><span>→</span><small>CLASS</small><b>'+String(g).padStart(2,'0')+'</b>'+names[g-6]+'</a>').join('')+'</div>'
 const link=r=>'#study/'+r.id+'/'+(ewlGrade(state.g)===r.g?state.g:r.g)
-const source=r=>r.p?'পৃষ্ঠা '+bn(r.p)+' · PDF '+bn(r.p+5)+' · '+r.a:'অধ্যায়ের শুরু · পৃষ্ঠা '+bn(catalog[r.b][r.u-1][1])
+const source=r=>r.p?'পৃষ্ঠা '+bn(r.p)+' · PDF '+bn(pdfNumber(r.b,r.p))+' · '+r.a:'অধ্যায়ের শুরু · পৃষ্ঠা '+bn(catalog[r.b][r.u-1][1])
 const row=r=>'<a class="line" href="'+link(r)+'"><span>'+r.title+'<small>'+source(r)+'</small></span>'+(state.done?.[r.id]?'চর্চা হয়েছে ':'')+' →</a>'
 const wordKey=(r,i)=>r.id+':'+i
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
@@ -42,7 +42,7 @@ ${gradeStrip('home')}<a class="line" href="#lines/${g}">বইয়ের নি�
 }
 function explorer(k){
 let g=state.g,b=bookID(g,k),rows=catalog[b],a=applicable(k)
-let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a target="_blank" rel="noopener noreferrer" href="'+bookLink(a[0])+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
+let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a href="'+bookLink({b},g,'resume')+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
 s+='<a class="line" href="#lines/'+g+'/'+b+'/1">মূল বই থেকে নির্বাচিত পাঠ · ইংরেজির নিচে বাংলা →</a><a href="#import/'+g+'">নিজের দ্বিভাষিক পাঠ যোগ করুন</a>'
 if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
 if(g>=7&&k!=='Reading')s+='<a class="line" href="second'+Math.min(9,g)+'.html">দ্বিতীয় পত্র · '+(g>=9?'১০০':'৫০')+' নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
@@ -55,7 +55,7 @@ rows.forEach(([title,p,type,n],idx)=>{
  let meta=(n?(type==='Lesson'?'Lesson ':'Unit ')+n+'　':'')+title
  s+='<details '+(idx===0&&rr.length?'open':'')+'><summary>'+meta+'<small>পৃষ্ঠা '+bn(p)+'　·　'+(rr.length?bn(rr.length)+'টি সহায়িকা':'বইয়ে পড়ুন · সহায়িকা বাকি')+'</small></summary>'
  let prev='';for(let r of rr){if(r.lesson&&prev!==r.lesson&&r.lesson!==title)s+='<h3>'+r.lesson+'</h3>';s+=row(r);prev=r.lesson}
- s+='<a href="'+bookLink(a[0])+'" target="_blank" rel="noopener noreferrer">মূল বই · পৃষ্ঠা '+bn(p)+' →</a></details>'
+ s+='<a href="'+bookLink({b},g,p)+'">মূল বই · পৃষ্ঠা '+bn(p)+' →</a></details>'
 })
 show(s+head('Extra practice','অতিরিক্ত মৌলিক অনুশীলন')+list(here().filter(l=>l.k===k)),k+' • Class '+g)
 }
@@ -96,7 +96,7 @@ let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্�
  s+=readerLink(r)
  if(isR){
  s+=chapterNav(r)+(r.guide?'<p class="source"><b>এই পাঠে শিখব</b><br>'+r.guide[0]+'</p><h3>আগে ভাবো</h3>'+r.guide[1]+'<p>বইয়ের পৃষ্ঠা '+r.guide[4]+'–'+r.guide[5]+' · নিজস্ব সহায়িকা</p>':'')
- s+='<div class="cap">01　 /　 Vocabulary</div><h2>পড়ার আগে শব্দগুলো শিখি</h2><small>বাংলা উচ্চারণ আনুমানিক। শুনতে ডিভাইসের কণ্ঠ ব্যবহার করা হয়।</small>'+r.words.map((_,i)=>wordRow(r,i)).join('')+'<details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">02　 /　 Read in your textbook</div><h2>'+r.lesson+'</h2><p class="source">'+source(r)+'<br>বইয়ের চিহ্নিত অংশটি পড়ে নাও।</p><a class="btn noprint" target="_blank" rel="noopener noreferrer" href="'+bookLink(r)+'">বই খুলে পড়ি →</a>'+(r.a.includes('Listening')?'<p>নিচের কাজটি স্বাধীন চর্চা।</p>':'')+(r.reading?practiceLines(r):'<details open><summary>বাংলা ব্যাখ্যা</summary><p>'+r.bn+'</p></details>')+'<p><b>বইয়ের কাজ</b><br>'+r.task+'</p></section><section id="exercise"><div class="cap">03　 /　 Check understanding</div><p class="serif">'+r.qa[0]+'</p>'+r.qa[1]+'<details><summary>নমুনা উত্তর</summary><p lang="en">'+r.qa[2]+'</p>'+r.qa[3]+'</details>'
+ s+='<div class="cap">01　 /　 Vocabulary</div><h2>পড়ার আগে শব্দগুলো শিখি</h2><small>বাংলা উচ্চারণ আনুমানিক। শুনতে ডিভাইসের কণ্ঠ ব্যবহার করা হয়।</small>'+r.words.map((_,i)=>wordRow(r,i)).join('')+'<details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">02　 /　 Read in your textbook</div><h2>'+r.lesson+'</h2><p class="source">'+source(r)+'<br>বইয়ের চিহ্নিত অংশটি পড়ে নাও।</p><a class="btn noprint" href="'+bookLink(r)+'">বই খুলে পড়ি →</a>'+(r.a.includes('Listening')?'<p>নিচের কাজটি স্বাধীন চর্চা।</p>':'')+(r.reading?practiceLines(r):'<details open><summary>বাংলা ব্যাখ্যা</summary><p>'+r.bn+'</p></details>')+'<p><b>বইয়ের কাজ</b><br>'+r.task+'</p></section><section id="exercise"><div class="cap">03　 /　 Check understanding</div><p class="serif">'+r.qa[0]+'</p>'+r.qa[1]+'<details><summary>নমুনা উত্তর</summary><p lang="en">'+r.qa[2]+'</p>'+r.qa[3]+'</details>'
  }else{
  s+='<span class="tag">'+r.topic+'</span>'+writingContext(r)+'<h2>'+(isW?'লেখার পরিকল্পনা':'নিয়মটি বোঝো')+'</h2><p>'+r.bn+'</p><details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','voice',r.id)+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">Original '+(isW?'model':'example')+'</div><p class="serif" lang="en">'+esc(r.en).replaceAll('\n','<br>')+'</p><p class="note">'+r.tr+'</p>'+rulePanel(r)+button('উদাহরণ শুনি','voice',r.id)+button('থামাও','stop')+'</section><section id="exercise"><h2>এবার নিজে করো</h2>'
  }
@@ -108,12 +108,13 @@ let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্�
  state.resume=r.id;save();show(s,r.title)
 }
 function studio(){
+closeReader()
 let [p,x,y,z]=location.hash.slice(1).split('/');p=p||'home';nav(p);document.body.classList.remove('focus');window.speechSynthesis?.cancel()
-if(grades.includes(+x)&&['home','class','Reading','Grammar','Writing','words','road','lab','lines','duel','recall','import'].includes(p)){state.g=+x;save()}
+if(grades.includes(+x)&&['home','class','Reading','Grammar','Writing','words','road','lab','book','lines','duel','recall','import'].includes(p)){state.g=+x;save()}
 let r=course.find(t=>t.id===x)
 endLab()
 document.body.classList.toggle('noMotion',!!state.still)
-if(p==='lines')return bookShelf(state.g,y,z)
+if(p==='lines'||p==='book')return bookShelf(state.g,y,z,p==='lines')
 if(p==='duel')return duel(state.g)
 if(p==='recall')return recall(state.g)
 if(p==='import')return pairImport(state.g)

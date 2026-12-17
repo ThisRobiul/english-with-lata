@@ -16,17 +16,6 @@ function readerLink(r){
  const pages=textRange(r)
  return pages.length?'<a class="line" href="#lines/'+state.g+'/'+r.b+'/'+pages[0]+'">বইয়ের ইংরেজির নিচে বাংলা · পৃষ্ঠা '+pages.map(p=>bn(p)).join(', ')+' →</a>':''
 }
-function bookShelf(g,id,page){
- const key=bookID(g,id===bookID(g,'Grammar')?'Grammar':'Reading')
- const pages=parallel.books[key],numbers=Object.keys(pages).map(Number)
- const chosen=numbers.includes(+page)?+page:numbers[0],i=numbers.indexOf(chosen)
- const base='#lines/'+g+'/'+key+'/'
- const item=n=>'<a href="'+base+n+'" '+(chosen===n?'aria-current="page"':'')+'>'+bn(n)+'</a>'
- const topic=catalog[key].filter(x=>x[1]<=chosen).pop()?.[0]||''
- const related=course.filter(r=>r.b===key&&textRange(r).includes(chosen))
- const note=key!=='C08_EFT'?'':chosen===64||chosen===65?'ফরম পূরণের অনুশীলনে কাল্পনিক তথ্য ব্যবহার করো। নিজের পাসপোর্ট বা ভিসার তথ্য লিখবে না।':chosen>=67&&chosen<=75?'এটি পাঠ্যবইয়ের অনুবাদ। বিমানবন্দর ও বিমানের নিয়ম বা জরুরি নির্দেশনার জন্য বর্তমান নিরাপত্তা কার্ড এবং দায়িত্বপ্রাপ্ত কর্মীদের নির্দেশ অনুসরণ করো।':''
- show(gradeStrip('lines')+'<h1>পাশাপাশি পড়ি</h1><nav class="paperTabs"><a href="#lines/'+g+'/'+bookID(g,'Reading')+'/1">প্রথম পত্র</a><a href="#lines/'+g+'/'+bookID(g,'Grammar')+'/1">দ্বিতীয় পত্র</a></nav><p>অনুবাদ আছে এমন মুদ্রিত পৃষ্ঠা</p><nav class="paperTabs">'+numbers.map(item).join('')+'</nav><article class="parallelBook"><div class="cap">'+(key.endsWith('EFT')?'English for Today':'English Grammar and Composition')+' · '+bn(g)+' শ্রেণি</div><h2>'+esc(topic)+'</h2><p class="source">পৃষ্ঠা '+bn(chosen)+' · PDF '+bn(chosen+5)+' · নির্বাচিত পাঠ ও অনুশীলন। ছক ও লাইনের বিন্যাস সহজ করা হয়েছে। শিক্ষক যাচাই চলমান।</p>'+(note?'<p class="note">'+esc(note)+'</p>':'')+(key==='C08_EFT'&&[25,26,27,28].includes(chosen)?'<p class="note">এটি ইংরেজি শেখার জন্য বইয়ের সংলাপ ও চিঠির অনুবাদ। চরিত্রের ব্যবস্থাপত্র অনুসরণ করবেন না। স্বাস্থ্যসংক্রান্ত তথ্যের জন্য চিকিৎসকের পরামর্শ নিন।</p>':'')+'<div class="tools noprint">'+button('বাংলা আড়াল করি','maskBn')+button('থামাও','stop')+button('প্রিন্ট','print')+'</div>'+pairsHTML(pages[chosen])+'<div class="between">'+(i?'<a href="'+base+numbers[i-1]+'">← পৃষ্ঠা '+bn(numbers[i-1])+'</a>':'')+(i<numbers.length-1?'<a href="'+base+numbers[i+1]+'">পৃষ্ঠা '+bn(numbers[i+1])+' →</a>':'')+'</div></article><h2>এই অংশের চর্চা</h2>'+related.map(row).join('')+'<a class="line" href="#'+(key.endsWith('EFT')?'Reading':'Grammar')+'/'+g+'">পাঠসূচিতে ফিরি</a>',topic)
-}
 function duel(g){
  const bank=applicable('Reading',g).flatMap(r=>r.words.map(w=>[w[4],w[0],w[2],r.words.map(v=>v[2])]))
  const rounds=shuffle(bank).slice(0,10),points=[0,0],mistakes=[]
@@ -143,4 +132,346 @@ function pairImport(g){
  $('#downloadPairs').onclick=()=>{
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(shelf.current)],{type:'application/json'}));a.download='lesson-'+g+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
  }
+}
+
+// One session owns navigation, speech, media and pending fetches.
+let closeReader=()=>{}
+function pdfNumber(key,p){return Number(p)+parallel.editions[key][0]-1}
+function bookShelf(g,id,requested,bilingual){
+ const key=id||bookID(g,'Reading')
+ if(![bookID(g,'Reading'),bookID(g,'Grammar')].includes(key))return show('<a href="#books">বইটি আবার নির্বাচন করুন</a>')
+ const [first,total]=parallel.editions[key], chapters=catalog[key], coverage=parallel.books[key]
+ const base=new URL('.',document.querySelector('link[rel="manifest"]').href)
+ const read=(name,d)=>{try{return JSON.parse(localStorage.getItem('folio:'+key+':'+name))??d}catch{return d}}
+ const write=(name,data)=>{try{localStorage.setItem('folio:'+key+':'+name,JSON.stringify(data))}catch{tell('সংরক্ষণের জায়গা পাওয়া যায়নি।')}}
+ const last=read('last',first)
+ let pdf=requested==='resume'||!requested?last:/^pdf\d+$/.test(requested)?+requested.slice(3):pdfNumber(key,requested)
+ if(!Number.isInteger(pdf)||pdf<1||pdf>total)return show('<a href="#books">এই পৃষ্ঠা নেই। বই নির্বাচন করুন।</a>')
+ const title=key.endsWith('EFT')?'English for Today':'English Grammar and Composition'
+ const label=n=>n<first?'PDF '+bn(n):n===total?'পেছনের প্রচ্ছদ':'পৃষ্ঠা '+bn(n-first+1)
+ const image=(n,thumb=false)=>new URL('folios/'+key+'/'+n+(thumb?'-sm':'')+'.webp',base).href
+ const btn=(a,l)=>'<button type="button" data-do="'+a+'">'+l+'</button>'
+ const opt=(a,b)=>'<option value="'+a+'">'+esc(b)+'</option>'
+ const pick=(a,items)=>'<select aria-label="'+a+'" id="f'+a+'">'+items.map(v=>opt(...v)).join('')+'</select>'
+ const flag=(a,l)=>'<label><input type="checkbox" id="f'+a+'"> '+l+'</label>'
+ const ctl=new AbortController(),signal=ctl.signal
+ let mode=bilingual?'text':'scan',rows=[],version=0,scale=1,idx=0,speech=0,utter,record,media,clip,timeout
+ const marks=new Set(read('marks',[])),paint=new Set(read('paint',[])),finished=new Set(read('done',[]))
+ const compact=matchMedia('(max-width: 900px)'), chunks=new Map()
+ const spread=()=>mode==='scan'&&!compact.matches&&scale<=1
+ const printed=()=>pdf-first+1
+ const jump=n=>btn('to:'+n,label(n))
+ show(`<section id="folio" aria-label="বই পড়ুন">
+ <div class="fbar"><a href="#books">← বই</a><strong>${title} · ${bn(g)}</strong>
+ <a href="#book/${g}/${bookID(g,key.endsWith('EFT')?'Grammar':'Reading')}/resume">${key.endsWith('EFT')?'দ্বিতীয়':'প্রথম'} পত্র</a>
+ ${btn('full','পূর্ণপর্দা')}${btn('bookmark','☆ বুকমার্ক')}</div>
+ <div class="fbar">${pick('mode',[['scan','মূল বই'],['text','অনুবাদ'],['listen','শুনি']])}
+ ${pick('unit',[[1,'প্রচ্ছদ'],[first-1,'সূচিপত্র'],...chapters.map(([t,n])=>[pdfNumber(key,n),bn(n)+' · '+t]),[total,'শেষ প্রচ্ছদ']])}
+ ${btn('prev','← আগের')}<form id="fgo"><input type="number" aria-label="পৃষ্ঠা নম্বর" id="fnum" required min="1"><button>যাও</button></form>
+ ${btn('next','পরের →')}<span id="fwhere"></span></div>
+ <progress id="fprogress" max="${total}"></progress>
+ <div class="fbar">${btn('play','▶ পাতা শুনি')}${btn('pause','বিরতি')}${btn('stop','থামি')}
+ ${btn('trans','অনুবাদ')}${btn('minus','−')}${btn('plus','+')}
+ ${btn('width','প্রস্থ অনুযায়ী')}${btn('fit','পুরো পাতা')}</div>
+ <details><summary>সূচি, বুকমার্ক ও অনুসন্ধান</summary><div class="fbar" id="fmarks"></div>
+ <form id="ffind"><input type="search" required placeholder="অনূদিত পাঠ ও অধ্যায়" aria-label="বইয়ে খুঁজুন"><button>খুঁজুন</button></form>
+ <div id="ffound"></div><div id="fthumbs"></div></details>
+ <details><summary>পড়া ও শোনার সেটিংস</summary><div class="fbar">
+ ${pick('theme',[['light','আলো'],['sepia','সেপিয়া'],['dark','অন্ধকার']])}
+ ${pick('lang',[['both','English + বাংলা'],['en','English'],['bn','বাংলা']])}
+ ${pick('voice',[['en-GB','British'],['en-US','American']])}
+ ${pick('audio',[['en','ইংরেজি শুনি'],['bn','বাংলা শুনি'],['both','দুই ভাষা']])}
+ ${pick('rate',[1,.5,.75,1.25,1.5].map(v=>[v,v+'×']))}
+ ${btn('back','আগের বাক্য')}${btn('repeat','আবার শুনি')}${btn('forward','পরের বাক্য')}
+ ${flag('loop','পাতা পুনরাবৃত্তি')}${flag('auto','পরের পাতা শুনি')}${flag('still','গতি কমাই')}
+ <label>অক্ষর <input id="ffont" type="range" min="16" max="34" value="21"></label>
+ <label>লাইনের ফাঁক <input id="fspace" type="range" min="1.35" max="2.5" step=".05" value="1.75"></label>
+ </div></details>
+ <div role="status" id="fmsg"></div><div id="fview" tabindex="0"><div id="fleaves"></div></div>
+ <dialog id="fdict"></dialog>
+ <details><summary>নোট, লক্ষ্য ও অনুশীলন</summary>
+ <label>ব্যক্তিগত নোট · শুধু এই ব্রাউজারে, শেয়ার করা ডিভাইসে অন্যরাও দেখতে পারে<textarea id="fnote" maxlength="3000"></textarea></label>
+ <div class="fbar">${btn('done','পড়া শেষ')}<label>দৈনিক লক্ষ্য <input type="number" id="fgoal" min="1" max="100" value="3"></label><span id="fcount"></span>
+ ${btn('record','আমার কণ্ঠ রেকর্ড')}${btn('end','রেকর্ড শেষ')}<audio id="frecording" controls hidden></audio>
+ ${btn('assign','পাঠের লিংক কপি')}${btn('report','অনুবাদ সংশোধন লিখি')}
+ <a href="#recall/${g}">শব্দ রিভিশন</a><a href="#test/${g}">পরীক্ষা</a></div>
+ <div id="fquiz"></div><div id="flinks"></div></details></section>`,title)
+ const root=$('#folio'),q=s=>root.querySelector('#f'+s),view=q('view'),leaves=q('leaves')
+ const tell=t=>q('msg').textContent=t
+ const applyPrefs=()=>{
+  root.dataset.theme=q('theme').value
+  root.dataset.lang=q('lang').value
+  root.style.setProperty('--font',q('font').value+'px')
+  root.style.setProperty('--leading',q('space').value)
+ }
+ for(const name of ['font','space','theme','voice','rate','audio','lang','goal','still']){
+  const el=q(name),check=el.type==='checkbox'
+  if(check)el.checked=read(name,!!state.still)
+  else el.value=read(name,el.value)
+  el.oninput=()=>{write(name,check?el.checked:el.value);applyPrefs();if(name==='goal')stats()}
+ }
+ applyPrefs()
+ const url=()=>location.pathname+location.search+'#'+(mode==='scan'?'book':'lines')+'/'+g+'/'+key+'/pdf'+pdf
+ const chunk=unit=>{
+  if(!chunks.has(unit)){
+   if(chunks.size>=3)chunks.delete(chunks.keys().next().value)
+   chunks.set(unit,fetch(new URL('texts/'+key+'/'+unit+'.json',base),{signal,credentials:'omit',redirect:'error'}).then(async r=>{
+    if(!r.ok)throw Error('offline')
+    const data=await r.json()
+    if(data.book!==key||data.unit!==unit)throw Error('edition')
+    return data.pages
+   }).catch(e=>{chunks.delete(unit);throw e}))
+  }
+  return chunks.get(unit)
+ }
+ function halt(){
+  speech++;utter=null;root.dataset.lang=q('lang').value
+  window.speechSynthesis?.cancel()
+  if(window.speechSynthesis?.paused)window.speechSynthesis.resume()
+  q('view').querySelectorAll('.speaking').forEach(x=>x.classList.remove('speaking'))
+  root.querySelector('[data-do=pause]').textContent='বিরতি'
+ }
+ function clearAudio(){
+  clearTimeout(timeout)
+  if(record?.state==='recording')record.stop()
+  media?.getTracks().forEach(t=>t.stop())
+  if(clip)URL.revokeObjectURL(clip)
+  clip=media=record=null
+  const a=q('recording');a.pause();a.removeAttribute('src');a.hidden=true
+ }
+ closeReader=()=>{version++;ctl.abort();halt();clearAudio();closeReader=()=>{}}
+ window.addEventListener('pagehide',()=>{halt();clearAudio()},{signal})
+ function speak(i,whole=true,word=''){
+  halt()
+  if(!word&&!rows[i])return tell('এই পাতার পাঠ প্রস্তুত নেই।')
+  const synth=window.speechSynthesis
+  if(!synth)return tell('এই ব্রাউজারে কণ্ঠসেবা নেই।')
+  const token=speech,lang=word?'en':q('audio').value,voices=synth.getVoices()
+  const bengali=voices.find(v=>/^bn[-_]?/i.test(v.lang))
+  if(lang!=='en'&&!bengali)return tell('ডিভাইসে বাংলা কণ্ঠ পাওয়া যায়নি। ইংরেজি বেছে নাও।')
+  if(!word&&mode==='scan'){mode='listen';draw()}
+  if(!word)root.dataset.lang=lang==='both'?'both':(lang==='bn'?'bn':q('lang').value==='bn'?'en':q('lang').value)
+  const play=(j,bangla)=>{
+   if(token!==speech||signal.aborted)return
+   if(!word){
+    idx=j
+    const line=q('line'+j)
+    leaves.querySelector('.speaking')?.classList.remove('speaking')
+    line?.classList.add('speaking')
+    if(line)view.scrollTop=Math.max(0,line.offsetTop-view.clientHeight/3)
+   }
+   const u=utter=new SpeechSynthesisUtterance(word||rows[j][bangla?1:0])
+   const accent=q('voice').value
+   u.lang=bangla?bengali.lang:accent
+   const voice=bangla?bengali:voices.find(v=>v.lang===accent)
+   if(voice)u.voice=voice
+   u.rate=+q('rate').value
+   u.onerror=()=>{if(token===speech){halt();tell('কণ্ঠ চালু হয়নি। অন্য কণ্ঠ বেছে নাও।')}}
+   u.onend=()=>{
+    if(token!==speech)return
+    if(lang==='both'&&!bangla)return play(j,true)
+    if(whole&&j+1<rows.length)return play(j+1,lang==='bn')
+    if(whole&&q('loop').checked)return play(0,lang==='bn')
+    if(whole&&q('auto').checked&&pdf<total)return open(pdf+1,true)
+    halt()
+   }
+   synth.speak(u)
+  }
+  play(i,lang==='bn')
+ }
+ function stats(){
+  const day=new Date().toDateString(),today=read(day,[])
+  q('count').textContent='আজ '+bn(today.length)+' / '+bn(+q('goal').value)+' পাতা · মোট '+bn(finished.size)
+  root.querySelector('[data-do=done]').disabled=finished.has(pdf)
+  return {day,today}
+ }
+ function draw(){
+  root.dataset.mode=mode;q('mode').value=mode;root.querySelector('[data-do=trans]').textContent=mode==='text'?'মূল বই':'অনুবাদ'
+  history.replaceState(null,'',url())
+  leaves.style.width=(scale*100)+'%'
+  leaves.classList.toggle('two',spread()&&pdf<total)
+  if(mode==='scan'){
+   const nums=spread()&&pdf<total?[pdf,pdf+1]:[pdf]
+   leaves.innerHTML=nums.map(n=>'<figure><img decoding="async" src="'+image(n)+'" alt="'+label(n)+'"><figcaption>'+label(n)+'</figcaption></figure>').join('')
+   for(const img of leaves.querySelectorAll('img'))img.onerror=()=>{
+    if(img.isConnected)img.parentElement.innerHTML='ছবি লোড হয়নি। '+btn('retry','আবার চেষ্টা')+btn('trans','অনুবাদ')
+   }
+  }else{
+   leaves.innerHTML=rows.length?rows.map(([en,tr],i)=>'<div id="fline'+i+'" class="verse '+(paint.has(pdf+':'+i)?'marked':'')+'"><p lang="en">'+esc(en).replace(/[A-Za-z]+(?:[’'-][A-Za-z]+)*/g,w=>'<span data-word>'+w+'</span>')+'</p><p lang="bn">'+esc(tr)+'</p><div>'+btn('line:'+i,'▶ শুনি')+btn('mark:'+i,'দাগ দিই')+btn('toggle:'+i,'অর্থ')+'</div></div>').join(''):'<p>এই পাতার অনুবাদ ও অডিও এখনও প্রস্তুত হয়নি।</p>'+btn('scan','মূল বই')
+  }
+ }
+ function quiz(){
+  const area=q('quiz'),links=q('links'),p=printed()
+  const related=course.filter(r=>r.b===key&&p>=(r.guide?.[4]||r.p||chapters[r.u-1]?.[1])&&p<=(r.guide?.[5]||r.p||chapters[r.u-1]?.[1]))
+  links.innerHTML=related.map(row).join('')
+  const unique=[...new Map(rows.filter(x=>x[0].length>10).map(x=>[x[1],x])).values()]
+  if(unique.length<3){area.textContent='এই পাতার অনুশীলনের জন্য সংশ্লিষ্ট পাঠ দেখো।';return}
+  let misses=read('wrong',{}),i=misses[pdf]??Math.floor(Math.random()*unique.length)
+  if(!unique[i])i=0
+  const [en,correct]=unique[i]
+  const opts=shuffle([correct,...shuffle(unique.filter(x=>x[1]!==correct)).slice(0,2).map(x=>x[1])])
+  area.innerHTML='<b>'+(misses[pdf]!=null?'ভুলের পুনরাভ্যাস':'পাতার কুইজ')+' · অর্থ বাছাই করো</b><p>'+esc(en)+'</p>'+opts.map((o,j)=>btn('answer:'+j,esc(o))).join('')
+  area.onclick=e=>{
+   const b=e.target.closest('button')
+   if(!b)return
+   if(b.dataset.do==='another')return quiz()
+   if(opts[+b.dataset.do.split(':')[1]]===correct){delete misses[pdf];area.textContent='সঠিক উত্তর। '}
+   else{misses[pdf]=i;area.textContent='সঠিক অর্থ — '+correct+' '}
+   write('wrong',misses);area.insertAdjacentHTML('beforeend',btn('another','আবার চেষ্টা'))
+  }
+ }
+ async function open(n,play=false){
+  if(!Number.isInteger(n)||n<1||n>total)return tell('সঠিক পৃষ্ঠা নম্বর লিখুন।')
+  const v=++version,delta=n-pdf
+  halt();clearAudio();q('dict').close()
+  if(delta&&!q('still').checked&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   const old=leaves.querySelector(delta>0?'figure:last-child':'figure:first-child')||leaves
+   old.animate([{transform:'rotateY(0)'},{transform:'rotateY('+(-Math.sign(delta)*86)+'deg)',opacity:.3}],{duration:230,easing:'ease-in',transformOrigin:'center'})
+  }
+  pdf=n;idx=0;rows=[];write('last',pdf)
+  const p=printed(),unit=coverage[p]
+  q('where').textContent=label(pdf)+' · PDF '+bn(pdf)+' / '+bn(total)
+  q('progress').value=pdf;q('num').max=total-first;q('num').value=p>0&&pdf<total?p:''
+  q('unit').value=pdf===total?total:p<=0?(pdf===1?1:first-1):pdfNumber(key,chapters.filter(c=>c[1]<=p).pop()?.[1]||1)
+  q('note').value=read('note'+pdf,'')
+  q('note').oninput=()=>write('note'+n,q('note').value)
+  root.querySelector('[data-do=bookmark]').textContent=marks.has(n)?'★ রাখা হয়েছে':'☆ বুকমার্ক'
+  q('marks').innerHTML=[...marks].map(jump).join('')||'এখনও বুকমার্ক নেই।'
+  q('thumbs').innerHTML=Array.from({length:Math.min(7,total)},(_,j)=>Math.min(total-6,Math.max(1,n-3))+j).map(x=>'<button data-do="to:'+x+'"><img alt="" loading="lazy" src="'+image(x,true)+'">'+label(x)+'</button>').join('')
+  stats();tell(unit!=null?'পাঠ লোড হচ্ছে…':'অনুবাদ ও কণ্ঠপাঠ প্রস্তুত হয়নি।')
+  q('quiz').replaceChildren();q('links').replaceChildren()
+  if(mode==='scan'&&!delta)draw()
+  const ready=unit!=null?chunk(unit):Promise.resolve({})
+  let loaded
+  try{loaded=await ready}catch{loaded=null}
+  if(v!==version)return
+  if(delta&&!q('still').checked&&leaves.getAnimations)await Promise.allSettled(leaves.getAnimations({subtree:true}).map(a=>a.finished))
+  if(v!==version)return
+  rows=loaded?.[p]||[]
+  if(rows.length)tell('শিক্ষক যাচাই বাকি · শব্দে চাপ দিলে অর্থ দেখাবে।')
+  else if(unit!=null){tell('পাঠ পাওয়া যায়নি। ');q('msg').insertAdjacentHTML('beforeend',btn('retry','আবার চেষ্টা'))}
+  if(mode!=='scan'||delta||!leaves.querySelector('img'))draw();view.scrollTo(0,0);quiz()
+  if(play)speak(0)
+ }
+ function dictionary(word){
+  const low=word.toLowerCase(),p=printed()
+  const hits=allTerms.filter(({w})=>w[0].toLowerCase()===low)
+  const rank=r=>r.b!==key?0:r.p===p?3:textRange(r).includes(p)?2:1
+  hits.sort((a,b)=>rank(b.r)-rank(a.r))
+  const d=q('dict')
+  d.innerHTML=btn('close','বন্ধ করুন')+'<h2>'+esc(word)+'</h2>'+btn('pronounce','উচ্চারণ')+(hits.length?hits.slice(0,3).map(({r,i,w})=>wordRow(r,i)+(w[6]?'':'<small>সমার্থক ও বিপরীত শব্দ যুক্ত হয়নি।</small>')).join(''):'<p>অভিধানে এই শব্দটি এখনও নেই।</p>')
+  d.showModal()
+ }
+ const turn=step=>open(Math.max(1,Math.min(total,pdf+step*(spread()?2:1))))
+ function zoom(value){
+  scale=Math.min(4,Math.max(.65,value))
+  root.classList.remove('fit');leaves.style.width=scale*100+'%'
+  if(mode==='scan'&&leaves.classList.contains('two')!==(spread()&&pdf<total))draw()
+ }
+ async function recordVoice(){
+  halt();clearAudio()
+  const v=version
+  try{
+   if(!window.MediaRecorder)throw Error()
+   const stream=await navigator.mediaDevices.getUserMedia({audio:true})
+   if(version!==v){stream.getTracks().forEach(t=>t.stop());return}
+   media=stream
+   const chunks=[],r=record=new MediaRecorder(stream)
+   r.ondataavailable=e=>chunks.push(e.data)
+   r.onstop=()=>{
+    stream.getTracks().forEach(t=>t.stop())
+    if(record!==r||v!==version)return
+    clip=URL.createObjectURL(new Blob(chunks,{type:r.mimeType}))
+    q('recording').src=clip;q('recording').hidden=false;tell('রেকর্ড শুধু এই পাতায়।')
+   }
+   r.start();tell('রেকর্ড হচ্ছে · সর্বোচ্চ ৩০ সেকেন্ড')
+   timeout=setTimeout(()=>{if(r.state==='recording')r.stop()},30000)
+  }catch{clearAudio();tell('রেকর্ডার বা মাইক্রোফোন পাওয়া যায়নি।')}
+ }
+ q('mode').onchange=()=>{halt();mode=q('mode').value;draw()}
+ q('unit').onchange=()=>open(+q('unit').value)
+ q('go').onsubmit=e=>{e.preventDefault();open(pdfNumber(key,q('num').value))}
+ q('find').onsubmit=async e=>{
+  e.preventDefault()
+  const phrase=e.target.querySelector('input').value.trim().toLowerCase()
+  const found=new Set(chapters.filter(x=>x[0].toLowerCase().includes(phrase)).map(x=>pdfNumber(key,x[1])))
+  const out=q('found');out.textContent='খুঁজছি…'
+  let incomplete=false
+  for(const unit of new Set(Object.values(coverage))){
+   if(signal.aborted)return
+   try{for(const [p,ls] of Object.entries(await chunk(unit)))if(ls.some(x=>x.join(' ').toLowerCase().includes(phrase)))found.add(pdfNumber(key,p))}catch{incomplete=true}
+  }
+  out.innerHTML=(incomplete?'কয়েকটি পাঠ পাওয়া যায়নি। ':'')+([...found].map(jump).join('')||'মেলেনি।')
+ }
+ root.onclick=async e=>{
+  const verse=e.target.closest('.verse')
+  if(verse&&!e.target.closest('button,[data-word]'))return verse.classList.toggle('reverse')
+  if(e.target.closest('[data-word]'))return dictionary(e.target.textContent)
+  const action=e.target.closest('[data-do]')?.dataset.do
+  if(!action)return
+  const [cmd,value]=action.split(':'),i=Number(value)
+  switch(cmd){
+   case 'close':return q('dict').close()
+   case 'pronounce':return speak(0,false,q('dict').querySelector('h2').textContent)
+   case 'prev':return turn(-1)
+   case 'next':return turn(1)
+   case 'to':return open(i)
+   case 'retry':return open(pdf)
+   case 'play':return speak(0)
+   case 'line':return speak(i,false)
+   case 'stop':return halt()
+   case 'pause':if(utter){const s=window.speechSynthesis;if(s.paused){s.resume();e.target.textContent='বিরতি'}else{s.pause();e.target.textContent='চালাই'}}return
+   case 'back':return speak(Math.max(0,idx-1),false)
+   case 'forward':return speak(Math.min(rows.length-1,idx+1),false)
+   case 'repeat':return speak(idx,false)
+   case 'mark':{
+    const k=pdf+':'+i
+    paint.has(k)?paint.delete(k):paint.add(k);write('paint',[...paint]);q('line'+i).classList.toggle('marked',paint.has(k));return
+   }
+   case 'toggle':return q('line'+i).classList.toggle('reverse')
+   case 'trans':case 'scan':halt();mode=cmd==='scan'||mode==='text'?'scan':'text';return draw()
+   case 'bookmark':marks.has(pdf)?marks.delete(pdf):marks.add(pdf);write('marks',[...marks]);return open(pdf)
+   case 'plus':return zoom(scale+.25)
+   case 'minus':return zoom(scale-.25)
+   case 'width':return zoom(1)
+   case 'fit':zoom(1);return root.classList.add('fit')
+   case 'full':try{if(document.fullscreenElement)await document.exitFullscreen();else await root.requestFullscreen()}catch{tell('পূর্ণপর্দা সমর্থিত নয়।')}return
+   case 'done':{
+    const {day,today}=stats();finished.add(pdf);write('done',[...finished]);write(day,[...new Set([...today,pdf])]);return stats()
+   }
+   case 'record':return recordVoice()
+   case 'end':if(record?.state==='recording')record.stop();return
+   case 'assign':case 'report':{
+    const note=cmd==='report'?prompt('লাইন নম্বর ও প্রস্তাবিত অনুবাদ লিখুন। ক্লিপবোর্ডে কপি হবে।'):'' 
+    if(note===null)return
+    const text=title+' · '+bn(g)+' · '+label(pdf)+' '+location.href+' '+note
+    try{await navigator.clipboard.writeText(text);tell('কপি হয়েছে। শিক্ষক বা শিক্ষার্থীকে পাঠাতে পারেন।')}catch{tell(text)}
+   }
+  }
+ }
+ window.addEventListener('keydown',e=>{
+  if(e.target.closest('input,textarea,select,dialog,button')||e.altKey||e.ctrlKey||e.metaKey||q('dict').open)return
+  if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}
+ },{signal})
+ compact.addEventListener('change',()=>{if(mode==='scan')draw()},{signal})
+ let points=new Map(),start,initial,distance
+ const gap=()=>{const [a,b]=points.values();return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+ view.onpointerdown=e=>{
+  if(e.target.closest('button,[data-word]'))return
+  points.set(e.pointerId,e);view.setPointerCapture(e.pointerId)
+  if(points.size===1)start=e
+  else if(points.size===2){distance=gap();initial=scale;start=null}
+ }
+ view.onpointermove=e=>{
+  if(!points.has(e.pointerId))return
+  points.set(e.pointerId,e)
+  if(points.size===2&&distance)zoom(initial*gap()/distance)
+  else if(start&&scale>1){view.scrollLeft+=start.clientX-e.clientX;start=e}
+ }
+ view.onpointerup=e=>{
+  if(points.delete(e.pointerId)&&start&&scale<=1&&Math.abs(e.clientX-start.clientX)>65&&Math.abs(e.clientY-start.clientY)<55)turn(e.clientX<start.clientX?1:-1)
+  start=null
+ }
+ view.onpointercancel=()=>{points.clear();start=null}
+ open(pdf)
 }
