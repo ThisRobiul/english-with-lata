@@ -19,7 +19,7 @@ const wordKey=(r,i)=>r.id+':'+i
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const allTerms=course.flatMap(r=>(r.words||[]).map((w,i)=>({w,r,i})))
 function wordRow(r,i){let [term,pron,m,pos,example]=r.words[i],k=wordKey(r,i)
-return '<div class="word"><div><b lang="en">'+term+'</b><small>'+pron+' · '+pos+'</small></div><span>'+m+'</span><div class="tools">'+button('শুনুন','sound',k)+button(state.terms?.[k]?'সরান':'রাখুন','keep',k)+'</div><div class="usage" lang="en">'+example+(r.words[i][5]?'<small>/'+r.words[i][5]+'/ · '+r.words[i][8]+'<br>কাছাকাছি অর্থ · '+r.words[i][6]+(r.words[i][7]==='—'?'':'　বিপরীত · '+r.words[i][7])+'</small>':'')+' '+button('বাক্য শুনি','repeat',k)+'</div></div>'}
+return '<div class="word"><div><b lang="en">'+term+'</b><small>'+pron+' · '+pos+'</small></div><span>'+m+'</span><div class="tools">'+button('শুনুন','sound',k)+button(state.terms?.[k]?'সরান':'রাখুন','keep',k)+'</div><div class="usage" lang="en">'+example+(r.words[i][5]?'<small>/'+r.words[i][5]+'/ · '+r.words[i][8]+'<br>কাছাকাছি অর্থ · '+r.words[i][6]+(r.words[i][7]==='—'?'':'　বিপরীত · '+r.words[i][7])+'</small>':'<small lang="bn">'+esc(parallel.examples[example]||'')+'</small>')+' '+button('বাক্য শুনি','repeat',k)+'</div></div>'}
 const badges=['📖','🧩','✍️','💬','🎮','🎯']
 function home(){
 const g=state.g, reading=applicable('Reading'), r=course.find(t=>t.id===state.resume&&t.g===ewlGrade(g))||reading[0]
@@ -36,13 +36,14 @@ return show(`<section class="sky"><div class="welcome"><span class="skyTag">✦�
 <div class="actions"><a class="btn" href="${link(r)}">${r.id===state.resume?'আবার শুরু করি':'পাঠ শুরু করি'}　→</a><a class="btn alt" href="#games/${g}">খেলে শিখি</a></div></div><img src="${state.still?'/still.svg':'/wings.svg'}" width="560" height="335" alt="" fetchpriority="high"></section>
 <div class="routeLinks"><a href="#road/${g}">পাঠের পথ　↗</a><a href="#lab/${g}">Speaking Lab</a><a href="/classroom/dashboard">XP ও অগ্রগতি</a><button data-act="motion">${state.still?'অ্যানিমেশন চালু করি':'অ্যানিমেশন বন্ধ করি'}</button></div><section class="club"><div><b>✦　আমার শেখার খাতা</b><small>লগইন করে কুইজ খেললে স্কোর অ্যাকাউন্টে থাকবে।</small></div><div><a href="/classroom/register">অ্যাকাউন্ট খোলো</a><a href="/classroom/signin">লগইন</a><a href="/classroom/scores">★ আমার স্কোর</a></div></section>
 <div class="between strand"><h2>তোমার শ্রেণি</h2><a href="#me">★　${done}টি কুইজ সম্পন্ন　›</a></div>
-${gradeStrip('home')}<div class="between strand"><h2>আজ কী শিখবে?</h2><a href="#search">পাঠ খুঁজে নাও　↗</a></div>
+${gradeStrip('home')}<a class="line" href="#lines/${g}">বইয়ের নির্বাচিত পাঠ · ইংরেজির নিচে বাংলা →</a><div class="between strand"><h2>আজ কী শিখবে?</h2><a href="#search">পাঠ খুঁজে নাও　↗</a></div>
 <div class="lanes">${pathsForGrade.map(([path,title,copy,count],i)=>`<a class="lane" href="#${path}/${g}"><i aria-hidden="true">${badges[i]}</i><div><b>${title}</b><span>${copy}</span><small>${count}　→</small></div></a>`).join('')}</div>
 <section class="section panel">${intro}</section>`,'English with Lota')
 }
 function explorer(k){
 let g=state.g,b=bookID(g,k),rows=catalog[b],a=applicable(k)
 let s='<div class="cap">Dakhil　 /　 2026　 /　 '+(g>=9?'Class 9–10 · যৌথ বই':'Class '+g)+'</div><h1>'+({Grammar:'Grammar Academy',Reading:'English for Today',Writing:'Writing Studio'})[k]+'</h1>'+gradeStrip(k)+'<div class="tabs">'+['Reading','Grammar','Writing'].map(t=>'<a href="#'+t+'" class="'+(k===t?'now':'')+'">'+t+'</a>').join('')+'</div><div class="between"><a target="_blank" rel="noopener noreferrer" href="'+bookLink(a[0])+'">NCTB · ২০২৬ বই খুলুন →</a><a href="#search">পাঠ খুঁজুন →</a></div><p>সূচিতে সব অধ্যায় আছে। যেসব অংশের সহায়িকা প্রস্তুত, সেগুলোর নাম খুলে পড়তে পারবে।</p>'
+s+='<a class="line" href="#lines/'+g+'/'+b+'/1">মূল বই থেকে নির্বাচিত পাঠ · ইংরেজির নিচে বাংলা →</a><a href="#import/'+g+'">নিজের দ্বিভাষিক পাঠ যোগ করুন</a>'
 if(g===6&&['Writing','Grammar'].includes(k))s+='<a class="line" href="paper6.html">দ্বিতীয় পত্র · ৫০ নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
 if(g>=7&&k!=='Reading')s+='<a class="line" href="second'+Math.min(9,g)+'.html">দ্বিতীয় পত্র · '+(g>=9?'১০০':'৫০')+' নম্বরের অনুশীলন<small>প্রশ্ন, উত্তর ও মূল্যায়ন</small></a>'
 if(g===7&&k==="Reading")s+='<a class="line" href="paper7.html">প্রথম পত্র · ১০০ নম্বরের অনুশীলন<small>৩ ঘণ্টা · প্রশ্নপত্র, উত্তর ও মূল্যায়ন</small></a>'
@@ -92,11 +93,12 @@ function rulePanel(r){
 function study(r){
 let a=applicable(r.k),idx=a.indexOf(r),next=a[idx+1],isR=!!r.words,isW=r.k==='Writing'
 let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্রেণি　 /　 '+r.k+'</a><div class="tools">'+button('A− / A+','size')+button('ফোকাস','focus')+button('প্রিন্ট','print')+'</div></div>'+head((r.lesson||r.topic)+'　 /　 2026',r.title)+'<div class="tabs"><a class="now" href="#'+r.k+'">পাঠসূচি</a>'+button(isR?'শব্দার্থ':'নিয়ম','jump','first')+button(isW?'মডেল':'বুঝে পড়ি','jump','meaning')+button('অনুশীলন','jump','exercise')+'</div><div class="reader"><article><section id="first">'
+ s+=readerLink(r)
  if(isR){
  s+=chapterNav(r)+(r.guide?'<p class="source"><b>এই পাঠে শিখব</b><br>'+r.guide[0]+'</p><h3>আগে ভাবো</h3>'+r.guide[1]+'<p>বইয়ের পৃষ্ঠা '+r.guide[4]+'–'+r.guide[5]+' · নিজস্ব সহায়িকা</p>':'')
- s+='<div class="cap">01　 /　 Vocabulary</div><h2>পড়ার আগে শব্দগুলো শিখি</h2><small>বাংলা উচ্চারণ আনুমানিক। শুনতে ডিভাইসের কণ্ঠ ব্যবহার করা হয়।</small>'+r.words.map((_,i)=>wordRow(r,i)).join('')+'<details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">02　 /　 Read in your textbook</div><h2>'+r.lesson+'</h2><p class="source">'+source(r)+'<br>মূল লেখা পুনঃপ্রকাশের অনুমতি মেলেনি। বইয়ের চিহ্নিত অংশটি পড়ে নাও।</p><a class="btn noprint" target="_blank" rel="noopener noreferrer" href="'+bookLink(r)+'">বই খুলে পড়ি →</a>'+(r.a.includes('Listening')?'<p>নিচের কাজটি স্বাধীন চর্চা।</p>':'')+(r.reading?'<h3>নিজে পড়ি · মৌলিক অনুশীলন</h3><p lang="en">'+esc(r.reading)+'</p>':'')+'<details open><summary>বাংলা ব্যাখ্যা</summary><p>'+r.bn+'</p></details><p><b>বইয়ের কাজ</b><br>'+r.task+'</p></section><section id="exercise"><div class="cap">03　 /　 Check understanding</div><p class="serif">'+r.qa[0]+'</p>'+r.qa[1]+'<details><summary>নমুনা উত্তর</summary><p lang="en">'+r.qa[2]+'</p>'+r.qa[3]+'</details>'
+ s+='<div class="cap">01　 /　 Vocabulary</div><h2>পড়ার আগে শব্দগুলো শিখি</h2><small>বাংলা উচ্চারণ আনুমানিক। শুনতে ডিভাইসের কণ্ঠ ব্যবহার করা হয়।</small>'+r.words.map((_,i)=>wordRow(r,i)).join('')+'<details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">02　 /　 Read in your textbook</div><h2>'+r.lesson+'</h2><p class="source">'+source(r)+'<br>বইয়ের চিহ্নিত অংশটি পড়ে নাও।</p><a class="btn noprint" target="_blank" rel="noopener noreferrer" href="'+bookLink(r)+'">বই খুলে পড়ি →</a>'+(r.a.includes('Listening')?'<p>নিচের কাজটি স্বাধীন চর্চা।</p>':'')+(r.reading?practiceLines(r):'<details open><summary>বাংলা ব্যাখ্যা</summary><p>'+r.bn+'</p></details>')+'<p><b>বইয়ের কাজ</b><br>'+r.task+'</p></section><section id="exercise"><div class="cap">03　 /　 Check understanding</div><p class="serif">'+r.qa[0]+'</p>'+r.qa[1]+'<details><summary>নমুনা উত্তর</summary><p lang="en">'+r.qa[2]+'</p>'+r.qa[3]+'</details>'
  }else{
- s+='<span class="tag">'+r.topic+'</span>'+writingContext(r)+'<h2>'+(isW?'লেখার পরিকল্পনা':'নিয়মটি বোঝো')+'</h2><p>'+r.bn+'</p><details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','repeat',wordKey(r,0))+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">Original '+(isW?'model':'example')+'</div><p class="serif" lang="en">'+esc(r.en).replaceAll('\n','<br>')+'</p><p class="note">'+r.tr+'</p>'+rulePanel(r)+button('উদাহরণ শুনি','voice',r.id)+button('থামাও','stop')+'</section><section id="exercise"><h2>এবার নিজে করো</h2>'
+ s+='<span class="tag">'+r.topic+'</span>'+writingContext(r)+'<h2>'+(isW?'লেখার পরিকল্পনা':'নিয়মটি বোঝো')+'</h2><p>'+r.bn+'</p><details class="noprint"><summary>শুনে বলি · Speaking</summary><p>একটি উদাহরণ শুনে লেখাটি আড়াল করে বলো। এবার বাক্যের একটি তথ্য বদলে আবার বলো।</p>'+button('প্রথম বাক্য শুনি','voice',r.id)+button('শোনা থামাই','stop')+'<label><input type="checkbox"> প্রথমে ধীরে, তারপর স্বাভাবিক গতিতে বলেছি</label><label><input type="checkbox"> শব্দের শেষ ধ্বনিটি মিলিয়ে দেখেছি</label><small>নিজে যাচাই করো। মাইক্রোফোন বা রেকর্ডিং লাগে না।</small></details></section><section id="meaning"><div class="cap">Original '+(isW?'model':'example')+'</div><p class="serif" lang="en">'+esc(r.en).replaceAll('\n','<br>')+'</p><p class="note">'+r.tr+'</p>'+rulePanel(r)+button('উদাহরণ শুনি','voice',r.id)+button('থামাও','stop')+'</section><section id="exercise"><h2>এবার নিজে করো</h2>'
  }
  if(isW)s+='<p class="serif">'+r.task+'</p><label>খসড়া · এই ডিভাইসে রাখার জন্য সেভ করো।<textarea id="journal">'+esc(state.notes?.[r.id]||'')+'</textarea></label><output id="wc"></output>'+button('খসড়া রাখুন','note',r.id,'btn')+'<h3>নিজে যাচাই করো</h3>'+['মূল প্রশ্নের উত্তর দিয়েছি','ভাবগুলো সাজিয়েছি','কর্তা ও ক্রিয়া মিলেছে','সঠিক শব্দ ব্যবহার করেছি','বানান ও যতিচিহ্ন দেখেছি'].map(x=>'<label><input type="checkbox"> '+x+'</label>').join('')+'<a href="/classroom/">শিক্ষকের দেওয়া কাজ জমা দিতে ক্লাসরুমে যাও →</a>'
  else s+='<p>'+bn(r.q.length)+'টি প্রশ্ন · উত্তর দেওয়ার পরে ব্যাখ্যা দেখবে।</p>'+button('কুইজ শুরু করুন →','take',r.id,'btn')+'<details><summary>অনুশীলনের প্রশ্ন প্রিন্ট করুন</summary><ol>'+r.q.map(q=>'<li>'+q[0]+'<br>'+shuffle(q[1]).join(' / ')+'</li>').join('')+'</ol>'+button('প্রিন্ট','print')+'</details>'
@@ -106,11 +108,15 @@ let s='<div class="between"><a href="#'+r.k+'">← '+names[state.g-6]+' শ্�
  state.resume=r.id;save();show(s,r.title)
 }
 function studio(){
-let [p,x,y]=location.hash.slice(1).split('/');p=p||'home';nav(p);document.body.classList.remove('focus');window.speechSynthesis?.cancel()
-if(grades.includes(+x)&&['home','class','Reading','Grammar','Writing','words','road','lab'].includes(p)){state.g=+x;save()}
+let [p,x,y,z]=location.hash.slice(1).split('/');p=p||'home';nav(p);document.body.classList.remove('focus');window.speechSynthesis?.cancel()
+if(grades.includes(+x)&&['home','class','Reading','Grammar','Writing','words','road','lab','lines','duel','recall','import'].includes(p)){state.g=+x;save()}
 let r=course.find(t=>t.id===x)
 endLab()
 document.body.classList.toggle('noMotion',!!state.still)
+if(p==='lines')return bookShelf(state.g,y,z)
+if(p==='duel')return duel(state.g)
+if(p==='recall')return recall(state.g)
+if(p==='import')return pairImport(state.g)
 if(p==='road')return roadmap(+y===2?2:1)
 if(p==='lab')return lab()
 if(p==='home'||p==='workspace'||p==='classes')return home()
@@ -119,7 +125,7 @@ if(['Reading','Grammar','Writing'].includes(p))return explorer(p)
 if(p==='study'&&r){state.g=y==='10'&&r.g===9?10:r.g;nav(r.k);return study(r)}
 if(p==='words'){
 let ts=applicable('Reading')
-return show(gradeStrip('words')+'<h1>Vocabulary Lab</h1><p>শব্দ শুনে বলো। অর্থ মনে রাখার জন্য পাঠের সঙ্গে মিলিয়ে দেখো।</p>'+ts.map((t,j)=>'<details '+(!j?'open':'')+'><summary>'+t.title+' · '+t.words.length+'</summary>'+t.words.map((_,i)=>wordRow(t,i)).join('')+button('কুইজ','take',t.id)+'</details>').join('')+head('Extra','অতিরিক্ত চর্চা')+here()[0].words.map(word).join(''),'Vocabulary Lab')}
+return show(gradeStrip('words')+'<h1>Vocabulary Lab</h1><a class="line" href="#recall/'+state.g+'">বিরতি দিয়ে শব্দ মনে করি →</a><p>শব্দ শুনে বলো। অর্থ মনে রাখার জন্য পাঠের সঙ্গে মিলিয়ে দেখো।</p>'+ts.map((t,j)=>'<details '+(!j?'open':'')+'><summary>'+t.title+' · '+t.words.length+'</summary>'+t.words.map((_,i)=>wordRow(t,i)).join('')+button('কুইজ','take',t.id)+'</details>').join('')+head('Extra','অতিরিক্ত চর্চা')+here()[0].words.map(word).join(''),'Vocabulary Lab')}
 if(p==='search'){show('<h1>পাঠ ও শব্দ খুঁজুন</h1><label>বাংলা বা ইংরেজিতে লিখুন<input id="lookup" type="search" autocomplete="off"></label><div id="hits" class="panel"></div>','Search');$('#lookup').oninput=lookup;return lookup()}
 if(p==='me'){render();let saved=allTerms.filter(t=>state.terms?.[wordKey(t.r,t.i)]);let recent=course.find(t=>t.id===state.resume)
 main.insertAdjacentHTML('afterbegin','<section class="panel"><div class="cap">This device</div><h2>নিজের পাঠ</h2>'+(recent?row(recent):'প্রথমে একটি পাঠ খোলো।')+'<p>কুইজ সম্পন্ন · '+Object.keys(state.done||{}).length+'</p><a href="/classroom/">ক্লাসের কাজ ও ফল →</a>　<a href="/classroom/scores">★ আমার স্কোর →</a>'+course.filter(t=>state.pins?.[t.id]).map(row).join('')+'<details><summary>বইয়ের শব্দ · '+saved.length+'</summary>'+(saved.length?button('শব্দ ঝালাই করি','revisit'):'')+saved.map(t=>wordRow(t.r,t.i)).join('')+'</details></section>');return}
@@ -141,6 +147,12 @@ main.addEventListener('click',ev=>{
  const due=allTerms.filter(t=>state.terms?.[wordKey(t.r,t.i)])
  if(!due.length)return studio()
  return start('শব্দ ঝালাই',shuffle(due).map(({r,i,w})=>[w[0],r.words.map(v=>v[2]),w[2],w[4]+' · '+w[2]]))
+ }
+ if(act==='readLine')say(b.closest('.pairLine').querySelector('[lang=en]').textContent)
+ if(act==='maskBn'){
+  const hidden=b.closest('.parallelBook').classList.toggle('hideBn')
+  b.setAttribute('aria-pressed',String(hidden))
+  b.textContent=hidden?'বাংলা দেখাই':'বাংলা আড়াল করি'
  }
  if(act==='repeat')say(allTerms.find(t=>wordKey(t.r,t.i)===v).w[4])
  if(act==='sound')say(allTerms.find(t=>wordKey(t.r,t.i)===v).w[0])

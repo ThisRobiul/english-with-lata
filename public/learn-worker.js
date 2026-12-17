@@ -1,6 +1,6 @@
-const cacheId='lota-learning-orbit-5'
+const cacheId='lota-learning-orbit-6'
 const root=self.registration.scope
-const safe=['offline.html','lota-star.svg','wings.svg','still.svg','lota.css','app192.png','app512.png','mask512.png'].map(n=>new URL(n,root).href)
+const safe=['index.html','offline.html','data.js','books.js','syllabus.js','course.js','practice.js','road.js','parallel.js','reader.js','studio.js','learn.webmanifest','paper6.html','paper7.html','paper8.html','paper9.html','second7.html','second8.html','second9.html','lota-star.svg','wings.svg','still.svg','lota.css','app192.png','app512.png','mask512.png'].map(n=>new URL(n,root).href)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheId)
  for(const url of safe){
