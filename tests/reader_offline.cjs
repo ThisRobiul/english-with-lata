@@ -21,6 +21,9 @@ async function run(){
  await assert.rejects(get(root+'texts/C08_EFT/99.json'))
  assert.equal((await get(root)).url,root+'index.html')
  assert.equal((await get(root+'parallel.js')).url,root+'parallel.js')
+ for(const name of ['paper6.html','paper6.js','lotamark.svg','paper7.html','paper8.html','paper9.html','second7.html','second8.html','second9.html']){
+  assert.equal((await get(root+name)).url,root+name)
+ }
  for(const u of ['account','notes','texts/C08_EFT/11.json?user=1','folios/C08_EFT/session.key'])assert.equal(get(root+u),undefined)
  assert.equal(get(root+'parallel.js','POST'),undefined)
  assert.equal(get(new URL('/classroom/login',root).href),undefined)
