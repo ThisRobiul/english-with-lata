@@ -1,6 +1,7 @@
-const cacheId='lota-learning-orbit-18'
+const edition='lota-learning-orbit-18'
+const cacheId=edition+'-papers1'
 const root=self.registration.scope
-const safe=['index.html','offline.html','data.js','books.js','syllabus.js','course.js','practice.js','road.js','parallel.js','reader.js','studio.js','learn.webmanifest','paper6.html','paper7.html','paper8.html','paper9.html','second7.html','second8.html','second9.html','lota-star.svg','wings.svg','still.svg','lota.css','app192.png','app512.png','mask512.png'].map(n=>new URL(n,root).href)
+const safe=['index.html','offline.html','data.js','books.js','syllabus.js','course.js','practice.js','road.js','parallel.js','reader.js','studio.js','learn.webmanifest','paper6.html','paper6.js','lotamark.svg','paper7.html','paper8.html','paper9.html','second7.html','second8.html','second9.html','lota-star.svg','wings.svg','still.svg','lota.css','app192.png','app512.png','mask512.png'].map(n=>new URL(n,root).href)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheId)
  for(const url of safe){
@@ -23,7 +24,7 @@ self.addEventListener('fetch',e=>{
  const path=r.url.slice(root.length)
  if(!/^(?:texts\/C0(?:6|7|8|910)_(?:EFT|GC)\/\d+\.json|folios\/C0(?:6|7|8|910)_(?:EFT|GC)\/\d+(?:-sm)?\.webp)$/.test(path))return
  e.respondWith((async()=>{
-  const store=await caches.open(cacheId+'-books')
+  const store=await caches.open(edition+'-books')
   const hit=await store.match(r.url)
   if(hit)return hit
   const res=await fetch(r.url,{credentials:'omit',redirect:'error'})
