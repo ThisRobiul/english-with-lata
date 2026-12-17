@@ -2711,3 +2711,420 @@ c. What does she/he do?|c. তিনি কী করেন?
 d. Why is she/he famous?|d. তিনি কেন বিখ্যাত?
 e. What aspect of her/his personality do you appreciate the most?|e. তাঁর ব্যক্তিত্বের কোন দিকটি তুমি সবচেয়ে বেশি পছন্দ করো?
 f. What can you do for her/him?|f. তুমি তাঁর জন্য কী করতে পারো?
+@113
+Unit Nine|নবম ইউনিট
+Things That Have Changed Our Lives|যেসব জিনিস আমাদের জীবন বদলে দিয়েছে
+After we have studied this unit, we will be able to|এই ইউনিটটি পড়ার পর আমরা যা করতে পারব
+ask and answer questions|প্রশ্ন করতে ও উত্তর দিতে
+participate in short dialogues and conversations on familiar topics|পরিচিত বিষয়ে সংক্ষিপ্ত সংলাপ ও কথোপকথনে অংশ নিতে
+read aloud texts with proper sounds, stress and intonation|সঠিক উচ্চারণ, শব্দে যথাযথ জোর ও কণ্ঠস্বরের ওঠানামা বজায় রেখে জোরে পড়তে
+read and understand text materials|লেখা পড়ে বুঝতে
+write answers to questions|প্রশ্নের উত্তর লিখতে
+write short paragraphs|ছোট অনুচ্ছেদ লিখতে
+@114
+Lesson 1: The Wheel|পাঠ ১। চাকা
+Keywords: circular, rotate, axis, propeller, turbine, mobility, journey (v) vehicle, invention, civilisation|মূল শব্দ — বৃত্তাকার, ঘোরা, অক্ষ, প্রপেলার, টারবাইন, চলনক্ষমতা, ভ্রমণ করা, যানবাহন, উদ্ভাবন, সভ্যতা।
+A. Look at the pictures and say which one is easier to move and why:|A. ছবিগুলো দেখে বলো, কোনটি সরানো সহজ আর কেন।
+B. Read the text and answer the following questions:|B. লেখাটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও।
+Human beings have invented many important things so far.|মানুষ এ পর্যন্ত অনেক গুরুত্বপূর্ণ জিনিস উদ্ভাবন করেছে।
+They have brought great civilization to the world through these inventions.|এসব উদ্ভাবনের মাধ্যমে মানুষ পৃথিবীতে মহান সভ্যতা গড়ে তুলেছে।
+Do you know which invention is the greatest?|তুমি কি জানো কোন উদ্ভাবনটি সবচেয়ে বড়?
+It is ‘the wheel’.|সেটি হলো ‘চাকা’।
+A wheel is a circular object.|চাকা একটি বৃত্তাকার বস্তু।
+It can rotate around its axis and help easy movement of things across a surface.|এটি নিজের অক্ষের চারপাশে ঘুরতে পারে এবং কোনো তলের ওপর দিয়ে সহজে জিনিসপত্র সরাতে সাহায্য করে।
+The wheels are, in fact, everywhere.|আসলে চাকা সর্বত্রই আছে।
+They are on our cars, trains, planes, wagons and so on.|আমাদের গাড়ি, ট্রেন, উড়োজাহাজ, মালগাড়ি ইত্যাদিতে চাকা আছে।
+Besides, they are on most of the factory and farm equipments.|এ ছাড়া কলকারখানা ও খামারের বেশির ভাগ যন্ত্রপাতিতেও চাকা আছে।
+Fans, propellers, turbines are also other types of wheels.|পাখা, প্রপেলার আর টারবাইনও অন্য ধরনের চাকা।
+So, the wheel is very important.|তাই চাকা খুবই গুরুত্বপূর্ণ।
+We cannot imagine modern life without wheels.|চাকা ছাড়া আধুনিক জীবন কল্পনা করা যায় না।
+But do we know exactly who made the first wheel?|কিন্তু প্রথম চাকাটি ঠিক কে তৈরি করেছিলেন, তা কি আমরা জানি?
+@115
+Questions:|প্রশ্নাবলি
+1. What is a wheel?|১. চাকা কী?
+2. What can a wheel do?|২. চাকা কী করতে পারে?
+3. Where can you find wheels?|৩. কোথায় কোথায় চাকা দেখতে পাও?
+C. Fill in the blanks with appropriate words from the box.|C. বাক্স থেকে উপযুক্ত শব্দ বেছে নিয়ে শূন্যস্থান পূরণ করো।
+There are more words than necessary:|প্রয়োজনের চেয়ে বেশি শব্দ দেওয়া আছে।
+difficult • much • circular • important • heavy • first|কঠিন • অনেক • বৃত্তাকার • গুরুত্বপূর্ণ • ভারী • প্রথম
+Although the wheel is a very (a) ____ invention, the history of its origin is unknown.|চাকা খুবই (a) ____ একটি উদ্ভাবন হলেও এর উৎপত্তির ইতিহাস অজানা।
+Experts guess that the first wheel was developed from a circular object.|বিশেষজ্ঞদের ধারণা, একটি বৃত্তাকার বস্তু থেকে প্রথম চাকা তৈরি হয়েছিল।
+The early man observed that a huge piece of stone could be rolled easily if it was (b) ____ in shape.|আদিম মানুষ লক্ষ করেছিল, বিশাল এক টুকরো পাথরের আকৃতি (b) ____ হলে তা সহজেই গড়ানো যায়।
+Similarly, a heavy tree-trunk is (c) ____ to carry; but it can be rolled away with less effort.|একইভাবে ভারী গাছের গুঁড়ি বয়ে নেওয়া (c) ____, অথচ কম পরিশ্রমেই তা গড়িয়ে নেওয়া যায়।
+Even, a gigantic tree-trunk can be moved easily using other small and round trunks as rollers under it.|এমনকি বিশাল গাছের গুঁড়ির নিচে ছোট ছোট গোল গুঁড়ি বেলনের মতো ব্যবহার করে সহজেই তা সরানো যায়।
+Thus, early man took advantage of rolling objects and developed the (d) ____ wheel.|এভাবে আদিম মানুষ গড়িয়ে চলা বস্তুর সুবিধা কাজে লাগিয়ে (d) ____ চাকা তৈরি করে।
+Apart from its mechanical advantage, a wheel’s mobility has contributed (e) ____ to the civilisation.|যান্ত্রিক সুবিধা ছাড়াও চাকার চলনক্ষমতা সভ্যতায় (e) ____ অবদান রেখেছে।
+D. Make as many correct sentences as you can using the substitution table.|D. সারণি থেকে বিভিন্ন অংশ মিলিয়ে যত বেশি সম্ভব শুদ্ধ বাক্য তৈরি করো।
+In the third column there are more items than necessary:|তৃতীয় কলামে প্রয়োজনের চেয়ে বেশি অংশ দেওয়া আছে।
+1. The wheel / 2. A plain wheel / 3. It / 4. A propeller|১. চাকা / ২. একটি সাধারণ চাকা / ৩. এটি / ৪. একটি প্রপেলার
+is / has / rotates|হলো / আছে বা করেছে / ঘোরে
+a type of wheel.|এক ধরনের চাকা।
+around its axis.|নিজের অক্ষের চারপাশে।
+one of the simplest machines.|সবচেয়ে সরল যন্ত্রগুলোর একটি।
+wheels on vehicles and machines.|যানবাহন ও যন্ত্রপাতিতে চাকা।
+helped in rapid progress of civilisation.|সভ্যতার দ্রুত অগ্রগতিতে সাহায্য করেছে।
+E. Have you ever travelled by bus or car?|E. তুমি কি কখনো বাসে বা গাড়িতে ভ্রমণ করেছ?
+Do you have any experience of what happens if one wheel falls flat.|একটি চাকার হাওয়া বেরিয়ে গেলে কী ঘটে, সে অভিজ্ঞতা কি তোমার আছে?
+If yes, give a description of your experience.|থাকলে তোমার অভিজ্ঞতার বর্ণনা দাও।
+If no, imagine such a situation, and write a paragraph on it.|না থাকলে এমন একটি পরিস্থিতি কল্পনা করে তা নিয়ে অনুচ্ছেদ লেখো।
+@116
+Lesson 2: The History of the Wheel|পাঠ ২। চাকার ইতিহাস
+Keywords: invent, valley, ancient, further, pioneer, warfare|মূল শব্দ — উদ্ভাবন করা, উপত্যকা, প্রাচীন, আরও, অগ্রদূত, যুদ্ধবিগ্রহ।
+A. Look at the following pictures of wheels.|A. নিচে চাকার ছবিগুলো দেখো।
+They existed in different ages in history.|ইতিহাসের বিভিন্ন যুগে এগুলোর প্রচলন ছিল।
+Discuss with your partner and put ordinal numbers under them (in spelling, such as 'first', 'second', etc.,) beginning from the ancient to the modern times.|সঙ্গীর সঙ্গে আলোচনা করে প্রাচীন থেকে আধুনিক সময়ের ক্রম অনুসারে ছবিগুলোর নিচে বানান করে ক্রমবাচক সংখ্যা লেখো, যেমন ‘first’, ‘second’ ইত্যাদি।
+B. Read the following dialogue between the English teacher, Mr Ramis and a student Rubina:|B. ইংরেজির শিক্ষক মি. রামিস ও ছাত্রী রুবিনার নিচের সংলাপটি পড়ো।
+Mr. Ramis: You know that the invention of the wheel has helped to create a new civilisation.|মি. রামিস — তুমি জানো, চাকার উদ্ভাবন নতুন এক সভ্যতা গড়ে তুলতে সাহায্য করেছে।
+But do you know who first used wheels?|কিন্তু কারা প্রথম চাকা ব্যবহার করেছিল জানো কি?
+Rubina: No, teacher.|রুবিনা — না, স্যার।
+But I guess it may be the Greeks.|তবে আমার ধারণা, তারা হয়তো গ্রিক ছিল।
+Mr. Ramis: The Greeks were pioneers in many things.|মি. রামিস — গ্রিকরা অনেক বিষয়ে অগ্রদূত ছিল।
+But in this case, however, the Mesopotamians were the first.|তবে এ ক্ষেত্রে প্রথম ছিল মেসোপটেমিয়ার মানুষ।
+The oldest ever wheel was discovered in Mesopotamia.|এ পর্যন্ত পাওয়া সবচেয়ে পুরোনো চাকাটি মেসোপটেমিয়ায় আবিষ্কৃত হয়।
+It was in 3500 B.C.|সেটি খ্রিষ্টপূর্ব ৩৫০০ সালের।
+Rubina: Where is Mesopotamia?|রুবিনা — মেসোপটেমিয়া কোথায়?
+Mr. Ramis: Well, Mesopotamia was in ancient Iraq.|মি. রামিস — মেসোপটেমিয়া ছিল প্রাচীন ইরাকে।
+It was along the valley of the rivers Tigris and Euphrates.|টাইগ্রিস ও ইউফ্রেটিস নদীর উপত্যকাজুড়ে ছিল এর অবস্থান।
+After the Mesopotamians, the wheel was further improved by the Egyptians.|মেসোপটেমীয়দের পর মিশরীয়রা চাকার আরও উন্নতি সাধন করে।
+They first made wheels with spokes.|তারাই প্রথম শলাকাযুক্ত চাকা তৈরি করে।
+Then they used them on chariots around 2000 B.C.|তারপর খ্রিষ্টপূর্ব ২০০০ সালের দিকে তারা রথে সেসব চাকা ব্যবহার করে।
+Rubina: So the wheel travelled to Egypt from Mesopotamia?|রুবিনা — তাহলে মেসোপটেমিয়া থেকে চাকা মিশরে পৌঁছেছিল?
+@117
+Mr. Ramis : Exactly.|মি. রামিস — ঠিক তাই।
+But it travelled eastwards too.|তবে চাকা পূর্ব দিকেও গিয়েছিল।
+Wheels reached the Indus valley by 3000 B.C.|খ্রিষ্টপূর্ব ৩০০০ সালের মধ্যে সিন্ধু উপত্যকায় চাকা পৌঁছে যায়।
+But chariots with spoked wheels were made in ancient India in around 1500 B.C.|কিন্তু প্রাচীন ভারতে শলাকাযুক্ত চাকার রথ তৈরি হয় খ্রিষ্টপূর্ব ১৫০০ সালের দিকে।
+They were used for war, hunting and racing.|এসব রথ যুদ্ধ, শিকার ও দৌড় প্রতিযোগিতায় ব্যবহার করা হতো।
+Rubina : What about the Greeks, teacher?|রুবিনা — আর গ্রিকদের কী খবর, স্যার?
+Didn’t they use wheels?|তারা কি চাকা ব্যবহার করত না?
+Mr. Ramis : They definitely did.|মি. রামিস — অবশ্যই করত।
+In 1500 B.C, the Greeks too learnt the idea of wheel-making from the Egyptians.|খ্রিষ্টপূর্ব ১৫০০ সালে গ্রিকরাও মিশরীয়দের কাছ থেকে চাকা তৈরির ধারণা পায়।
+They also made further improvements on it.|তারাও চাকার আরও উন্নতি করে।
+Later, the Romans did the same too and produced a variety of wheeled vehicles.|পরে রোমানরাও একই কাজ করে এবং চাকার নানা রকম যানবাহন তৈরি করে।
+C. Read the statements below and say whether they are True or False.|C. নিচের বক্তব্যগুলো পড়ে সত্য না মিথ্যা বলো।
+If False, give the right answer:|মিথ্যা হলে সঠিক উত্তর দাও।
+1. The Greeks were the pioneers in developing spoked-wheels.|১. শলাকাযুক্ত চাকা তৈরির অগ্রদূত ছিল গ্রিকরা।
+2. The earliest wheel was discovered in 2000 B.C.|২. সবচেয়ে প্রাচীন চাকাটি খ্রিষ্টপূর্ব ২০০০ সালে আবিষ্কৃত হয়।
+3. The Egyptians first used wheels on chariots.|৩. মিশরীয়রা প্রথম রথে চাকা ব্যবহার করে।
+4. The Romans first used wheeled chariots for warfare.|৪. রোমানরা প্রথম যুদ্ধে চাকাযুক্ত রথ ব্যবহার করে।
+5. The ancient Indians used wheels before the ancient Romans did.|৫. প্রাচীন রোমানদের আগেই প্রাচীন ভারতীয়রা চাকা ব্যবহার করত।
+D. Look at the following map of the ancient river-valley civilisations, their locations in the map, and how they are related to wheels.|D. নিচের মানচিত্রে প্রাচীন নদী উপত্যকার সভ্যতাগুলো, তাদের অবস্থান আর চাকার সঙ্গে তাদের সম্পর্ক দেখো।
+Discuss with your partner:|সঙ্গীর সঙ্গে আলোচনা করো।
+The Four Old-World River Valley Cultures|পুরাতন বিশ্বের চারটি নদী উপত্যকার সংস্কৃতি
+Egypt — The Nile|মিশর — নীল নদ
+Mesopotamia — Tigris & Euphrates|মেসোপটেমিয়া — টাইগ্রিস ও ইউফ্রেটিস
+India — Indus & Ganges|ভারত — সিন্ধু ও গঙ্গা
+Bay of Bengal|বঙ্গোপসাগর
+Shang China — Yellow R.|শাং যুগের চীন — পীত নদী
+Yangzi|ইয়াংসি
+@118
+E. Listen to the text carefully and complete the following sentences with appropriate words:|E. লেখাটি মন দিয়ে শোনো এবং উপযুক্ত শব্দ দিয়ে নিচের বাক্যগুলো সম্পূর্ণ করো।
+U9, L2 E — Listening text: 10|ইউনিট ৯, পাঠ ২, অংশ E — শ্রবণপাঠ ১০
+1. Shang China lies ____ the far east of India.|১. শাং যুগের চীন ভারতের সুদূর পূর্বে ____ অবস্থিত।
+2. The Indus and Ganges valley is ____ the middle.|২. সিন্ধু ও গঙ্গা উপত্যকা মাঝ ____ অবস্থিত।
+3. The Tigris and Euphrates valley lies ____ the Nile and the Indus-Ganges.|৩. টাইগ্রিস ও ইউফ্রেটিস উপত্যকা নীল নদ আর সিন্ধু-গঙ্গা উপত্যকার ____ অবস্থিত।
+4. The Ganges flows ____ the north of India.|৪. গঙ্গা ভারতের উত্তরাঞ্চল ____ প্রবাহিত হয়।
+5. The Bay of Bengal is ____ the east coast of India.|৫. বঙ্গোপসাগর ভারতের পূর্ব উপকূলের ____ অবস্থিত।
+F. Discuss in pairs and make as many ‘Wh’ questions as you can from the given answers below.|F. জোড়ায় আলোচনা করে নিচের উত্তরগুলো থেকে যত বেশি সম্ভব ‘Wh’ প্রশ্ন তৈরি করো।
+First one is done for you:|প্রথমটি তোমাদের জন্য করে দেওয়া হয়েছে।
+1. i) Where does Mesopotamia lie?|১. i) মেসোপটেমিয়া কোথায় অবস্থিত?
+ii) Which countries does Mesopotamia lie between?|ii) মেসোপটেমিয়া কোন কোন দেশের মাঝখানে অবস্থিত?
+Ans. Mesopotamia lies between India and Egypt.|উত্তর। মেসোপটেমিয়া ভারত ও মিশরের মাঝখানে অবস্থিত।
+2. Ans. The Tigris and Euphrates run on the west of Mesopotamia.|২. উত্তর। টাইগ্রিস ও ইউফ্রেটিস মেসোপটেমিয়ার পশ্চিম পাশ দিয়ে প্রবাহিত হয়।
+G. Write a paragraph on the history of the wheel.|G. চাকার ইতিহাস নিয়ে একটি অনুচ্ছেদ লেখো।
+Take your cues from the dialogue in section B:|B অংশের সংলাপ থেকে ধারণা নাও।
+@119
+Lesson 3: The Fastest Wheel on Earth|পাঠ ৩। পৃথিবীর দ্রুততম চাকা
+Keywords: high-speed, record-breaking, network expand, conventional, unconventional, magnetic trainset|মূল শব্দ — উচ্চগতির, রেকর্ড ভঙ্গকারী, সংযোগব্যবস্থা, সম্প্রসারিত করা, প্রচলিত, অপ্রচলিত, চৌম্বকীয় ট্রেনসেট।
+A. Look at the picture of the fastest train on earth and talk about it with your partner:|A. পৃথিবীর দ্রুততম ট্রেনের ছবিটি দেখো এবং সঙ্গীর সঙ্গে এ নিয়ে কথা বলো।
+B. Read the text and answer the following questions:|B. লেখাটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও।
+The TGV (Train a Grande Vitesse, meaning high-speed train) is France's high-speed rail service.|টিজিভি (ত্রাঁ আ গ্রঁদ ভিতেস, অর্থ উচ্চগতির ট্রেন) ফ্রান্সের উচ্চগতির রেলসেবা।
+It started in the 1970s.|এর সূচনা হয় ১৯৭০-এর দশকে।
+Originally, it was powered by gas turbines.|প্রথমে এটি গ্যাস টারবাইনে চলত।
+But in 1973, the TGV was changed into electric trains.|কিন্তু ১৯৭৩ সালে টিজিভিকে বিদ্যুৎচালিত ট্রেনে রূপান্তর করা হয়।
+The TGV service first started between Paris and Lyon in 1981.|১৯৮১ সালে প্যারিস ও লিয়ঁর মধ্যে প্রথম টিজিভি সেবা চালু হয়।
+Later, the network connected other cities in France with Paris.|পরে এই রেলপথে ফ্রান্সের অন্যান্য শহরও প্যারিসের সঙ্গে যুক্ত হয়।
+A TGV test train set the world record for the fastest conventional wheeled train on 3 April 2007.|২০০৭ সালের ৩ এপ্রিল একটি পরীক্ষামূলক টিজিভি ট্রেন প্রচলিত চাকাযুক্ত দ্রুততম ট্রেনের বিশ্বরেকর্ড গড়ে।
+It reached the speed of 574.8 km/h (357.2 m/h) on the test run.|পরীক্ষামূলক যাত্রায় এর গতি ঘণ্টায় ৫৭৪.৮ কিলোমিটারে (৩৫৭.২ মাইল) পৌঁছায়।
+But the regular TGV trains operate at the highest speed of 320 km/h (200 m/h).|তবে নিয়মিত টিজিভি ট্রেনগুলো ঘণ্টায় সর্বোচ্চ ৩২০ কিলোমিটার (২০০ মাইল) গতিতে চলে।
+It is the present world record of speed of a conventional commercial train.|পাঠ্যবইয়ের বর্ণনা অনুযায়ী, প্রচলিত বাণিজ্যিক ট্রেনের গতির তৎকালীন বিশ্বরেকর্ড এটি।
+The Bullet Train is the network of high-speed train service in Japan.|বুলেট ট্রেন জাপানের উচ্চগতির রেলসেবা নেটওয়ার্ক।
+It started operation in 1964 on a limited route.|১৯৬৪ সালে সীমিত পথে এর চলাচল শুরু হয়।
+But at present, most major cities of Japan come under the network.|তবে বর্তমানে জাপানের অধিকাংশ প্রধান শহরই এই নেটওয়ার্কের আওতায় রয়েছে।
+@120
+The Bullet Train runs at a maximum speed of 300 km/h (186 m/h).|বুলেট ট্রেন ঘণ্টায় সর্বোচ্চ ৩০০ কিলোমিটার (১৮৬ মাইল) গতিতে চলে।
+It plans to increase speed up to 320 km/h (200 m/ph).|এর গতি ঘণ্টায় ৩২০ কিলোমিটার (২০০ মাইল) পর্যন্ত বাড়ানোর পরিকল্পনা রয়েছে।
+In 2003, Japan set the world record for unconventional magnetic trainsets.|২০০৩ সালে জাপান অপ্রচলিত চৌম্বকীয় ট্রেনসেটের বিশ্বরেকর্ড গড়ে।
+In a test run, the speed was 581 km/h.|পরীক্ষামূলক চলাচলে এর গতি ছিল ঘণ্টায় ৫৮১ কিলোমিটার।
+But it is not yet in regular commercial operation.|তবে তখনও এর নিয়মিত বাণিজ্যিক চলাচল শুরু হয়নি।
+The High-speed Rail|উচ্চগতির রেল
+The High-speed Rail service in China started operation on April 18, 2007.|চীনে উচ্চগতির রেলসেবা চালু হয় ২০০৭ সালের ১৮ এপ্রিল।
+Currently China has started building a high-speed passenger rail network.|লেখাটির সময়ে চীন উচ্চগতির যাত্রীবাহী রেল নেটওয়ার্ক নির্মাণ শুরু করেছে।
+It will be similar to French TGV or Japanese Bullet Trains.|এটি ফ্রান্সের টিজিভি বা জাপানের বুলেট ট্রেনের মতো হবে।
+The usual top speed of China’s conventional quick trains is 300 km/h (186 m/ph).|চীনের প্রচলিত দ্রুতগামী ট্রেনের স্বাভাবিক সর্বোচ্চ গতি ঘণ্টায় ৩০০ কিলোমিটার (১৮৬ মাইল)।
+Recently, China has set the world record of a speed of 487.3 km/h(303 m/ph).|পাঠ্যাংশে বলা হয়েছে, চীন সম্প্রতি ঘণ্টায় ৪৮৭.৩ কিলোমিটার (৩০৩ মাইল) গতির বিশ্বরেকর্ড গড়েছে।
+In 2011, this record was set by an unconventional magnetic trainset called the “Harmony Express”.|২০১১ সালে ‘হারমনি এক্সপ্রেস’ নামের একটি অপ্রচলিত চৌম্বকীয় ট্রেনসেট এ রেকর্ড গড়ে।
+This is the highest speed of an unconventional magnetic trainset in regular commercial operation.|পাঠ্যাংশ অনুসারে, নিয়মিত বাণিজ্যিকভাবে চলা অপ্রচলিত চৌম্বকীয় ট্রেনসেটের এটিই সর্বোচ্চ গতি।
+C. Read the above text in section B again.|C. B অংশের ওপরের লেখাটি আবার পড়ো।
+Now, discuss with your partner to fill in the blank slots in the following grid with the information about high-speed trains:|এবার সঙ্গীর সঙ্গে আলোচনা করে উচ্চগতির ট্রেনের তথ্য দিয়ে নিচের ছকের খালি ঘরগুলো পূরণ করো।
+Name of the country|দেশের নাম
+Name of the train/train network|ট্রেন বা রেল নেটওয়ার্কের নাম
+Year of introduction/start|প্রবর্তন বা যাত্রা শুরুর বছর
+Top speed of conventional train|প্রচলিত ট্রেনের সর্বোচ্চ গতি
+Top speed of unconventional train|অপ্রচলিত ট্রেনের সর্বোচ্চ গতি
+Holds world record for|যে বিষয়ে বিশ্বরেকর্ড রয়েছে
+D. Discuss in groups to decide which of the above three rail services you like best and why.|D. ওপরের তিনটি রেলসেবার মধ্যে কোনটি তোমাদের সবচেয়ে পছন্দ এবং কেন, তা দলে আলোচনা করে সিদ্ধান্ত নাও।
+Finally, write a paragraph and present it to the class:|সবশেষে একটি অনুচ্ছেদ লিখে শ্রেণিতে উপস্থাপন করো।
+@121
+E. Look at the following picture of a railway station in Bangladesh.|E. বাংলাদেশের একটি রেলস্টেশনের নিচের ছবিটি দেখো।
+Now work in pairs:|এবার জোড়ায় কাজ করো।
+Dhaka Airport Railway station|ঢাকা বিমানবন্দর রেলস্টেশন
+Name: Bangladesh Railway|নাম — বাংলাদেশ রেলওয়ে
+Headquarters: Dhaka|সদর দপ্তর — ঢাকা
+Zones: Eastern and Western|অঞ্চল — পূর্বাঞ্চল ও পশ্চিমাঞ্চল
+Numbers of stations: 498 (2019-2020); number of engines: 476; number of passenger carriages: 2016; number of wagons: 3221|স্টেশন ৪৯৮টি (২০১৯–২০২০), ইঞ্জিন ৪৭৬টি, যাত্রীবাহী বগি ২০১৬টি, মালবাহী ওয়াগন ৩২২১টি।
+Total length of railroad: 3600 kilometres; passengers transported annually: 90 million; total number of employees: 24727|রেলপথের মোট দৈর্ঘ্য ৩৬০০ কিলোমিটার, বছরে পরিবহন করা যাত্রী ৯ কোটি, মোট কর্মী ২৪৭২৭ জন।
+Nature of present operations: international (Dhaka-Various cities of India); inter-city; local|চলমান সেবার ধরন — আন্তর্জাতিক (ঢাকা থেকে ভারতের বিভিন্ন শহর), আন্তনগর ও স্থানীয়।
+F. Work in pairs.|F. জোড়ায় কাজ করো।
+Imagine your partner is a railway official and you are a reporter.|কল্পনা করো, তোমার সঙ্গী রেলওয়ের একজন কর্মকর্তা আর তুমি একজন প্রতিবেদক।
+You asked questions and the official gave the above information (section E) in answers.|তুমি প্রশ্ন করেছ আর কর্মকর্তা উত্তরে ওপরের তথ্যগুলো (E অংশ) দিয়েছেন।
+Discuss and write what the questions might be.|প্রশ্নগুলো কী হতে পারে তা আলোচনা করে লেখো।
+For example:|যেমন
+1. What is the official name of our rail service?|১. আমাদের রেলসেবার দাপ্তরিক নাম কী?
+2. Where is the headquarters of Bangladesh Railway?|২. বাংলাদেশ রেলওয়ের সদর দপ্তর কোথায়?
+Now continue...|এবার বাকিগুলো করো…
+@122
+Lesson 4: Taking off|পাঠ ৪। আকাশে ওড়া
+Keywords: endeavor, supersonic speed, revolution, aviation, ads, website neither, ground (v), sky’s the limit|মূল শব্দ ও বাগ্‌ধারা — প্রচেষ্টা, শব্দের চেয়ে বেশি গতি, বিপ্লব, বিমান চলাচল, বিজ্ঞাপন, ওয়েবসাইট, দুটির কোনোটিই নয়, উড্ডয়ন বন্ধ রাখা, সম্ভাবনা সীমাহীন।
+A. Look at the picture and discuss with your partner what it is and where you can find it:|A. ছবিটি দেখে সঙ্গীর সঙ্গে আলোচনা করো, এটি কী এবং কোথায় দেখা যায়।
+B. Read the text and answer the following questions:|B. লেখাটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও।
+Human beings conquered the distance on earth by discovering wheels.|চাকা আবিষ্কার করে মানুষ পৃথিবীর বুকে দূরত্ব জয় করেছিল।
+They endeavored further.|তাদের প্রচেষ্টা আরও এগিয়ে গেল।
+Then on December 17, 1903, the Wright brothers in America made the first experiment of flying in a plane.|এরপর ১৯০৩ সালের ১৭ ডিসেম্বর আমেরিকার রাইট ভ্রাতৃদ্বয় উড়োজাহাজে ওড়ার প্রথম পরীক্ষা চালান।
+In the experiment, a machine carried a man and rose above by its own power.|সেই পরীক্ষায় একটি যন্ত্র একজন মানুষকে নিয়ে নিজের শক্তিতে ওপরে উঠেছিল।
+The machine was called the ‘Wright Flyers’.|যন্ত্রটির নাম ছিল ‘রাইট ফ্লায়ার্স’।
+It flew naturally in a smooth speed, and finally landed without damage.|এটি স্বাভাবিকভাবে মসৃণ গতিতে উড়েছিল এবং শেষে অক্ষত অবস্থায় অবতরণ করেছিল।
+That was human being’s first real take-off.|সেটিই ছিল মানুষের প্রথম প্রকৃত উড্ডয়ন।
+And now, they have got a supersonic speed.|আর এখন মানুষ শব্দের চেয়েও বেশি গতি অর্জন করেছে।
+In a supersonic speed, something travels faster than sound!|সুপারসনিক গতিতে কোনো কিছু শব্দের চেয়েও দ্রুত চলে!
+So the sky’s the limit now!|তাই এখন সম্ভাবনার কোনো সীমা নেই!
+Modern aircraft companies are making revolutions in aviation technology.|আধুনিক উড়োজাহাজ নির্মাতা প্রতিষ্ঠানগুলো বিমান প্রযুক্তিতে বিপ্লব ঘটাচ্ছে।
+Boeing as well as Airbus is producing modern passenger airplanes.|বোয়িং ও এয়ারবাস উভয়েই আধুনিক যাত্রীবাহী উড়োজাহাজ তৈরি করছে।
+These planes fly very fast.|এসব বিমান খুব দ্রুত ওড়ে।
+Boeing 787 flies 950 km/h.|বোয়িং ৭৮৭ ঘণ্টায় ৯৫০ কিলোমিটার গতিতে ওড়ে।
+However, Airbus 350 is expected to fly at a speed of 945 km/h.|অন্যদিকে এয়ারবাস ৩৫০ ঘণ্টায় ৯৪৫ কিলোমিটার গতিতে উড়বে বলে আশা করা হচ্ছে।
+@123
+You find attractive ads on the websites of both Boeing and Airbus planes.|বোয়িং ও এয়ারবাস উভয়ের ওয়েবসাইটেই আকর্ষণীয় বিজ্ঞাপন দেখতে পাবে।
+Both have excellent features.|দুটিরই চমৎকার সব বৈশিষ্ট্য আছে।
+But in speed, neither could beat the Concorde.|কিন্তু গতির দিক থেকে কোনোটিই কনকর্ডকে হারাতে পারেনি।
+It is the world’s fastest supersonic passenger aircraft.|পাঠ্যাংশে একে বিশ্বের দ্রুততম সুপারসনিক যাত্রীবাহী বিমান বলা হয়েছে।
+Its normal speed was 2,170 km/h.|এর স্বাভাবিক গতি ছিল ঘণ্টায় ২১৭০ কিলোমিটার।
+The Concorde was a joint project by France and Britain.|কনকর্ড ছিল ফ্রান্স ও ব্রিটেনের যৌথ প্রকল্প।
+It started passenger flight in 1976.|১৯৭৬ সালে এটি যাত্রী পরিবহন শুরু করে।
+Unfortunately, the Concorde fleet was grounded forever in 2003 after a major accident.|দুর্ভাগ্যবশত, বড় একটি দুর্ঘটনার পর ২০০৩ সালে কনকর্ড বহরের উড্ডয়ন চিরতরে বন্ধ করা হয়।
+Questions:|প্রশ্নাবলি
+1. Who made the first successful experiment in flying an airplane?|১. কারা প্রথম সফলভাবে উড়োজাহাজ ওড়ানোর পরীক্ষা করেন?
+2. What was the first flying machine called?|২. প্রথম উড়ন্ত যন্ত্রটির নাম কী ছিল?
+3. What do you mean by ‘supersonic’?|৩. ‘সুপারসনিক’ বলতে কী বোঝো?
+4. What was world’s fastest passenger airplane?|৪. বিশ্বের দ্রুততম যাত্রীবাহী বিমান কোনটি ছিল?
+5. When was Concorde fleet finally grounded?|৫. কনকর্ড বহরের উড্ডয়ন শেষ পর্যন্ত কবে বন্ধ করা হয়?
+@124
+Note: The speed of sound, which is approximately 760 miles per hour is called 1 Mach.|টীকা। শব্দের গতিকে ১ মাক বলা হয়। এখানে তা ঘণ্টায় প্রায় ৭৬০ মাইল ধরা হয়েছে।
+An airplane flying less than 1 Mach or less than 760 miles per hour is travelling at subsonic speed.|১ মাক বা ঘণ্টায় ৭৬০ মাইলের কম গতিতে উড়লে বিমানটি সাবসনিক গতিতে চলছে বলা হয়।
+Faster than 1 Mach or 760 miles per hour would be a supersonic speed.|১ মাক বা ঘণ্টায় ৭৬০ মাইলের বেশি হলে সেটি সুপারসনিক গতি।
+C. Read the dialogue between the English teacher Mr Ramis and Sohan.|C. ইংরেজির শিক্ষক মি. রামিস ও সোহানের সংলাপটি পড়ো।
+Then do the following exercise:|তারপর নিচের অনুশীলনটি করো।
+Sohan: Teacher, in the last class we read about modern aircraft.|সোহান — স্যার, গত ক্লাসে আমরা আধুনিক উড়োজাহাজ সম্পর্কে পড়েছি।
+There were Boeing 787s, Airbus 350s, Concorde and so on.|সেখানে বোয়িং ৭৮৭, এয়ারবাস ৩৫০, কনকর্ড ইত্যাদি ছিল।
+But which one is the best?|কিন্তু কোনটি সেরা?
+Which one can we buy for our Biman Bangladesh Airlines?|আমাদের বিমান বাংলাদেশ এয়ারলাইন্সের জন্য কোনটি কিনতে পারি?
+Mr. Ramis: A difficult question.|মি. রামিস — কঠিন প্রশ্ন।
+There are certain things to consider.|কয়েকটি বিষয় বিবেচনা করতে হবে।
+If you think of speed, Concorde flies the fastest.|গতির কথা ভাবলে কনকর্ডই সবচেয়ে দ্রুত ওড়ে।
+To many, it looks the most beautiful.|অনেকের চোখে এটিই সবচেয়ে সুন্দর।
+But it’s no more in operation.|তবে এটি এখন আর চলে না।
+Sohan: Between the other two aircrafts?|সোহান — অন্য দুটি বিমানের মধ্যে কোনটি?
+Mr. Ramis: Well, if you remember, Boeing 787 travels 950 km/h.|মি. রামিস — তোমার হয়তো মনে আছে, বোয়িং ৭৮৭ ঘণ্টায় ৯৫০ কিলোমিটার যায়।
+So you see, it’s not as fast as Concorde.|তাহলে দেখছ, এটি কনকর্ডের মতো দ্রুত নয়।
+But it’s faster than Airbus 350.|তবে এটি এয়ারবাস ৩৫০-এর চেয়ে দ্রুতগামী।
+Sohan: Yes, teacher.|সোহান — জি, স্যার।
+I remember Airbus 350 travels 945 km/h.|আমার মনে আছে, এয়ারবাস ৩৫০ ঘণ্টায় ৯৪৫ কিলোমিটার যায়।
+It’s 5 km shorter than Boeing 787.|তা বোয়িং ৭৮৭-এর চেয়ে ঘণ্টায় ৫ কিলোমিটার কম।
+Mr. Ramis: Nice calculation!|মি. রামিস — চমৎকার হিসাব!
+But there are other factors too.|কিন্তু আরও কিছু বিষয় আছে।
+Say, passenger capacity, production cost and many more.|যেমন যাত্রী ধারণক্ষমতা, উৎপাদন ব্যয় এবং আরও অনেক কিছু।
+Airbus 380 now is the largest and can carry more passengers than any other aircraft.|এয়ারবাস ৩৮০ এখন সবচেয়ে বড় এবং অন্য যেকোনো বিমানের চেয়ে বেশি যাত্রী বহন করতে পারে।
+Authorities have to consider so many...|কর্তৃপক্ষকে কত কিছুই বিবেচনা করতে হয়…
+Sohan: Yes, teacher.|সোহান — জি, স্যার।
+I understand.|আমি বুঝতে পেরেছি।
+Complete these statements using the correct form of words in the brackets:|বন্ধনীর শব্দগুলোর সঠিক রূপ ব্যবহার করে বক্তব্যগুলো সম্পূর্ণ করো।
+1. Airbus 350 is a bit ____ (slow) than Boeing 787.|১. এয়ারবাস ৩৫০ বোয়িং ৭৮৭-এর চেয়ে একটু ____ (ধীর)।
+2. Concorde flew the ____ (fast) among all passenger aircrafts.|২. সব যাত্রীবাহী বিমানের মধ্যে কনকর্ড ____ (দ্রুত) উড়ত।
+@125
+3. Even sound cannot travel as ____ (fast) as Concorde.|৩. এমনকি শব্দও কনকর্ডের মতো এত ____ (দ্রুত) চলতে পারে না।
+4. In supersonic speeds, Concorde flies ____ (high) in the sky than Boeing.|৪. সুপারসনিক গতিতে কনকর্ড আকাশে বোয়িংয়ের চেয়ে ____ (উঁচু) দিয়ে ওড়ে।
+5. To many, Concorde looks ____ (beautiful) than other passenger aircrafts.|৫. অনেকের কাছে কনকর্ডকে অন্য যাত্রীবাহী বিমানের চেয়ে ____ (সুন্দর) দেখায়।
+6. Airbus A380 is the ____ (large) passenger aircraft in the world now.|৬. এয়ারবাস এ৩৮০ এখন বিশ্বের ____ (বড়) যাত্রীবাহী বিমান।
+7. Airbus A380 can carry ____ (many) passengers than Boeing 787.|৭. এয়ারবাস এ৩৮০ বোয়িং ৭৮৭-এর চেয়ে ____ (অনেক) যাত্রী বহন করতে পারে।
+D. Project Work: Work in groups.|D. প্রকল্পের কাজ। দলে কাজ করো।
+Suppose, your teacher needs to buy a mobile hand set.|মনে করো, তোমাদের শিক্ষকের একটি মোবাইল ফোন কেনা দরকার।
+Visit in pairs a nearby mobile phone shop.|দুজন করে কাছের একটি মোবাইল ফোনের দোকানে যাও।
+Make a list of different models of handset with their price and other features.|দাম ও অন্যান্য বৈশিষ্ট্যসহ বিভিন্ন মডেলের ফোনের তালিকা তৈরি করো।
+Then discuss with your partner to compare and decide which one will be the best handset and why.|তারপর সঙ্গীর সঙ্গে আলোচনা ও তুলনা করে কোন ফোনটি সেরা হবে এবং কেন, তা ঠিক করো।
+Share your findings with other groups.|তোমরা যা জানতে পেরেছ তা অন্য দলগুলোকে জানাও।
+Lesson 5: Future Aircraft|পাঠ ৫। ভবিষ্যতের উড়োজাহাজ
+Key words: withstand, space, base, launch, detach, monitor, hypersonic, research, melting point|মূল শব্দ — সহ্য করা, মহাকাশ, ঘাঁটি, উৎক্ষেপণ করা, বিচ্ছিন্ন করা, পর্যবেক্ষণ করা, হাইপারসনিক, গবেষণা, গলনাঙ্ক।
+A. Look at the picture and say what it is.|A. ছবিটি দেখে বলো এটি কী।
+Discuss with your partner.|সঙ্গীর সঙ্গে আলোচনা করো।
+@126
+B. Read the news report adapted from The Guardian.|B. দ্য গার্ডিয়ান থেকে রূপান্তরিত সংবাদ প্রতিবেদনটি পড়ো।
+The Falcon Hypersonic Technology Vehicle-2 (Falcon HTV-2) is the fastest plane ever built by human beings.|প্রতিবেদন অনুযায়ী ফ্যালকন হাইপারসনিক টেকনোলজি ভেহিকল-২ (ফ্যালকন এইচটিভি-২) মানুষের তৈরি এযাবৎ দ্রুততম বিমান।
+It would fly from London to Sydney in less than an hour.|এটি এক ঘণ্টারও কম সময়ে লন্ডন থেকে সিডনি উড়ে যেতে পারবে বলে ধারণা করা হয়েছিল।
+Supersonic Concorde, by the way, could not fly at such a great speed.|প্রসঙ্গত, সুপারসনিক কনকর্ডও এত দ্রুত উড়তে পারত না।
+At the same time it would withstand temperatures of almost 2,000 degree C.|একই সঙ্গে এটি প্রায় ২০০০ ডিগ্রি সেলসিয়াস তাপমাত্রা সহ্য করতে পারবে বলে আশা করা হয়েছিল।
+This temperature is hotter than the melting point of steel.|এই তাপমাত্রা ইস্পাতের গলনাঙ্কের চেয়েও বেশি।
+The US Defense Advanced Research Project Agency (DARPA) will launch the Falcon HTV-2.|যুক্তরাষ্ট্রের প্রতিরক্ষা গবেষণা সংস্থা ডারপা ফ্যালকন এইচটিভি-২ উৎক্ষেপণ করবে।
+First, they will set it on the back of a rocket.|প্রথমে তারা সেটি একটি রকেটের পিঠে বসাবে।
+Then they will launch both into the space from an Air Force Base.|তারপর বিমানবাহিনীর একটি ঘাঁটি থেকে দুটিকেই মহাকাশে উৎক্ষেপণ করবে।
+The plan goes like this: engineers will launch the Falcon HTV-2 into the space on the back of a rocket; then they will detach the plane from the rocket; the plane Falcon will fly towards the Earth; engineers will guide and monitor its flight.|পরিকল্পনা অনুযায়ী প্রকৌশলীরা রকেটের পিঠে ফ্যালকন এইচটিভি-২ মহাকাশে পাঠিয়ে রকেট থেকে বিমানটি আলাদা করবেন। ফ্যালকন পৃথিবীর দিকে উড়ে আসবে আর প্রকৌশলীরা এর গতিপথ নিয়ন্ত্রণ ও পর্যবেক্ষণ করবেন।
+The plane would fly at hypersonic speed of 13,000 mph.|বিমানটি ঘণ্টায় ১৩ হাজার মাইল হাইপারসনিক গতিতে উড়বে বলে ধারণা করা হয়েছিল।
+This speed is about 20 times the speed of sound.|এ গতি শব্দের গতির প্রায় ২০ গুণ।
+The Falcon was born in 2003.|ফ্যালকনের যাত্রা শুরু ২০০৩ সালে।
+It was born as part of a US military project.|এটি যুক্তরাষ্ট্রের একটি সামরিক প্রকল্পের অংশ হিসেবে তৈরি হয়।
+The project researched and built a special type of plane.|প্রকল্পটিতে গবেষণা চালিয়ে বিশেষ এক ধরনের বিমান তৈরি করা হয়।
+The researchers wanted that the plane could reach any part of the world in less than an hour.|গবেষকেরা চেয়েছিলেন, বিমানটি যেন এক ঘণ্টারও কম সময়ে পৃথিবীর যেকোনো প্রান্তে পৌঁছাতে পারে।
+They also wanted to use it for both military and civil purposes.|তাঁরা এটি সামরিক ও বেসামরিক উভয় কাজেই ব্যবহার করতে চেয়েছিলেন।
+The plane had already been tested in computer models.|কম্পিউটার মডেলে বিমানটির পরীক্ষা আগেই করা হয়েছিল।
+The Falcon Hypersonic Technology Vehicle-2 would be mankind’s dream aircraft in the days to come.|আশা করা হয়েছিল, আগামী দিনে ফ্যালকন হাইপারসনিক টেকনোলজি ভেহিকল-২ হবে মানুষের স্বপ্নের বিমান।
+Questions|প্রশ্নাবলি
+1 What is HTV-2?|১. এইচটিভি-২ কী?
+2 What is the speed of HTV-2?|২. এইচটিভি-২-এর গতি কত?
+3 Describe the steps of HTV-2 test flight.|৩. এইচটিভি-২-এর পরীক্ষামূলক উড্ডয়নের ধাপগুলো বর্ণনা করো।
+4 Why was the HTV-2 developed?|৪. এইচটিভি-২ কেন তৈরি করা হয়েছিল?
+5 Do you think that HTV-2 will be ‘mankind’s dream aircraft’?|৫. তোমার কি মনে হয় এইচটিভি-২ ‘মানুষের স্বপ্নের বিমান’ হবে?
+Why or Why not?|কেন এমন মনে হয় বা কেন হয় না?
+@127
+C Imagine you are a TV reporter.|C. কল্পনা করো, তুমি একজন টিভি প্রতিবেদক।
+You have come to interview the chief engineer of the HTV-2 Launch Project.|তুমি এইচটিভি-২ উৎক্ষেপণ প্রকল্পের প্রধান প্রকৌশলীর সাক্ষাৎকার নিতে এসেছ।
+What questions will you ask him/her?|তুমি তাঁকে কী কী প্রশ্ন করবে?
+Design a short dialogue between yourself and the engineer, and write it.|তোমার ও প্রকৌশলীর মধ্যে একটি সংক্ষিপ্ত সংলাপ ভেবে লেখো।
+Finally, act it out in pairs with proper sounds, stress and intonation.|সবশেষে সঠিক উচ্চারণ, যথাযথ জোর ও কণ্ঠস্বরের ওঠানামা বজায় রেখে জোড়ায় অভিনয় করো।
+D Listen to the text carefully and complete the following sentences with appropriate words.|D. লেখাটি মন দিয়ে শুনে উপযুক্ত শব্দ দিয়ে নিচের বাক্যগুলো সম্পূর্ণ করো।
+U9, L5 D — Listening text: 11|ইউনিট ৯, পাঠ ৫, অংশ D — শ্রবণপাঠ ১১
+1 Thursday's flight will test another ____ of the aircraft.|১. বৃহস্পতিবারের উড্ডয়নে বিমানটির আরেকটি ____ পরীক্ষা করা হবে।
+2 The plane is made of ____ composite materials.|২. বিমানটি ____ যৌগিক উপকরণ দিয়ে তৈরি।
+3 The plane will fly at ____ speed.|৩. বিমানটি ____ গতিতে উড়বে।
+4 In the flight, the body ____ of the plane could reach 2,000 degree Celsius.|৪. উড্ডয়নের সময় বিমানটির গায়ের ____ ২০০০ ডিগ্রি সেলসিয়াসে পৌঁছাতে পারে।
+5 ____ will melt at 2000 degree Celsius.|৫. ২০০০ ডিগ্রি সেলসিয়াসে ____ গলে যাবে।
+E The following passage is based on the information in section B.|E. নিচের অনুচ্ছেদটি B অংশের তথ্যের ভিত্তিতে লেখা।
+Read the text in B again.|B অংশের লেখাটি আবার পড়ো।
+Discuss in pairs and complete the following sentences with will/would, can/could/could not.|জোড়ায় আলোচনা করে will/would, can/could/could not দিয়ে নিচের বাক্যগুলো পূরণ করো।
+Even Concorde ____ fly as fast as Falcon HTV-2.|এমনকি কনকর্ডও ফ্যালকন এইচটিভি-২-এর মতো দ্রুত উড়তে ____।
+The news report says: the US Defense Agency ____ launch the Falcon Hypersonic Technology Vehicle-2 into space.|সংবাদ প্রতিবেদনে বলা হয়েছে, যুক্তরাষ্ট্রের প্রতিরক্ষা সংস্থা ফ্যালকন হাইপারসনিক টেকনোলজি ভেহিকল-২ মহাকাশে উৎক্ষেপণ ____।
+Scientists expect that the Falcon HTV-2 ____ fly at 13,000 miles per hour.|বিজ্ঞানীরা আশা করেন, ফ্যালকন এইচটিভি-২ ঘণ্টায় ১৩ হাজার মাইল গতিতে উড়তে ____।
+The US military wishes that the Falcon ____ bomb any part of the world in less than an hour in the future.|যুক্তরাষ্ট্রের সামরিক বাহিনীর ইচ্ছা, ভবিষ্যতে ফ্যালকন এক ঘণ্টারও কম সময়ে বিশ্বের যেকোনো স্থানে বোমা ফেলতে ____।
+Engineers plan that they ____ set the Falcon on the back of a rocket to launch it into the distant space.|প্রকৌশলীদের পরিকল্পনা, সুদূর মহাকাশে পাঠানোর জন্য তাঁরা ফ্যালকনকে একটি রকেটের পিঠে ____।
+F Have you ever dreamt of flying to a city/country of your choice?|F. তুমি কি কখনো পছন্দের কোনো শহর বা দেশে উড়ে যাওয়ার স্বপ্ন দেখেছ?
+If yes, write about your dream.|দেখে থাকলে তোমার স্বপ্ন নিয়ে লেখো।
+If not, try to imagine you are flying to that place in a plane.|না দেখে থাকলে কল্পনা করার চেষ্টা করো, তুমি বিমানে করে সেখানে যাচ্ছ।
+Write about your experience and expectations.|তোমার অভিজ্ঞতা ও প্রত্যাশা নিয়ে লেখো।
+If you fly westward in a supersonic plane such as Concorde, you will land several hours before you took off.|কনকর্ডের মতো সুপারসনিক বিমানে পশ্চিম দিকে গেলে স্থানীয় ঘড়িতে যাত্রা শুরুর সময়ের কয়েক ঘণ্টা আগেই তুমি অবতরণ করবে।
+Can you explain how?|কীভাবে এমন হয়, ব্যাখ্যা করতে পারো?
+@128
+Lesson 6: Paper and Wheel|পাঠ ৬। কাগজ ও চাকা
+Key words: record, paper, surface of stone, bark, encyclopedia, wood plank, digital|মূল শব্দ — নথি, কাগজ, পাথরের পৃষ্ঠ, গাছের ছাল, বিশ্বকোষ, কাঠের তক্তা, ডিজিটাল।
+A Look at the picture and say what this is.|A. ছবিটি দেখে বলো এটি কী।
+Discuss with your partner.|সঙ্গীর সঙ্গে আলোচনা করো।
+B Read the text and answer the following questions.|B. লেখাটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও।
+Communication of ideas is at the centre of civilisation.|ভাবের আদান-প্রদান সভ্যতার কেন্দ্রবিন্দুতে রয়েছে।
+It needs written records.|এর জন্য লিখিত নথি দরকার।
+Most of our records in the modern age are on paper.|আধুনিক যুগে আমাদের বেশির ভাগ নথিই কাগজে লেখা।
+Though writing was invented very early, paper is a more modern invention.|লেখার পদ্ধতি বহু আগে উদ্ভাবিত হলেও কাগজ তুলনামূলকভাবে আধুনিক উদ্ভাবন।
+For long, people exchanged ideas through speaking and listening.|দীর্ঘকাল মানুষ কথা বলে ও শুনে ভাব বিনিময় করত।
+Then there came the art of writing.|তারপর এল লেখার কৌশল।
+But to record thoughts in writing was difficult.|কিন্তু চিন্তাভাবনা লিখে রাখা কঠিন ছিল।
+Writing materials were not available.|লেখার উপকরণ সহজে পাওয়া যেত না।
+People used the surface of stone, metal, wood, bark, leaves, etc. for writing.|মানুষ পাথর, ধাতু, কাঠ, গাছের ছাল, পাতা ইত্যাদির ওপর লিখত।
+Those things were not easy to carry.|সেসব জিনিস বহন করা সহজ ছিল না।
+Then for ages, people looked for easy writing materials.|তাই যুগ যুগ ধরে মানুষ লেখার সুবিধাজনক উপকরণ খুঁজেছে।
+Finally, paper was invented in China in 105 CE (Common Era).|অবশেষে ১০৫ খ্রিষ্টাব্দে চীনে কাগজ উদ্ভাবিত হয়।
+Before the paper age, knowledge was very restricted.|কাগজের যুগের আগে জ্ঞানের প্রসার খুব সীমিত ছিল।
+Can you think of that time?|সেই সময়ের কথা কল্পনা করতে পারো?
+There were very few books in the world.|পৃথিবীতে তখন খুব অল্প বই ছিল।
+Maybe, they were written on stone or on heavy wood planks or on metal sheets.|হয়তো সেগুলো পাথরে, কাঠের ভারী তক্তায় কিংবা ধাতব পাতে লেখা ছিল।
+Suppose, one page was a heavy stone block.|মনে করো, একেকটি পৃষ্ঠা ছিল একেকটি ভারী পাথরের খণ্ড।
+So, think of a hundred-page book!|এবার একশ পৃষ্ঠার একটা বইয়ের কথা ভাবো তো!
+In our time, you can carry the entire world of knowledge in digital form in your laptop.|আমাদের সময়ে ল্যাপটপে ডিজিটাল আকারে গোটা জ্ঞানজগৎ নিয়ে চলা যায়।
+You can even carry a huge volume of paper encyclopedia.|এমনকি কাগজে ছাপা বিশাল এক খণ্ড বিশ্বকোষও তুমি বহন করতে পারো।
+But who could produce and carry tons of heavy stone books and documents in those paperless days?|কিন্তু কাগজবিহীন সেই যুগে কে টনের পর টন ওজনের পাথরের বই ও নথি তৈরি করে বয়ে বেড়াতে পারত?
+In fact, paper has made publication and the spread of knowledge and information easy.|আসলে কাগজ প্রকাশনার কাজ এবং জ্ঞান ও তথ্যের বিস্তার সহজ করেছে।
+So, you can see how paper has changed our life.|তাহলে বুঝতেই পারছ, কাগজ কীভাবে আমাদের জীবন বদলে দিয়েছে।
+@129
+Questions:|প্রশ্নাবলি
+1 How did people exchange ideas before writing was invented?|১. লেখার পদ্ধতি আবিষ্কারের আগে মানুষ কীভাবে ভাব বিনিময় করত?
+2. Why did people look for easy writing materials?|২. মানুষ কেন লেখার সুবিধাজনক উপকরণ খুঁজেছিল?
+3. Why was knowledge very restricted in the pre-paper age?|৩. কাগজের আগের যুগে জ্ঞানের প্রসার এত সীমিত ছিল কেন?
+4 Do you think paper has changed our life?|৪. তোমার কি মনে হয় কাগজ আমাদের জীবন বদলে দিয়েছে?
+Explain why your answer is ‘yes’ or ‘no’.|তোমার উত্তর ‘হ্যাঁ’ বা ‘না’ কেন, তা ব্যাখ্যা করো।
+5 Where was paper invented and when?|৫. কাগজ কোথায় এবং কবে উদ্ভাবিত হয়?
+C. Discuss with your partner and make a list of things other than paper on which we can write in pens, pencils, markers, brushes, paint/pastels etc.|C. কলম, পেনসিল, মার্কার, তুলি, রং বা প্যাস্টেল ইত্যাদি দিয়ে কাগজ ছাড়া আর কিসের ওপর লেখা যায়, সঙ্গীর সঙ্গে আলোচনা করে তালিকা বানাও।
+D Listen to the text carefully and complete the following sentences.|D. লেখাটি মন দিয়ে শোনো এবং নিচের বাক্যগুলো সম্পূর্ণ করো।
+U9, L6 D — Listening text: 12|ইউনিট ৯, পাঠ ৬, অংশ D — শ্রবণপাঠ ১২
+1. The person who invented paper is a ____ man.|১. যিনি কাগজ উদ্ভাবন করেন তিনি একজন ____ ব্যক্তি।
+2. He took the bark of a mulberry tree and ____ fibres.|২. তিনি তুঁতগাছের ছাল ও ____ আঁশ নিলেন।
+3. This knowledge of ____ was first used in China.|৩. ____ সম্পর্কে এই জ্ঞান প্রথম চীনে কাজে লাগানো হয়।
+4. The word ‘paper’ is not ____ .|৪. ‘paper’ শব্দটি ____ নয়।
+5. The word ‘paper’ was derived from a kind of Egyptian plant called ____|৫. ‘paper’ শব্দটির উৎপত্তি ____ নামের এক ধরনের মিশরীয় উদ্ভিদ থেকে।
+E Look at the following boxes first.|E. প্রথমে নিচের ঘরগুলো দেখো।
+Listen to the text again.|লেখাটি আবার শোনো।
+Then write in the boxes the series of works Ts'ai Lun did in making paper.|তারপর ছাই লুন কাগজ বানাতে যেসব কাজ করেছিলেন তা ক্রমানুসারে ঘরগুলোতে লেখো।
+First one and the last one are done for you.|প্রথম ও শেষটি তোমাদের জন্য করে দেওয়া হয়েছে।
+1. He took the bark of mulberry tree and bamboo fibre.|১. তিনি তুঁতগাছের ছাল আর বাঁশের আঁশ নিলেন।
+2. He mixed them ____|২. তিনি সেগুলো ____ মেশালেন।
+3. He pounded ____|৩. তিনি ____ থেঁতলে নিলেন।
+4. He poured the mixture ____|৪. তিনি মিশ্রণটি ____ ঢাললেন।
+5. He let the water ____ .|৫. তিনি পানি ____ দিলেন।
+6. He let the thing dry.|৬. তিনি জিনিসটি শুকাতে দিলেন।
+@130
+F PROJECT WORK: On a weekend, observe how ruti or paratha is made in the kitchen.|F. প্রকল্পের কাজ। সাপ্তাহিক ছুটির কোনো একদিন রান্নাঘরে কীভাবে রুটি বা পরোটা তৈরি হয় লক্ষ করো।
+Carefully take notes of each step taken to make it.|তৈরির প্রতিটি ধাপ যত্ন করে লিখে রাখো।
+Then back in class, share your notes with your partner/group.|তারপর শ্রেণিতে ফিরে সঙ্গী বা দলের সঙ্গে তোমার নোটগুলো নিয়ে আলোচনা করো।
+Finally write how ruti or paratha is made and make a presentation in the class.|সবশেষে রুটি বা পরোটা কীভাবে তৈরি হয় তা লিখে শ্রেণিতে উপস্থাপন করো।
+Lesson 7: Contemplation|পাঠ ৭। ভাবনা
+A Look at the picture and discuss in groups the possible answers to these questions.|A. ছবিটি দেখে প্রশ্নগুলোর সম্ভাব্য উত্তর নিয়ে দলে আলোচনা করো।
+1 Why is the boy up in the tree?|১. ছেলেটি গাছে উঠেছে কেন?
+2 What is he looking at?|২. সে কীসের দিকে তাকিয়ে আছে?
+3 Guess what he is thinking about.|৩. অনুমান করো, সে কী নিয়ে ভাবছে।
+@131
+B. Read the poem and answer the following questions.|B. কবিতাটি পড়ে নিচের প্রশ্নগুলোর উত্তর দাও।
+Contemplation|ভাবনা
+For days and days I’ve climbed a tree|দিনের পর দিন উঠেছি এক গাছে,
+A dappled yellow tree|হলুদের ছোপ লাগা এক গাছ,
+And gazed abroad at many things|চারদিকে চেয়ে দেখেছি কত কিছু
+I’ve always wished to see.|যা দেখার সাধ ছিল চিরকাল।
+I see the green and gentle fields|দেখি সবুজ, শান্ত সব মাঠ,
+All bounded in with hedge|চারধারে ঝোপের বেড়া,
+And shining rivers swimming through|আর ঝলমলে নদীর সাঁতরে চলা
+The rushes on the edge,|তীরের নলখাগড়ার ভেতর দিয়ে।
+And little sheep who play all day|আর ছোট্ট ভেড়াগুলো সারাদিন খেলে,
+I watch them as they run,|ওরা ছোটে, আমি চেয়ে দেখি,
+While far away the roofs of town|এদিকে বহুদূরে শহরের ছাদগুলো
+Are shining in the sun.|রোদে ঝিকমিক করে।
+I think it’s very nice to sit|আমার কী যে ভালো লাগে বসে থাকতে
+So high and look so far----|এত উঁচুতে, আর এত দূরে তাকাতে—
+How very large the world can be!|কত বিশাল হতে পারে পৃথিবী!
+How many things there are!|কত কিছুই না আছে এখানে!
+John Carpenter|জন কার্পেন্টার
+Note|শব্দের ব্যাখ্যা
+dappled yellow tree - spotted yellow tree (the leaves may be yellow)|হলুদের ছোপ লাগা গাছ — হলুদ ছোপযুক্ত গাছ (পাতাগুলো হলুদ হতে পারে)
+gazed abroad - looked around|চারদিকে চেয়ে ছিলাম — চারপাশে তাকিয়েছিলাম
+bounded - surrounded|বেষ্টিত — ঘেরা
+hedge - a thick row of bushes|ঝোপের বেড়া — ঘন ঝোপঝাড়ের সারি
+swimming through - (the river like a person is swimming through) flowing through|সাঁতরে চলা — ভেতর দিয়ে বয়ে যাওয়া (যেন নদী মানুষের মতো সাঁতার কাটছে)
+rushes - tall plants that grow on the river's edge|নলখাগড়া — নদীর তীরে জন্মানো লম্বা উদ্ভিদ
+C. Ask and answer these questions.|C. এই প্রশ্নগুলো করো ও উত্তর দাও।
+1 Where do you think the tree was?|১. তোমার মতে গাছটি কোথায় ছিল?
+2 What were the four things the poet could see from the tree?|২. গাছ থেকে কবি কোন চারটি জিনিস দেখতে পেতেন?
+3 Have you ever climbed a tree?|৩. তুমি কি কখনো গাছে উঠেছ?
+If yes, what did you do it for?|উঠে থাকলে কী জন্য উঠেছিলে?
+If not, why?|না উঠে থাকলে কেন ওঠোনি?
