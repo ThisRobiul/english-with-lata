@@ -5,7 +5,7 @@
  "derivedImageCount": 3030,
  "imageManifestSHA256": "2e54afa5d106c09f85ce39d9517339aba44168bc6d727c34f336603a09190c41",
  "assets": {
-  "parallel.js": "fc30f64fefea32cd469fe811bc63cdf2df1d95972e902d31891e535db9121017",
+  "parallel.js": "9e2bdf0390746adeb9857fc422c85b86aa606aacb4f7ecea93be671b1a5939e3",
   "reader.js": "254421e593a5d2077d29100143d14b3ef33b6b2e57ad4fb38d1516e706c60011",
   "studio.js": "4acfb550329b51d798aa2bd578f06f0c6caebc79cffb34fcf89ec4eeec2acdfa",
   "practice.js": "c5bc34d62b61eabb2872b69b385e88413699e4a10620c80c19cb3ed6a4ffe6c0",
@@ -41,7 +41,12 @@
   "texts/C08_EFT/12.json": "a9b89ec2db25bfbaf6363aa6ba26958ecf3c050e83a15930be4ea80d61df7b1d",
   "texts/C08_GC/1.json": "095da46c40205536ad17e314c29ec55af1c5f6ce046758bf53436678d05d5ef1",
   "texts/C0910_EFT/1.json": "356b7092744651e64c20ff0cb9ef53bd10ddf7ab5b55f2c77fffe49f28a95299",
-  "texts/C0910_GC/1.json": "9546537a7e20b1bdac067c1a4bebe6803aabfc02ba6ac11a1af8fafb4dfdb7d6"
+  "texts/C0910_GC/1.json": "9546537a7e20b1bdac067c1a4bebe6803aabfc02ba6ac11a1af8fafb4dfdb7d6",
+  "texts/C06_EFT/13.json": "1801d3a1bdf230167575ab995e9de16203ff820cc0e3f3a309a341cad56ed28d",
+  "texts/C06_EFT/14.json": "c0732d158cb53ea1a6474e5837dba1fab676b73c715eeacf3e9b102bdfc4bb07",
+  "texts/C06_EFT/15.json": "82814bf351bc8badf0937f5863fd64bc545bfe6b8e650b327aa6e02b8ab1503a",
+  "texts/C06_EFT/16.json": "871555fedb9555a64644489360fd980a6f14d7f7c8939772a0badcb5da3a1355",
+  "texts/C06_EFT/17.json": "37461761fdfe729f497d65bef079e3cff6b3ae29787ce30b80de0468a82d831c"
  },
  "coverage": {
   "C06_EFT": {
@@ -49,7 +54,7 @@
    "totalPDF": 114,
    "backCover": 114,
    "review": "pending",
-   "pairs": 927,
+   "pairs": 1186,
    "paired": [
     1,
     2,
@@ -91,14 +96,12 @@
     38,
     39,
     40,
-    41
-   ],
-   "missingPDF": [
-    1,
-    2,
-    3,
-    4,
-    5,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
     47,
     48,
     49,
@@ -107,12 +110,14 @@
     52,
     53,
     54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
+    55
+   ],
+   "missingPDF": [
+    1,
+    2,
+    3,
+    4,
+    5,
     61,
     62,
     63,
