@@ -1,0 +1,20 @@
+@1
+Part 1 — Grammar|প্রথম অংশ — ব্যাকরণ
+01 The Noun — 1/1: Kinds of Nouns|০১ বিশেষ্য — ১/১ বিশেষ্যের প্রকারভেদ
+A. Read the following passage and notice the underlined words:|ক. নিচের অনুচ্ছেদটি পড়ো ও বইয়ে দাগ দেওয়া শব্দগুলো লক্ষ করো।
+William Shakespeare was born in 1564 in Stratford-upon-Avon, England.|উইলিয়াম শেক্‌সপিয়ার ১৫৬৪ সালে ইংল্যান্ডের স্ট্র্যাটফোর্ড-আপন-অ্যাভনে জন্মগ্রহণ করেন।
+He was a poet, playwright and actor.|তিনি ছিলেন কবি, নাট্যকার ও অভিনেতা।
+He is widely regarded as one of the greatest writers in English and the most prominent dramatist in the world.|তাঁকে ইংরেজি সাহিত্যের অন্যতম শ্রেষ্ঠ লেখক ও বিশ্বের সবচেয়ে বিশিষ্ট নাট্যকার হিসেবে ব্যাপকভাবে গণ্য করা হয়।
+He enjoys enormous popularity, even in the modern age, for his plays and poems.|নাটক ও কবিতার জন্য আধুনিক যুগেও তিনি অত্যন্ত জনপ্রিয়।
+These are all nouns.|এগুলো সবই বিশেষ্য।
+Noun is a naming word.|বিশেষ্য একটি নামবাচক শব্দ।
+It may name a person, place or thing.|এটি কোনো ব্যক্তি, স্থান বা বস্তুর নাম বোঝাতে পারে।
+There is a bewildering variety of things in the world.|পৃথিবীতে বিস্ময়কর রকমের বিচিত্র জিনিস রয়েছে।
+So there is a bewildering number of nouns in a language.|তাই একটি ভাষায় বিস্ময়কর সংখ্যক বিশেষ্য থাকে।
+Look back at the nouns in the passage above and think about what they name.|ওপরের অনুচ্ছেদের বিশেষ্যগুলো আবার দেখো এবং এগুলো কীসের নাম বোঝায় ভাবো।
+There are five kinds of nouns in English. They are:|ইংরেজিতে বিশেষ্য পাঁচ প্রকার। এগুলো হলো
+1. Proper nouns|১. সংজ্ঞাবাচক বিশেষ্য
+2. Common nouns|২. জাতিবাচক বিশেষ্য
+3. Collective nouns|৩. সমষ্টিবাচক বিশেষ্য
+4. Material nouns|৪. বস্তুবাচক বিশেষ্য
+5. Abstract nouns|৫. ভাববাচক বিশেষ্য
