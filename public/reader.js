@@ -187,7 +187,7 @@ function bookShelf(g,id,requested,bilingual){
  <label>অক্ষর <input id="ffont" type="range" min="16" max="34" value="21"></label>
  <label>লাইনের ফাঁক <input id="fspace" type="range" min="1.35" max="2.5" step=".05" value="1.75"></label>
  </div></details>
- <div role="status" id="fmsg"></div><div id="fview" tabindex="0"><div id="fleaves"></div></div>
+ <aside hidden id="fcontext">ইংরেজি ভাষার অনুশীলনের জন্য বইয়ের মূল বক্তব্য দেওয়া হয়েছে। চিকিৎসার সিদ্ধান্ত নিতে নিবন্ধিত চিকিৎসকের পরামর্শ নাও।</aside><div role="status" id="fmsg"></div><div id="fview" tabindex="0"><div id="fleaves"></div></div>
  <dialog id="fdict"></dialog>
  <details><summary>নোট, লক্ষ্য ও অনুশীলন</summary>
  <label>ব্যক্তিগত নোট · শুধু এই ব্রাউজারে, শেয়ার করা ডিভাইসে অন্যরাও দেখতে পারে<textarea id="fnote" maxlength="3000"></textarea></label>
@@ -338,6 +338,7 @@ function bookShelf(g,id,requested,bilingual){
   leaves.inert=false
   pdf=n;idx=0;rows=[];write('last',pdf)
   const p=printed(),unit=coverage[p]
+  q('context').hidden=key!=='C06_EFT'||p<28||p>36
   q('where').textContent=label(pdf)+' · PDF '+bn(pdf)+' / '+bn(total)
   q('progress').value=pdf;q('num').max=total-first;q('num').value=p>0&&pdf<total?p:''
   q('unit').value=pdf===total?total:p<=0?(pdf===1?1:first-1):pdfNumber(key,chapters.filter(c=>c[1]<=p).pop()?.[1]||1)
@@ -398,16 +399,20 @@ function bookShelf(g,id,requested,bilingual){
  q('mode').onchange=()=>{halt();mode=q('mode').value;draw()}
  q('unit').onchange=()=>open(+q('unit').value)
  q('go').onsubmit=e=>{e.preventDefault();open(pdfNumber(key,q('num').value))}
+ let searchVersion=0
  q('find').onsubmit=async e=>{
   e.preventDefault()
+  const serial=++searchVersion
   const phrase=e.target.querySelector('input').value.trim().toLowerCase()
+  if(!phrase)return q('found').replaceChildren()
   const found=new Set(chapters.filter(x=>x[0].toLowerCase().includes(phrase)).map(x=>pdfNumber(key,x[1])))
   const out=q('found');out.textContent='খুঁজছি…'
   let incomplete=false
   for(const unit of new Set(Object.values(coverage))){
-   if(signal.aborted)return
+   if(signal.aborted||serial!==searchVersion)return
    try{for(const [p,ls] of Object.entries(await chunk(unit)))if(ls.some(x=>x.join(' ').toLowerCase().includes(phrase)))found.add(pdfNumber(key,p))}catch{incomplete=true}
   }
+  if(signal.aborted||serial!==searchVersion)return
   out.innerHTML=(incomplete?'কয়েকটি পাঠ পাওয়া যায়নি। ':'')+([...found].map(jump).join('')||'মেলেনি।')
  }
  root.onclick=async e=>{
