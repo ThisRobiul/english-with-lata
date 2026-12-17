@@ -100,5 +100,5 @@ async function roadmap(paper){
 }
 if('serviceWorker' in navigator && location.protocol==='https:' && document.querySelector('link[rel="manifest"]')){
  const root=new URL('.',document.querySelector('link[rel="manifest"]').href)
- if(root.pathname==='/orbit-v16/')navigator.serviceWorker.register(new URL('learn-worker.js',root),{scope:root.href}).catch(()=>{})
+ if(root.pathname==='/orbit-v17/')navigator.serviceWorker.register(new URL('learn-worker.js',root),{scope:root.href}).catch(()=>{})
 }
